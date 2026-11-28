@@ -1405,16 +1405,6 @@ hash = "805a9466a6f78d4d0497c7e8e9acfd3cbce3f5f55d0942dc58e13cd5de6cf76f"
 metafile = true
 
 [[files]]
-file = "mods/keybind-atlas.pw.toml"
-hash = "5f48508a9cac7b291600d3b91149911278ccea79b65f7a45aa92e5b06882f8ad"
-metafile = true
-
-[[files]]
-file = "mods/keybindspurger.pw.toml"
-hash = "deb411274d906a168676c9d5e382171a7d285ebd65471fd4bf7a768171f6a2e0"
-metafile = true
-
-[[files]]
 file = "mods/kiwi.pw.toml"
 hash = "84f4b09b7ef3ef75478cfa6d126951958444d612375c99b1c4e7e6bdbef28c1c"
 metafile = true
@@ -2022,6 +2012,11 @@ metafile = true
 [[files]]
 file = "mods/variants-and-ventures.pw.toml"
 hash = "43617b75841f752c123f45701c7f3d6f99275815f13e821c4fe14dd62ce8154e"
+metafile = true
+
+[[files]]
+file = "mods/viewboard.pw.toml"
+hash = "10c10f27a261cda4b27f38c7d878251ad0987d034f19a1907d8babaef071dc6d"
 metafile = true
 
 [[files]]

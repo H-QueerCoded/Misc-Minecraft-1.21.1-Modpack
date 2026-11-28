@@ -1,0 +1,13 @@
+name = "ViewBoard"
+filename = "viewboard-neoforge-1.21.1-1.3.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/xf9PORQx/versions/YPmQ3riI/viewboard-neoforge-1.21.1-1.3.0.jar"
+hash-format = "sha512"
+hash = "c57c5e9841d147abc55a0fcf71580f8db13dc7734ae192224dd7d80d6ff7968d2442d2d64a0d2be186185d3ed8aefca92587a8e3ca9e15def6af94d7b51d7c56"
+
+[update]
+[update.modrinth]
+mod-id = "xf9PORQx"
+version = "YPmQ3riI"
