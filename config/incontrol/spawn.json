@@ -1,0 +1,33 @@
+[
+  {
+    "mob": [
+        "mutantmonsters:mutant_enderman",
+        "mutantmonsters:mutant_creeper",
+        "mutantmonsters:mutant_skeleton",
+        "mutantmonsters:mutant_zombie"
+    ],
+    "dimension": "minecraft:overworld",
+    "result": "deny"
+  },
+  {
+    "mob": [
+        "mutantmonsters:mutant_enderman"
+    ],
+    "dimension": "minecraft:the_nether",
+    "result": "deny"
+  },
+  {
+    "mob": [
+        "mutantmonsters:mutant_enderman"
+    ],
+    "dimension": "the_afterdark:afterdark",
+    "result": "deny"
+  },
+  {
+    "mob": [
+        "mutantmonsters:mutant_enderman"
+    ],
+    "biome": "minecraft:the_end",
+    "result": "deny"
+  }
+]

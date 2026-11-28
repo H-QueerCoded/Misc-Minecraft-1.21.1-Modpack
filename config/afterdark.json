@@ -53,7 +53,14 @@
       "leatherDyeChance": 0.85,
       "maxArmorScore": 34,
       "maxWeaponScore": 22,
-      "armorBlacklist": [],
+      "armorBlacklist": [
+        "mod:oritech",
+        "mod:e2s2",
+        "mod:mycomancy",
+        "mod:mutantmonsters",
+        "mod:nautec",
+        "mod:create"
+      ],
       "armorBlacklistExamples": [
         "item:examplemod:creative_chestplate",
         "tag:examplemod:overpowered_armor",

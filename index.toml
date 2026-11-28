@@ -1,14 +1,6 @@
 hash-format = "sha256"
 
 [[files]]
-file = "config/EasyMSC/biome_bans.json"
-hash = "9c8d2e36c44cf782a7346b25e28f4299f05af81038b896cf89fddef7587daa11"
-
-[[files]]
-file = "config/EasyMSC/dimension_bans.json"
-hash = "9260e97f48aa31f326969296dae20914c6a2657bd70de96f866b85d88546dd5d"
-
-[[files]]
 file = "config/MouseTweaks.cfg"
 hash = "4069ce1a439d8c37453c1b1e9f2037e0942674c7e48723a39b37eab245792ad4"
 
@@ -38,7 +30,7 @@ hash = "0b13fbe2bd57729f040dc9574e6fc826b30b8bfc75da69d244440a9fdd8477c7"
 
 [[files]]
 file = "config/afterdark.json"
-hash = "4a0e5581c2c6d8bec6d63cb9c65f0a0145cded3f12431d932793b7478ac94515"
+hash = "e751aa3f4d184f689aff365b1ddcba5b955f88958781fdf9e94d31f329f0ec97"
 
 [[files]]
 file = "config/akashictome-common.toml"
@@ -106,7 +98,7 @@ hash = "0c6b3adb654a8e3e201f4ec41408bd8b6ea331bccf353442213984cf4cc85d26"
 
 [[files]]
 file = "config/armored dungeons/piglin_warrior_castes-common.toml"
-hash = "c0a94860ead0a6117e962a93b6c22e873b5a7e3c590b36871d3d27d1eecad820"
+hash = "6985c3843176e0cf78707bf3357581d93febffe2abf8bc9d94af0fb4162ed36e"
 
 [[files]]
 file = "config/azurelib.json"
@@ -387,6 +379,10 @@ hash = "b11a9f55084cb97ae43c5906bd1a96f01a4dfea512480461be2560ce679ff093"
 [[files]]
 file = "config/immersiveposts-server.toml"
 hash = "d6b136dcad61384652d24a8c0cd932976ba6453034e8e646a0da6b406849e3e5"
+
+[[files]]
+file = "config/incontrol/spawn.json"
+hash = "94e3983c00e56abaa02c587b62e87b91624a0bd05307b7ecbf2d5900ba316972"
 
 [[files]]
 file = "config/item_descriptions.toml"
@@ -1129,11 +1125,6 @@ hash = "9f511e824978b45d8d90244e921dafcbb9bc01d1e4aced66afac71740ffa5ff6"
 metafile = true
 
 [[files]]
-file = "mods/easy-mob-spawn-control.pw.toml"
-hash = "5235405c8c3ff128cd48a950b2d2e87bf017cb1397b601831dd79b2081dd2352"
-metafile = true
-
-[[files]]
 file = "mods/embeddium.pw.toml"
 hash = "778c42263b2ba7c9e73553bdcd70f48a3e485ba52b6a83474160d48be696b71f"
 metafile = true
@@ -1366,6 +1357,11 @@ metafile = true
 [[files]]
 file = "mods/immersiveposts.pw.toml"
 hash = "8e5e9fe677e809b3a75330da078641370c702b8365c0b6e9bbd7f21c1c462f4d"
+metafile = true
+
+[[files]]
+file = "mods/in-control.pw.toml"
+hash = "1d29132b5ab008c93c8ede5a5b5fb84a5eace32c8f356ed16a66a23cb00d7f28"
 metafile = true
 
 [[files]]

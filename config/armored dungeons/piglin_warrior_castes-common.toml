@@ -102,11 +102,11 @@
 	#Armor points bonus added to Piglins with Gold Helmet Tier (min: 0.0).
 	# Default: 5.0
 	# Range: 0.0 ~ 1000.0
-	goldArmorBonus = 5.0
+	goldArmorBonus = 2.0
 	#Armor points bonus added to Piglins with Netherite Helmet Tier (min: 0.0).
 	# Default: 8.0
 	# Range: 0.0 ~ 1000.0
-	netheriteArmorBonus = 8.0
+	netheriteArmorBonus = 3.0
 
 #Configuration for Mod Compatibility
 [compatibility]
