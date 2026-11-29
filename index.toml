@@ -1031,7 +1031,7 @@ metafile = true
 
 [[files]]
 file = "mods/create-ratatouille.pw.toml"
-hash = "d1160b7fd4395d2b1140c78791a6d974a9c804d17078d643cbb8f4d267505066"
+hash = "a8ee3f904904738b7b87b032e17739fb76752e6a0080b8f7d435b91f236aaaf3"
 metafile = true
 
 [[files]]
