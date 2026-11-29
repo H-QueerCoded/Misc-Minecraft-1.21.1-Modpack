@@ -34,6 +34,10 @@
         "path": "recipe/mixing/compat/create/[a-z]*.json"
       },
       {
+      	"namespace": "halcyon",
+      	"path": "recipe/mod_integration/oritech/synthesis/steel.json"
+      },
+      {
         "namespace": "hephaestus",
         "path": "recipe/smeltery/alloying/steel.json"
       },

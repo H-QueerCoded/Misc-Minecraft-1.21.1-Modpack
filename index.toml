@@ -2262,6 +2262,10 @@ file = "moonlight-global-datapacks/recipe-edits/data/farmersdelight/tags/item/pi
 hash = "8fc628cdb713196a41a4cec866b6c0ce6750fad78d5f03c69ccad9154fddd963"
 
 [[files]]
+file = "moonlight-global-datapacks/recipe-edits/data/halcyon/recipe/mod_integration/oritech/synthesis/electrum.json"
+hash = "059db5ad73a556797fcd55e979029d231b08a73263b076257734b635e0a3e52d"
+
+[[files]]
 file = "moonlight-global-datapacks/recipe-edits/data/hephaestus/recipe/smeltery/alloying/brass.json"
 hash = "0a0f860d9acaeaf0e0b144a853b19b6057dc255e8837ebb1c55e6e75907dc94d"
 
@@ -2959,7 +2963,7 @@ hash = "b0df238f09c99a0fb9226038af2af1bf933096623f266e3b5edd90261753f9b3"
 
 [[files]]
 file = "moonlight-global-datapacks/recipe-edits/pack.mcmeta"
-hash = "0368aec74687383e235e5c2f3e316419c865dcd7f1630538748717ea5b9766f4"
+hash = "8b301f8c22e409c6610b70c739b0461328670c80010c291b96435e2fca5c7227"
 
 [[files]]
 file = "resourcepacks/bare-bones-boss-bars.pw.toml"
