@@ -991,7 +991,7 @@ metafile = true
 
 [[files]]
 file = "mods/controlling.pw.toml"
-hash = "65c8086d2ec3d39acc7bd36c7a0306ccc43b602b38fa07d13291bc478ef7dfff"
+hash = "457183ffa57dbc41080df031a87117e511b6d5fa5c488bf21bbd2c02cb0c919b"
 metafile = true
 
 [[files]]
@@ -2016,7 +2016,7 @@ metafile = true
 
 [[files]]
 file = "mods/viewboard.pw.toml"
-hash = "10c10f27a261cda4b27f38c7d878251ad0987d034f19a1907d8babaef071dc6d"
+hash = "505f8608505d15dc4e51eca710f60f7436f029834dc5f0ab4fa6d02745332403"
 metafile = true
 
 [[files]]
