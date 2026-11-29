@@ -382,7 +382,7 @@ hash = "d6b136dcad61384652d24a8c0cd932976ba6453034e8e646a0da6b406849e3e5"
 
 [[files]]
 file = "config/incontrol/spawn.json"
-hash = "5a11cdbc8718962d1c4eb492341dfa3950d861d2817bd012b6e20acc48c6647d"
+hash = "8a54ab1f096d7fb1aed659732b6086bc50ee5fcaeca8e4520e80b810835185e2"
 
 [[files]]
 file = "config/item_descriptions.toml"
@@ -658,7 +658,7 @@ hash = "1e0c22fb9cea254b583111b4f00a10a9da7567525498a7bf997bf267012b7610"
 
 [[files]]
 file = "config/upgrade_aquatic-common.toml"
-hash = "9430ea26081bfe7588afe47459a646354c2f5605bce4cc7307c6b57dc341ccad"
+hash = "b21c33d85cc293550dce56786a249cc207821fbf1399f900b51d248538ae2ec1"
 
 [[files]]
 file = "config/usefulspyglass-client.toml"

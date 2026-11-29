@@ -11,12 +11,10 @@
   },
   {
     "mob": "mutantmonsters:mutant_enderman",
-    "dimension": "minecraft:the_nether",
-    "result": "deny"
-  },
-  {
-    "mob": "mutantmonsters:mutant_enderman",
-    "dimension": "the_afterdark:afterdark",
+    "dimension": [
+      "minecraft:the_nether",
+      "the_afterdark:afterdark"
+    ],
     "result": "deny"
   },
   {
@@ -25,13 +23,14 @@
     "result": "deny"
   },
   {
-    "mob": "upgrade_aquatic:great_thrasher",
-    "mincount": 1,
+    "mob": "upgrade_aquatic:thrasher",
+    "mincount": 20,
     "result": "deny"
   },
   {
-    "mob": "upgrade_aquatic:thrasher",
-    "mincount": 15,
+    "mob": "upgrade_aquatic:great_thrasher",
+    "when": "onjoin",
+    "mincount": 2,
     "result": "deny"
   }
 ]
