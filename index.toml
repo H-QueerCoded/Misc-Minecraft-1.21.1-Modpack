@@ -1651,7 +1651,7 @@ metafile = true
 
 [[files]]
 file = "mods/oritech.pw.toml"
-hash = "dbb2a2fc538df2577ac83d9eb0d7d4a67b15b3e2f1570ac380dacd79f8ddc0a4"
+hash = "d3cd293f0937b39348afb64fd978d9f5f9953ddd41bb65b740478976a09b142d"
 metafile = true
 
 [[files]]
