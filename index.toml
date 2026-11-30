@@ -1590,11 +1590,6 @@ hash = "99d2c0db4de0b9558307c2452b7c775db2c63a5a61c0487b5298fac254d2ecd7"
 metafile = true
 
 [[files]]
-file = "mods/natural-waters.pw.toml"
-hash = "1157507323276831aedd133e382bd5c1498568afb4b5dbf0956b438d678787e5"
-metafile = true
-
-[[files]]
 file = "mods/nautec-2.pw.toml"
 hash = "88fa7cf05dc6d1bdc0b94aeb672cab7f3fc09e63ec02700e3e38bd323a625c05"
 metafile = true
