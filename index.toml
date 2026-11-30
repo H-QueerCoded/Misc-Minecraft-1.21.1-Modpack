@@ -1035,6 +1035,11 @@ hash = "a8ee3f904904738b7b87b032e17739fb76752e6a0080b8f7d435b91f236aaaf3"
 metafile = true
 
 [[files]]
+file = "mods/create-smart-bounds.pw.toml"
+hash = "d9d87f6d9e68f2169f1b82c0681828277c43816dbdc73d149ea51c8499e9411a"
+metafile = true
+
+[[files]]
 file = "mods/create-steam-n-rails-1.21.1.pw.toml"
 hash = "80332cead695f1e3c27e99133a48709767d1106f836792bb2fc4d594b88f1a68"
 metafile = true
@@ -1786,12 +1791,12 @@ metafile = true
 
 [[files]]
 file = "mods/relics-mod.pw.toml"
-hash = "98ae27f0381f08ada1be2336d2afc106d8cfa99057e6262556570e5877d9b094"
+hash = "88a9b785586387bf2d9837651d5850def3db62ba5626a039db479af8398ca753"
 metafile = true
 
 [[files]]
 file = "mods/reliquified-artifacts.pw.toml"
-hash = "6332130dba21e2ee04b9fae4ecc88a652a5bb39fc7423f14723362969badece5"
+hash = "feb349be9eaed12cd929f875348dd86e9b043ea2d69b82c78e977833aee8c665"
 metafile = true
 
 [[files]]
@@ -1851,7 +1856,7 @@ metafile = true
 
 [[files]]
 file = "mods/shatterbyte-lib.pw.toml"
-hash = "4faf76c8ebe0d8a863576ea66f0efcd8a571f0cf6edc0faa763f6ad2f077dd3f"
+hash = "3a181c58191972f82c8d5b4f364d206da330acccc0fc4d3a4706d791e3cff7b1"
 metafile = true
 
 [[files]]
