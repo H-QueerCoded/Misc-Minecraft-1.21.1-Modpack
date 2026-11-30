@@ -1855,11 +1855,6 @@ hash = "3a181c58191972f82c8d5b4f364d206da330acccc0fc4d3a4706d791e3cff7b1"
 metafile = true
 
 [[files]]
-file = "mods/simple-hats.pw.toml"
-hash = "b66eafdfececfbf620287485b229d72ae613dc4766e23879e590bb8508acfc4a"
-metafile = true
-
-[[files]]
 file = "mods/simple-snowy-fix-forge-fabric.pw.toml"
 hash = "3156744d34ca58861a58b6e82574ada7285db5fe54d024db27f08336491fda1b"
 metafile = true
