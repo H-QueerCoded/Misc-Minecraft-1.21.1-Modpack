@@ -58,7 +58,7 @@ hash = "2512b9c947342813ee667013941f07c3be8323ac4cb8d3d1686dd8530c7c66b1"
 
 [[files]]
 file = "config/almostunified/unification/materials.json"
-hash = "af9f5d8a6ccf1a47820f80d837a9184adc5afaec8c47510b0c701b9876aa60ca"
+hash = "ab00b96c9c08c02ec162d862789fbb2414f1e21ad5c6ade7db07b6396fe83391"
 
 [[files]]
 file = "config/alternatingflux-server.toml"

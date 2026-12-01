@@ -32,7 +32,7 @@
     "c:wires/{material}"
   ],
   "ignored_tags": [],
-  "ignored_items": ["oritech:biosteel_ingot","e2s2:chilled_iron","e2s2:crushed_chilled_iron"],
+  "ignored_items": ["oritech:biosteel_ingot","e2s2:chilled_iron","e2s2:crushed_chilled_iron","crossroads:cast_iron_block"],
   "ignored_recipe_types": [
     "cucumber:shaped_tag"
   ],
