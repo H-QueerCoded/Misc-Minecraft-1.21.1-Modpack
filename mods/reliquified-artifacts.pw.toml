@@ -1,13 +1,13 @@
 name = "Reliquified Artifacts"
-filename = "reliquified_artifacts-1.21.1-1.0.10.jar"
+filename = "reliquified_artifacts-1.21.1-1.0.12.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/GnU07giL/versions/CWLAjuRn/reliquified_artifacts-1.21.1-1.0.10.jar"
+url = "https://cdn.modrinth.com/data/GnU07giL/versions/vr1wj5X8/reliquified_artifacts-1.21.1-1.0.12.jar"
 hash-format = "sha512"
-hash = "e2d031867c101d32d808a35669d0bb7037fa6ef9ad19530fdefc0fa7e61442853f15f3960f454adf5481eabefb414a3c0150cbc43e2eeb8eddae024ff7f86980"
+hash = "d4da9adc78d170ba2da7bf5034efd7f6ebb3818154460725885dd0015e625f63772a5d13aac03865835a3ebcd6467e0b717869a5d50614c86493c202c79003ba"
 
 [update]
 [update.modrinth]
 mod-id = "GnU07giL"
-version = "CWLAjuRn"
+version = "vr1wj5X8"

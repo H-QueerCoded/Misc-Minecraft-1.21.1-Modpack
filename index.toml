@@ -1786,12 +1786,12 @@ metafile = true
 
 [[files]]
 file = "mods/relics-mod.pw.toml"
-hash = "88a9b785586387bf2d9837651d5850def3db62ba5626a039db479af8398ca753"
+hash = "4e7957a021038ebf5a82186e96a173479bfb91b87a369db382d5957007fb9cfd"
 metafile = true
 
 [[files]]
 file = "mods/reliquified-artifacts.pw.toml"
-hash = "feb349be9eaed12cd929f875348dd86e9b043ea2d69b82c78e977833aee8c665"
+hash = "5b36f54b38287951a128bcf9b357f9f9ff84ac7a62b53fa2101bb0255ce0c424"
 metafile = true
 
 [[files]]
