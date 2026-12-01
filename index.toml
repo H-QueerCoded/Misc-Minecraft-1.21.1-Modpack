@@ -831,7 +831,7 @@ metafile = true
 
 [[files]]
 file = "mods/applied-enhancements.pw.toml"
-hash = "92afd78b219775b9c13b63eab41102a187b818344942b74bc66503c6b7791f78"
+hash = "567b3b22ab50984035cb8989629710905bd16060d9e1b75072efb314d9eda7e5"
 metafile = true
 
 [[files]]
