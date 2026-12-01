@@ -1,13 +1,13 @@
-name = "Armored Dungeons (illagers, piglins and mobs!)"
+name = "Armored Dungeons"
 filename = "ArmoredDungeons-1.7.1-McNeoForge1.21.1.jar"
 side = "both"
 
 [download]
-hash-format = "sha1"
-hash = "1ddc4d4958ba9f36d0ed3ebda0e2bac701bcc085"
-mode = "metadata:curseforge"
+url = "https://cdn.modrinth.com/data/NGBHbJzQ/versions/6GHMT7kH/ArmoredDungeons-1.7.1-McNeoForge1.21.1.jar"
+hash-format = "sha512"
+hash = "b4eb1b177861357b3364ae1b3cec9f2f557ade8e328867c93839d74f5cd5266d2c131219dc280e5eb2c798917983b39197024db9b436554f54070c981f4b5e85"
 
 [update]
-[update.curseforge]
-file-id = 9777154
-project-id = 1640048
+[update.modrinth]
+mod-id = "NGBHbJzQ"
+version = "6GHMT7kH"

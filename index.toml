@@ -846,7 +846,7 @@ metafile = true
 
 [[files]]
 file = "mods/armored-dungeons.pw.toml"
-hash = "354bd575330e533a4d446d4512b31029cb26b6a9233e8990f35751cf268643ae"
+hash = "535600ae3232be57832e8e338f288c473408b908400a42da1e99656efa7ecf5a"
 metafile = true
 
 [[files]]
@@ -1017,6 +1017,11 @@ metafile = true
 [[files]]
 file = "mods/crafting-tweaks.pw.toml"
 hash = "b63999aa63a273098f42e22d8d5018c8617b8e2babdffc752d9aad3eefaaa76d"
+metafile = true
+
+[[files]]
+file = "mods/create-accessories-compat.pw.toml"
+hash = "f590495e4172232ee17436ca97e530fb6fe9c62a2fc3abad91eda799edefcb07"
 metafile = true
 
 [[files]]
