@@ -1561,7 +1561,7 @@ metafile = true
 
 [[files]]
 file = "mods/mossylib.pw.toml"
-hash = "ef8e9f48c234fbdadc2bb011ea670248688dda9730f30f13ff5a52fb8a04fb76"
+hash = "6709b0b597696d356d737a21a1daaaff04dff783b4cd3d48dc9859466716f79d"
 metafile = true
 
 [[files]]
