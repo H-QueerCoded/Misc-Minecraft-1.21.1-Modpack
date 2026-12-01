@@ -1,6 +1,7 @@
 name = "NoFun DnT"
 filename = "NoFun DnT v1.1.zip"
 side = "both"
+pin = true
 
 [download]
 url = "https://cdn.modrinth.com/data/wRQJjUEa/versions/IoZ0Gyp7/NoFun%20DnT%20v1.1.zip"

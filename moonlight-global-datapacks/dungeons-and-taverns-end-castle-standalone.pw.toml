@@ -1,6 +1,7 @@
 name = "[RETIRED] Dungeons and Taverns End Castle Standalone"
 filename = "DnT End Castle Standalone v1.1.zip"
 side = "both"
+pin = true
 
 [download]
 url = "https://cdn.modrinth.com/data/WIs8E6hv/versions/3pVvREin/DnT%20End%20Castle%20Standalone%20v1.1.zip"

@@ -2106,7 +2106,7 @@ metafile = true
 
 [[files]]
 file = "moonlight-global-datapacks/dungeons-and-taverns-end-castle-standalone.pw.toml"
-hash = "cbb0aff510eba78a64b7606588efcfac657e4c3e7f31a41045a5d528d72b10a5"
+hash = "0f36cd054fd9cb5ff369dc443fa6af65f893d4c7661d2a5a7e14f6b504471ff2"
 metafile = true
 
 [[files]]
@@ -2161,7 +2161,7 @@ hash = "05e85711341a545f3c44630f4bdd68e7c16e9928a2bbd7220a2fc5fa30663349"
 
 [[files]]
 file = "moonlight-global-datapacks/nofun-dnt.pw.toml"
-hash = "1c8cd670d095628aa2db2dea154145278981ee5efce8a044d965538915a1898c"
+hash = "a4c2eea8264b2fe25f5bae466ce4a26883b45c1ef9f95f98cd5c10a604a9c409"
 metafile = true
 
 [[files]]
