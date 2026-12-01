@@ -1,0 +1,13 @@
+name = "Quark X Not Enough Trials"
+filename = "QuarkXNET-1.21-v2.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "91ef7b55434d13c305182577f5e0cfb992154a20"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9930725
+project-id = 1543677

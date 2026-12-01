@@ -1,13 +1,13 @@
 name = "Not Enough Trials Miscellaneous Compat"
-filename = "NETMiscCompat-1.21-v1.0.jar"
+filename = "NETMiscCompat-1.21-v2.0.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "930d5922655bff4419e293993f5b9d5786652530"
+hash = "883f63c783af2fb62a8419dc952b8616720887f7"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 8168410
+file-id = 9944906
 project-id = 1558298

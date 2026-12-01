@@ -1611,17 +1611,12 @@ metafile = true
 
 [[files]]
 file = "mods/not-enough-trials-miscellaneous-compat.pw.toml"
-hash = "48ce5f45964146b6e5cc1f95245f121899304953e3af5939059451d0e908cc66"
-metafile = true
-
-[[files]]
-file = "mods/not-enough-trials-mod-integrations.pw.toml"
-hash = "39b7a21ef119ed48fd9d478b4604494483425a8119cb071352f86e848f4dec22"
+hash = "3a282fc6297fbbad07d38f8f1e2be81985eea32d4d0a03314e0a5fcc08266c7c"
 metafile = true
 
 [[files]]
 file = "mods/not-enough-trials.pw.toml"
-hash = "8e4e964c6bf3d49f19f775a933ac623f8a1a59b48aa58b0cef62cc0a79c438d7"
+hash = "3bea7472953abcd6854037eb87eddb95c61ee73970ffb761662f6becef1b6034"
 metafile = true
 
 [[files]]
@@ -1740,6 +1735,11 @@ hash = "90205f57bb28e4c990ff7aa2e98cae6ec68fb78470047ceb018b25bba5dba85a"
 metafile = true
 
 [[files]]
+file = "mods/quark-x-not-enough-trials.pw.toml"
+hash = "ff64d2ce82db58b4682f394bef1d165b06447f6b54f8b7f3f778fb8434b9a400"
+metafile = true
+
+[[files]]
 file = "mods/quark.pw.toml"
 hash = "2b05d3abd5691664ab4c0914f420bcced2fb3097514810e709992a7b5b0f8738"
 metafile = true
@@ -1762,6 +1762,11 @@ metafile = true
 [[files]]
 file = "mods/rearm.pw.toml"
 hash = "0252f074c9b8a9ef31b60ea5cc2535433cc69a06214e4e7aeaaffe2144d5d803"
+metafile = true
+
+[[files]]
+file = "mods/reckless-trial-spawners.pw.toml"
+hash = "c3bc016853749a6e910c720e31c002c981dfd7e1f462f78db95f4abd1ab63f9e"
 metafile = true
 
 [[files]]

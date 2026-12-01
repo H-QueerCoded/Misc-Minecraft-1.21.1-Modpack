@@ -1,0 +1,13 @@
+name = "Reckless Trial Spawners"
+filename = "recklesstrialchambers-1.21.1-NeoForge-1.0.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "760393e3ac4d2902a881c21fbc8cb75d0dded27a"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8757403
+project-id = 1669953
