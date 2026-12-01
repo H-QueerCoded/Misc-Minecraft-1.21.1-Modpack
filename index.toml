@@ -1875,6 +1875,11 @@ hash = "95a454ef64b7bf3f1e00bd346012389359b14f0ad11521cf76c869b586537495"
 metafile = true
 
 [[files]]
+file = "mods/sparsestructures.pw.toml"
+hash = "993b4e4970e1a5ef2fe7c6712212f57a84dcf8b31d4b6863540b6395c4f9ce09"
+metafile = true
+
+[[files]]
 file = "mods/species.pw.toml"
 hash = "09c0fa564f5c36ff70ed3981dfb11f6a3ec97a9d5337a253d1f07e64455985bb"
 metafile = true
