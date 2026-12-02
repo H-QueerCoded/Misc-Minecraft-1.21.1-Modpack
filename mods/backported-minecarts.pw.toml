@@ -1,0 +1,13 @@
+name = "Backported Minecarts"
+filename = "minecart-backport-neoforge-1.3.0-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/v5VvyByz/versions/KlFb17Qf/minecart-backport-neoforge-1.3.0-1.21.1.jar"
+hash-format = "sha512"
+hash = "1dd3b7cefe5083525b532ff4b9007aa5bf0f23e4d10b8aa61ec2e3a89e5fb88815f03f618cd813628726640ecbe0c75a7acaa524b1fe7bd87f2f7b0855718771"
+
+[update]
+[update.modrinth]
+mod-id = "v5VvyByz"
+version = "KlFb17Qf"
