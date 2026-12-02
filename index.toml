@@ -14,7 +14,7 @@ hash = "79cf562748d43fe12a0c398282d205be42f075fb8c7ed8c83e3f5654c71a5c47"
 
 [[files]]
 file = "config/accessories_compat.json5"
-hash = "f121e63f366d1aaa0f2a7bbe030d9f9e5473aeaa72eb2898493fd0292703f233"
+hash = "7ddb79a2c30485cf2f8ae3c641b6cc48d4a75c7752010ec16f8b0a22b4ea9ae6"
 
 [[files]]
 file = "config/accurateblockplacement.properties"
@@ -2184,8 +2184,8 @@ file = "moonlight-global-datapacks/recipe-edits/data/abnormals_delight/recipe/si
 hash = "d263784d413763fd1faa94d1311b116cbd83c36555c2a9ae04978f6ccfe0e6ea"
 
 [[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/animal_garden_narwhal/tags/worldgen/biome/mob.json"
-hash = "bfab17d418624640eb4da49485d392c14481616e45bd0595af8051d6929629a5"
+file = "moonlight-global-datapacks/recipe-edits/data/accessories/tags/item/face.json"
+hash = "4e56abebf0265f3040e28d8b9fce95951a536b6a7e6de7f21d1d5213cb02b434"
 
 [[files]]
 file = "moonlight-global-datapacks/recipe-edits/data/c/tags/item/foods/edible_when_placed.json"
@@ -2262,6 +2262,18 @@ hash = "5e89b7bda8571abeeacb5beadbc8391ea191c00594efb27c608e936a77b711e0"
 [[files]]
 file = "moonlight-global-datapacks/recipe-edits/data/create_train_physics/tags/block/train_motor.json"
 hash = "a25373dd03f64b3337e219c057a400a394549612bfbfbb1e1abccc9486574318"
+
+[[files]]
+file = "moonlight-global-datapacks/recipe-edits/data/curios/tags/item/charm.json"
+hash = "70bdec1026c67851f2f0c9a1822ddeaae3d938c19711d8beaf472e62ef59b235"
+
+[[files]]
+file = "moonlight-global-datapacks/recipe-edits/data/curios/tags/item/head.json"
+hash = "77a3a697672b6bcf1ecd67af1ec7b1a432953d0a91d7d008beb9059efea1fac8"
+
+[[files]]
+file = "moonlight-global-datapacks/recipe-edits/data/curios/tags/item/prism_monocle.json"
+hash = "bdafbcaab2ade55cf7afdd70b9aab2b35bf6c277d9fa21af4608f75bdd834be1"
 
 [[files]]
 file = "moonlight-global-datapacks/recipe-edits/data/e2s2/chests/dragon_treasure.json"
