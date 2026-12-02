@@ -720,11 +720,6 @@ hash = "b77da93300cfb9a239aa33ad731f9672ae3c74d3218aa149df89449962cb8594"
 metafile = true
 
 [[files]]
-file = "mods/accessories-compat-vanilla.pw.toml"
-hash = "ec03302fc779edb3c26417f6f3bd0c9d422a073615863cc18398e2b7fded60d9"
-metafile = true
-
-[[files]]
 file = "mods/accessories.pw.toml"
 hash = "2017362c793d95887d38b3353abb7c77f212175e82ed848296575ea0e466b7d7"
 metafile = true
@@ -950,6 +945,16 @@ hash = "68d6016fa3707c434b3aca5db041c7518c70feb53d0183faa2502cc6efd4c827"
 metafile = true
 
 [[files]]
+file = "mods/caelus.pw.toml"
+hash = "992b0dca9683f225fc774d779762d18a009f2d82b9d051e7c0b55a33a95d9238"
+metafile = true
+
+[[files]]
+file = "mods/charm-of-undying.pw.toml"
+hash = "bf0c5cf4279509496b9763b7f04449862fbc7277da2c7d368c8caa439c7c3e65"
+metafile = true
+
+[[files]]
 file = "mods/chickensshed.pw.toml"
 hash = "8f88eb95fa761145f8116cda7529086b8c0593aeb419432dd2ad0f9a5b6c21b5"
 metafile = true
@@ -1132,6 +1137,11 @@ metafile = true
 [[files]]
 file = "mods/easy-anvils.pw.toml"
 hash = "9f511e824978b45d8d90244e921dafcbb9bc01d1e4aced66afac71740ffa5ff6"
+metafile = true
+
+[[files]]
+file = "mods/elytra-slot.pw.toml"
+hash = "9e2b351f3cabb1252259f5383e6f2fec3e3d90534dbecddef4ed183eba42f35a"
 metafile = true
 
 [[files]]
@@ -2184,6 +2194,10 @@ file = "moonlight-global-datapacks/recipe-edits/data/abnormals_delight/recipe/si
 hash = "d263784d413763fd1faa94d1311b116cbd83c36555c2a9ae04978f6ccfe0e6ea"
 
 [[files]]
+file = "moonlight-global-datapacks/recipe-edits/data/accessories/tags/item/charm.json"
+hash = "fc1d819fefe0f52e6ac1f402fa10622189e52332ceb7a95db373e1b79aaf47a3"
+
+[[files]]
 file = "moonlight-global-datapacks/recipe-edits/data/accessories/tags/item/face.json"
 hash = "4e56abebf0265f3040e28d8b9fce95951a536b6a7e6de7f21d1d5213cb02b434"
 
@@ -2985,7 +2999,7 @@ hash = "b0df238f09c99a0fb9226038af2af1bf933096623f266e3b5edd90261753f9b3"
 
 [[files]]
 file = "moonlight-global-datapacks/recipe-edits/pack.mcmeta"
-hash = "8b301f8c22e409c6610b70c739b0461328670c80010c291b96435e2fca5c7227"
+hash = "2abf2c51caf55bf30e243820fccb8386169d1a0bb3ecff07247586e9deecaa3e"
 
 [[files]]
 file = "resourcepacks/bare-bones-boss-bars.pw.toml"

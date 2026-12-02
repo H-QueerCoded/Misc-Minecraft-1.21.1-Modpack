@@ -50,6 +50,10 @@
         "path": "recipe/wheat_dough_from_water.json"
       },
       {
+      	"namespace": "nautec",
+      	"path": "curios/slots/(prism_monocle|battery).json"
+      },
+      {
         "namespace": "minecraft",
         "path": "recipe/netherite_ingot.json"
       },
