@@ -37,6 +37,10 @@ file = "config/akashictome-common.toml"
 hash = "15478fc0d78ee4a5c8664c42fa13b55f53abfc30250d165b13f3848eb8253342"
 
 [[files]]
+file = "config/alexsmobs.toml"
+hash = "3c24c87cbe36e847613444076d27ffd97959c2b238e78217eac8a4a908db8837"
+
+[[files]]
 file = "config/alltheleaks.json"
 hash = "2437057bda7e53d91e7a8c400da308a8d848fbdcc80ed845a9c8dbdabd071482"
 
@@ -750,6 +754,11 @@ hash = "18a5b572a9afdb84b24f5c58c4a53022158f8db746dde95531b780d4713f3fc8"
 metafile = true
 
 [[files]]
+file = "mods/alexsmobsneo.pw.toml"
+hash = "db70d90901a8ec61b653a502d98fc34ae69803ea45a91a03a32a4d708630bb6f"
+metafile = true
+
+[[files]]
 file = "mods/alltheleaks.pw.toml"
 hash = "086cb09b402389a49e01f984e1898dd688b490fba4c42fef9ca274b5dc5f648a"
 metafile = true
@@ -787,11 +796,6 @@ metafile = true
 [[files]]
 file = "mods/ancient-city-maps.pw.toml"
 hash = "4195acd6b49ba08e5a2dccafae7993a35abad4f88db0bcbc85ec2320efa24653"
-metafile = true
-
-[[files]]
-file = "mods/animal-garden-bison.pw.toml"
-hash = "d8da9897157ef8ad8bcf13db652d36a0075cd525246db0476364b1988a396f2e"
 metafile = true
 
 [[files]]
@@ -957,6 +961,11 @@ metafile = true
 [[files]]
 file = "mods/chickensshed.pw.toml"
 hash = "8f88eb95fa761145f8116cda7529086b8c0593aeb419432dd2ad0f9a5b6c21b5"
+metafile = true
+
+[[files]]
+file = "mods/citadel.pw.toml"
+hash = "3ed4424f0c3fb9c2f5ff6ca9a5835b60da4f213d122e48615e26e18d8bbf66bf"
 metafile = true
 
 [[files]]
