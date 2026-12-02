@@ -23,6 +23,8 @@
     "enable_cherry_leaves": true,
     "base_drag": 0.3,
     "max_drag": 0.7,
+    "leaves_not_suffocating": true,
+    "no_leaf_spawns": false,
     "enable_leaf_sounds": true
   },
   "vanilla_bugfixes": {
@@ -113,13 +115,18 @@
     "nether_cauldron": false,
     "fire_aspect_is_flint_and_steel": false,
     "no_chest_when_targeted": false,
+    "reveal_targeting_monsters": false,
+    "targeted_chest_range": 16,
+    "reveal_targeting_ticks": 60,
     "disable_path_creation": false,
     "disable_farmland_creation": false,
     "disable_ender_pearl_damage": false,
     "dispenser_shears_pumpkins": false,
     "water_bottles_on_concrete": false,
     "leaves_support_blocks": false,
-    "monsters_leave_boats": false
+    "monsters_leave_boats": false,
+    "localized_boss_sounds": true,
+    "private_advancement_messages": false
   },
   "vanilla_gui": {
     "ctrl_drag_to_crafting_grid": true,
@@ -139,8 +146,9 @@
     "extra_item_icon_overlays": true,
     "better_copper_tooltips": true,
     "legible_signs": true,
-    "less_annoying_fire": false,
+    "less_annoying_fire": true,
     "pixel_consistent_block_drops": false,
+    "hide_own_effect_particles": true,
     "smooth_light": false,
     "smooth_light_fade_out_only": false,
     "smooth_light_fade_speed": 2,
@@ -149,6 +157,7 @@
   "vanilla_walls": {
     "walls_connect_to_fences": true,
     "fences_connect_to_walls_and_bars": true,
-    "bars_connect_to_fences": true
+    "bars_connect_to_fences": true,
+    "connect_to_wall_signs": true
   }
 }
