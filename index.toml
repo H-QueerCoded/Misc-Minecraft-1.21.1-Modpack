@@ -2999,7 +2999,7 @@ hash = "b0df238f09c99a0fb9226038af2af1bf933096623f266e3b5edd90261753f9b3"
 
 [[files]]
 file = "moonlight-global-datapacks/recipe-edits/pack.mcmeta"
-hash = "2abf2c51caf55bf30e243820fccb8386169d1a0bb3ecff07247586e9deecaa3e"
+hash = "22183e863df012d0be43a517542d91b755497aba92a678510f92f8275a2a6ca5"
 
 [[files]]
 file = "resourcepacks/bare-bones-boss-bars.pw.toml"

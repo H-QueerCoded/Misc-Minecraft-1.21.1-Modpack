@@ -54,6 +54,10 @@
       	"path": "curios/slots/(prism_monocle|battery).json"
       },
       {
+      	"namespace": "alexsmobs",
+      	"path": "recipe/animal_dictionary.json"
+      },
+      {
         "namespace": "minecraft",
         "path": "recipe/netherite_ingot.json"
       },
