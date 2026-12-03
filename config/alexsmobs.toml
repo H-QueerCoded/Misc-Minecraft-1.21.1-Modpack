@@ -510,7 +510,7 @@
 	#Spawn Weight, added to a pool of other mobs for each biome. Higher number = higher chance of spawning. 0 = disable spawn
 	# Default: 4
 	# Range: 0 ~ 1000
-	enderiophageSpawnWeight = 4
+	enderiophageSpawnWeight = 1
 	#Random roll chance to enable mob spawning. Higher number = lower chance of spawning
 	# Default: 2
 	# Range: > 0
