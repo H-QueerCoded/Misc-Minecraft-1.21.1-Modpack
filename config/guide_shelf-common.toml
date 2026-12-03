@@ -4,7 +4,7 @@
 	#Extra book item ids to treat as books in the open logic.
 	customBookIds = ["tis3d:manual"]
 	#These won't appear in the book list.
-	ignoredBookIds = ["applieddelight:guide","alexmobs:animal_dictionary"]
+	ignoredBookIds = ["applieddelight:guide","alexsmobs:animal_dictionary"]
 	#Horizontal offset for the books pane, relative to left of inventory panel.
 	# Default: -22
 	# Range: > -2147483648
