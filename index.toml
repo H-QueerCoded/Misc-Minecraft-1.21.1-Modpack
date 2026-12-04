@@ -17,10 +17,6 @@ file = "config/accessories_compat.json5"
 hash = "7ddb79a2c30485cf2f8ae3c641b6cc48d4a75c7752010ec16f8b0a22b4ea9ae6"
 
 [[files]]
-file = "config/accurateblockplacement.properties"
-hash = "8e2501f9f160157581a0f35d81cad22f9bb0ecb484bdeba7f6a27b2082ddf009"
-
-[[files]]
 file = "config/advancementdisable.toml"
 hash = "e49cac6e18084e342cffcedab3a56af9d7131bba801e4923493a81c7ec194891"
 
@@ -727,6 +723,11 @@ metafile = true
 [[files]]
 file = "mods/advancementdisable.pw.toml"
 hash = "897ed6b60a4d27591a3373b5cec0e355136b29f47f4b92c0c472c4fca5c61f61"
+metafile = true
+
+[[files]]
+file = "mods/ae2-crafting-tree-refreshed.pw.toml"
+hash = "68c6960ae8f999a06c5d564dac73aa77fbad54a96f3d326c9caa51756fd7a86b"
 metafile = true
 
 [[files]]
@@ -1500,6 +1501,11 @@ hash = "2b3be51fe78d9f8e160e890a738464db3b51653f13bc9efa0f0fe7afe76c2750"
 metafile = true
 
 [[files]]
+file = "mods/magnetic-cells.pw.toml"
+hash = "3ffe28d175a5ccd155dbb97ed42da7b60fff39c5af4219630f8a49b6650e336a"
+metafile = true
+
+[[files]]
 file = "mods/map-atlases-forge.pw.toml"
 hash = "b54addad8fd6bdd9ee141d740de8c346b1744258cb8c8ab663a61054e48e308e"
 metafile = true
@@ -1507,6 +1513,11 @@ metafile = true
 [[files]]
 file = "mods/markdownmanual.pw.toml"
 hash = "f16f12f50147b493bc8b321ab26337b78cb892efdcf48cef6ddddefa1d4ea927"
+metafile = true
+
+[[files]]
+file = "mods/me-placement-tool.pw.toml"
+hash = "2a7c67e122ac598499c0c20c89d4e6081f3e5d9428948aa053a72a99fb03ad57"
 metafile = true
 
 [[files]]
@@ -1710,6 +1721,11 @@ hash = "d7f360ebb9f009d6dc0b368cd8fa399bdff70c0f6ef931687b2a35137f72715d"
 metafile = true
 
 [[files]]
+file = "mods/pattern-encoding-terminal-quick-math.pw.toml"
+hash = "05b1ab626bfaf1d3ae4574d6776fb64572b8b2db809a7c49b40fadfad2fe0f0c"
+metafile = true
+
+[[files]]
 file = "mods/placebo.pw.toml"
 hash = "d94791108548d174758d587440c656f1a56884083fa3151bf90b515126482435"
 metafile = true
@@ -1857,6 +1873,11 @@ metafile = true
 [[files]]
 file = "mods/savage-ender-dragon.pw.toml"
 hash = "8976e8d4e21594aee48e6a0205f7938ae05767704ecf98dd5fb884abd46a371f"
+metafile = true
+
+[[files]]
+file = "mods/schematic-energistics.pw.toml"
+hash = "41212ef510b16d00dd95255da96d7613485e3e6deb7b495052e649f81fdd7e24"
 metafile = true
 
 [[files]]

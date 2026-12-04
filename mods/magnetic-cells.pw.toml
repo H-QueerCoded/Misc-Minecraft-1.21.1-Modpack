@@ -1,0 +1,13 @@
+name = "Magnetic Cells"
+filename = "magneticcells-1.1.0-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/auCjADeG/versions/Qxikj508/magneticcells-1.1.0-neoforge-1.21.1.jar"
+hash-format = "sha512"
+hash = "68f7a8d6a1d7a6e52affb8e96f234789516ed41b38deedffee2498be30ff6b32af3d7222b6c444167b48cefdffba4408d001055ac5cdc667c7f1f3f71561c5c1"
+
+[update]
+[update.modrinth]
+mod-id = "auCjADeG"
+version = "Qxikj508"
