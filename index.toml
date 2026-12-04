@@ -1241,6 +1241,11 @@ hash = "97347efd9e808841d72fe3599da8a11add8422e97f89ae1c85cdfc0acfa18f96"
 metafile = true
 
 [[files]]
+file = "mods/fast-item-frames.pw.toml"
+hash = "d3a435d8304fc8aef17248da6ec5c456ed3fa8d8aeb351d54eec12b3c12824a5"
+metafile = true
+
+[[files]]
 file = "mods/fast-paintings.pw.toml"
 hash = "741ad359354fce814f9e1cbff6fb0b6eea09f4bb905efef94a32be56b1f64680"
 metafile = true
@@ -1481,6 +1486,11 @@ hash = "9ea5eb69af8278115237331a30c9692f338c614d4f09479581fc4eaf28312150"
 metafile = true
 
 [[files]]
+file = "mods/letsdoeverycompat.pw.toml"
+hash = "9fd53ac0f7177c980b3bef107a78b9378c7c5a05e5dda2a2f104207303092f49"
+metafile = true
+
+[[files]]
 file = "mods/lingua-mundi.pw.toml"
 hash = "935582ef2ede8b437c8d407bf0a11c8b7c528fa500b1fa37c0dbc8b8ba5e2ec6"
 metafile = true
@@ -1498,11 +1508,6 @@ metafile = true
 [[files]]
 file = "mods/little-logistics.pw.toml"
 hash = "2b3be51fe78d9f8e160e890a738464db3b51653f13bc9efa0f0fe7afe76c2750"
-metafile = true
-
-[[files]]
-file = "mods/magnetic-cells.pw.toml"
-hash = "3ffe28d175a5ccd155dbb97ed42da7b60fff39c5af4219630f8a49b6650e336a"
 metafile = true
 
 [[files]]

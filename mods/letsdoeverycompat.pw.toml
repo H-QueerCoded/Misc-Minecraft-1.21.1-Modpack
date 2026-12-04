@@ -1,0 +1,13 @@
+name = "[Let's Do] Every Compat"
+filename = "letsdoeverycompat-neoforge-1.1.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/ZRF0GUTk/versions/gVhaMPUi/letsdoeverycompat-neoforge-1.1.2.jar"
+hash-format = "sha512"
+hash = "236713209c8ac4596b205a78ef9fead94d420b2297343e2721aa9b77f393b99fe85a51c94b87cde0dd04243b790bf583111d301ebe4280ed4a4f1bd89b75a2c1"
+
+[update]
+[update.modrinth]
+mod-id = "ZRF0GUTk"
+version = "gVhaMPUi"
