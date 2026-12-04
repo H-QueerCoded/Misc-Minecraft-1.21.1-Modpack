@@ -5,10 +5,6 @@ file = "config/MouseTweaks.cfg"
 hash = "4069ce1a439d8c37453c1b1e9f2037e0942674c7e48723a39b37eab245792ad4"
 
 [[files]]
-file = "config/No Friendly Fire Configurations.toml"
-hash = "60c7cc95b2f9def18ebeb8668724ba71c8786bd8d612e6adc3449dc30253e552"
-
-[[files]]
 file = "config/accessories.json5"
 hash = "79cf562748d43fe12a0c398282d205be42f075fb8c7ed8c83e3f5654c71a5c47"
 
@@ -65,22 +61,6 @@ file = "config/alternatingflux-server.toml"
 hash = "f50ca81b0d535a363a7a23f9f414d04812f79b0025a33a6e1bf75b530c298e50"
 
 [[files]]
-file = "config/animalgarden_bisonconfig.properties"
-hash = "4a21feae13e5441e7193ebfebbdfbeae12ef808886d44dd8fc65dd0fb778300d"
-
-[[files]]
-file = "config/animalgarden_capybaraconfig.properties"
-hash = "55be5480cb6dfee2247867db312cbdbec5b38d292c428df8941289a435a0c227"
-
-[[files]]
-file = "config/animalgarden_commonraccoonconfig.properties"
-hash = "b2949c8cd0e954da92c99bb3c114118292f27c9cc539da7244cb8ba86970e328"
-
-[[files]]
-file = "config/animalgarden_narwhalconfig.properties"
-hash = "41c2d74a7500883010e4ccf1b03082031888377fa83b0e35064fae62bf0a9cba"
-
-[[files]]
 file = "config/applieddelight-server.toml"
 hash = "2e51875fd8ff9ea82cf510d28faf5d016f18f7201d14ba33ad3ed84e0ce2c4a4"
 
@@ -99,10 +79,6 @@ hash = "0c6b3adb654a8e3e201f4ec41408bd8b6ea331bccf353442213984cf4cc85d26"
 [[files]]
 file = "config/armored dungeons/piglin_warrior_castes-common.toml"
 hash = "6985c3843176e0cf78707bf3357581d93febffe2abf8bc9d94af0fb4162ed36e"
-
-[[files]]
-file = "config/azurelib.json"
-hash = "9f136b36f13fb0f7d0de277ecf6d933914c7dcc3f646136cd09a68e904659109"
 
 [[files]]
 file = "config/bathymetry.json5"
@@ -135,26 +111,6 @@ hash = "5997f8df9f3487c89e3b113ba19b425877989815efceaceb103e5c5ba9e80464"
 [[files]]
 file = "config/betterdungeons-neoforge-1_21.toml"
 hash = "001af14b87e8ac35e7524cc243a43ad01596d1b12b3065add54701000be27527"
-
-[[files]]
-file = "config/betterfortresses-neoforge-1_21.toml"
-hash = "c1098301da844f6e167c81fb6d2134a567215caf92ea02912dcd8494804f245c"
-
-[[files]]
-file = "config/betterfortresses/README.txt"
-hash = "5643f5af88b445a96f2c6ea167b97cc640059eda5c849ed3c7b8d5023ab51a86"
-
-[[files]]
-file = "config/betterfortresses/neoforge-1_21/README.txt"
-hash = "1175dbf9cd2e7c91b1c852a51e3c0203c68484917e877465b283e2370ad62864"
-
-[[files]]
-file = "config/betterfortresses/neoforge-1_21/itemframes.json"
-hash = "f416a40ae0df6500eff1bc878a95fd2c7d0ea1e5354090124f551743682c496d"
-
-[[files]]
-file = "config/betterjungletemples-neoforge-1_21.toml"
-hash = "6879ca8d1bb26e900af3a960e655fa6fdbb28b9abe983526ddbab9303ecf1273"
 
 [[files]]
 file = "config/bettermineshafts-neoforge-1_21.toml"
@@ -201,14 +157,6 @@ file = "config/biomemusic.json"
 hash = "ba6df45c22e1d52a47a4dd6eea6d71afb79d8b9d801a9843ec92b5aa305d8422"
 
 [[files]]
-file = "config/blueprint-common.toml"
-hash = "fd498503a74d6c82561869da4e86d8fb886dc2ac182a2086886314aca26bb7be"
-
-[[files]]
-file = "config/bwncr-common.toml"
-hash = "91673cd6498f75b1b90843024bf5384ee6b9d135d029ac506e55eed673e1c25a"
-
-[[files]]
 file = "config/chickensshed.json"
 hash = "892908fc9a7cb390cb7937574cb3ef31bdf405988f552bac75bbbcbdccbda7fe"
 
@@ -230,7 +178,7 @@ hash = "19f314d04fe55f3b70762ea616f0b19e484ae5fe27c8e0152932008ab57f3dfe"
 
 [[files]]
 file = "config/create-client.toml"
-hash = "a59ba702fe2ebe52da83222032cb62d1e82aca616c95660f19bfbe57a5229099"
+hash = "caaad8a139483c230413ccd76ae5fbe7a4c11eb4606d60c2a2d31fa3043206db"
 
 [[files]]
 file = "config/create_train_physics-common.toml"
@@ -245,18 +193,6 @@ file = "config/cupboard.json"
 hash = "9168e98ef6f9cd59205a3ae7915cfa5cbfca5bc0d1dfd9839e25bb3eff96ac9d"
 
 [[files]]
-file = "config/curios-common.toml"
-hash = "16c71790deac2bbdea0099e39cdf8eb47b3dd7ef6337b69ba9fce793a1bf9674"
-
-[[files]]
-file = "config/curios-server.toml"
-hash = "3c34cf9f7918c6a9ec15b14a87aa4570a751c1688f8ac01cb2e9acfb9392a734"
-
-[[files]]
-file = "config/cutthrough-client.toml"
-hash = "16bc1f998738810cae793b1dc272122dde8b246bffa408f227357803e16ba692"
-
-[[files]]
 file = "config/dragonfight.json"
 hash = "b1e8ced244a5921c426c84f55e23df20190c94dad56c8235772b0f002f7e7314"
 
@@ -267,10 +203,6 @@ hash = "643de42a3b9cd02a9c0d82d2b2119daa3373d51b7394baeba6b98332de6ecb8d"
 [[files]]
 file = "config/easyanvils-server.toml"
 hash = "61228450bef35c2871f9438b12f4dfba2f52aa740038a8a27ffbf2fc659592a2"
-
-[[files]]
-file = "config/emi.css"
-hash = "a857b379eeb0c61e4f6205f5ed1e7ccd6eac7f7ea4d6799c4433cd7eea461599"
 
 [[files]]
 file = "config/enderdrives-server.toml"
@@ -406,7 +338,7 @@ hash = "05311413ae370d9fe6b2b4c9cfe11c4934a1cad2a7e30842d72849b0ea81e7db"
 
 [[files]]
 file = "config/kiwi-client.yaml"
-hash = "ef0405b95c043db1b7adb7c457f12ce4d1a85c4f043cfa1ab1f4cca0bbac11aa"
+hash = "2e09e0647db0cadeedc3cb9080824f36ef205fd7504a8d5e032db309c1398891"
 
 [[files]]
 file = "config/lambdynlights.toml"
@@ -437,10 +369,6 @@ file = "config/merequester-common.toml"
 hash = "d9abd2849c3a0e83d79adb19ee34ad716e5408e7394c93c576aaab4397152465"
 
 [[files]]
-file = "config/modernminecarts-common.toml"
-hash = "fc00eec0fb0394719ccd230bc94ecda4898dd395c5efeb2d99a8a210e54658a2"
-
-[[files]]
 file = "config/modularbees-common.toml"
 hash = "e727fda5090617e459dd0275fbc56492f67f224d60df9dad4cff0e4a81d5cd3b"
 
@@ -467,10 +395,6 @@ hash = "8ebe141e01d7b6fb7a405a1d72c0d5727d5037280c58c8206ea2bc549c0557b7"
 [[files]]
 file = "config/mysterious_mountain_lib-common.toml"
 hash = "ac7e6050eb8acfbb88c7f0d638bb071e75cc58e9a4b0143846a12b255c3267f9"
-
-[[files]]
-file = "config/naturalwaters-client.toml"
-hash = "dd8d9d937eeb8555db18e7faeeec0ddba9072e8e49caec21cfce048c7943dc92"
 
 [[files]]
 file = "config/nautec-common.toml"
@@ -549,10 +473,6 @@ file = "config/reliable_advancements.json"
 hash = "8246147b9a38490fb34f4dc1e6ebe82b07d5bb49707294afcbe79e389a70eabd"
 
 [[files]]
-file = "config/reliable_advancements_layout.json"
-hash = "74ecb2163c6b7c3744145170137c5792e0c3c536f5aa27d5890fcdff8fd85c41"
-
-[[files]]
 file = "config/reliable_backpacks.json"
 hash = "e4c429c30f11555ab87a28043d0d3a42521301c57081aeb340fecc34392700ea"
 
@@ -579,14 +499,6 @@ hash = "132c89a87a55670d33e4d60dd5c22a7ab0d15a3470ebc717a2a816d5f25fd0e3"
 [[files]]
 file = "config/simple_snowy_fix_common.json"
 hash = "df2f5f82cd136174167bf1febeaddfd2bf86ccf60c61d90afa56f81abe04d2cc"
-
-[[files]]
-file = "config/simplehats.json"
-hash = "ef023c7f0d6c273b463f595c62145afab8f3b65b43b0b3304e3da5e9355cb5dc"
-
-[[files]]
-file = "config/simplehats.json5"
-hash = "c94d5a68292547ed95d8e6b35a4904163001bdb80970c273c7b911a9dfb66cac"
 
 [[files]]
 file = "config/smarterfarmers-common.toml"
@@ -637,20 +549,8 @@ file = "config/transition.json"
 hash = "60420a41571a4658b91babfa2b47d6fefb7c1766eeea969f51ff98ab34c2431c"
 
 [[files]]
-file = "config/trashslot-common.toml"
-hash = "e206fb54c03e7d6c3c4661cf2e01b7c704b3265f9200cb382e5ed6aba2c18fb3"
-
-[[files]]
 file = "config/travelertoolbelt-server.toml"
 hash = "cdf737c40b7eb2772dae503f50485d627cfeaf2b13decd1dd10577d21866235f"
-
-[[files]]
-file = "config/trender.json"
-hash = "0a282f3623f7f9443a1d10b5768865f69e58b74e000dcfb4f40399626b7a6124"
-
-[[files]]
-file = "config/universalmodcore.cfg"
-hash = "1e0c22fb9cea254b583111b4f00a10a9da7567525498a7bf997bf267012b7610"
 
 [[files]]
 file = "config/upgrade_aquatic-common.toml"
@@ -677,20 +577,12 @@ file = "config/visiting-villagers-common.toml"
 hash = "1bff8bf377e26657e8950b0c4865ed0547979fc519794f5acac26a7e0c67514b"
 
 [[files]]
-file = "config/wandrous-server.toml"
-hash = "d79d02d87ec742b4e64c974b20b497aafac8e22108cd4724140aa9e3d27b100e"
-
-[[files]]
 file = "config/waterdripsound.json"
 hash = "6c19f3678260f19ee94795be0ccf28ec0f1a9c9aa5cb6dc07090d99f2505c71c"
 
 [[files]]
 file = "config/windswept-common.toml"
 hash = "0cbcb619e283317d79134886b2b5cf73bb165a3b13ee328ae4461ddcfd61c02a"
-
-[[files]]
-file = "config/yacl.json5"
-hash = "139784dec1158a8da468b64b9d9b44a61d3c8eadaa5d7a8530f02be6a9625660"
 
 [[files]]
 file = "config/zeta-common.toml"
