@@ -719,7 +719,7 @@ metafile = true
 
 [[files]]
 file = "mods/applied-enhancements.pw.toml"
-hash = "567b3b22ab50984035cb8989629710905bd16060d9e1b75072efb314d9eda7e5"
+hash = "2a566285f9e2298555b2c203a10681bfd7978fd91e6e0c24ad238ca6ede4d3ab"
 metafile = true
 
 [[files]]
@@ -1615,11 +1615,6 @@ metafile = true
 [[files]]
 file = "mods/patchouli.pw.toml"
 hash = "d7f360ebb9f009d6dc0b368cd8fa399bdff70c0f6ef931687b2a35137f72715d"
-metafile = true
-
-[[files]]
-file = "mods/pattern-encoding-terminal-quick-math.pw.toml"
-hash = "05b1ab626bfaf1d3ae4574d6776fb64572b8b2db809a7c49b40fadfad2fe0f0c"
 metafile = true
 
 [[files]]
