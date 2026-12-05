@@ -2919,7 +2919,7 @@ hash = "b0df238f09c99a0fb9226038af2af1bf933096623f266e3b5edd90261753f9b3"
 
 [[files]]
 file = "moonlight-global-datapacks/recipe-edits/data/upgrade_aquatic/tags/entity_type/thrasher_sonar_targets.json"
-hash = "d359b6298fb12a1c3bede5e48c103f3905d8104f8184dbbad4af7924034b40fb"
+hash = "fa9d0c532bbcc254314ba83cce171ea5a57c83bd17fc9a34fa35e6cd1fc5f444"
 
 [[files]]
 file = "moonlight-global-datapacks/recipe-edits/pack.mcmeta"
