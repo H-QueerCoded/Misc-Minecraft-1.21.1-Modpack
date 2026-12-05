@@ -14,7 +14,7 @@ hash = "7ddb79a2c30485cf2f8ae3c641b6cc48d4a75c7752010ec16f8b0a22b4ea9ae6"
 
 [[files]]
 file = "config/advancementdisable.toml"
-hash = "e49cac6e18084e342cffcedab3a56af9d7131bba801e4923493a81c7ec194891"
+hash = "4a8a052a365d2ab3fecfb1d63804c2f8b5d5ead9e5f9253705c63d2329100094"
 
 [[files]]
 file = "config/ae2-common.toml"
