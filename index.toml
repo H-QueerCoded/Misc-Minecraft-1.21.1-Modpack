@@ -2115,6 +2115,14 @@ file = "moonlight-global-datapacks/recipe-edits/data/accessories/tags/item/face.
 hash = "4e56abebf0265f3040e28d8b9fce95951a536b6a7e6de7f21d1d5213cb02b434"
 
 [[files]]
+file = "moonlight-global-datapacks/recipe-edits/data/alexsmobs/tags/entity_type/giant_squid_targets.json"
+hash = "86703a6b747af4b30616100f8e8e5a87c4bddc4a97aec49a0415ba40ae113a0c"
+
+[[files]]
+file = "moonlight-global-datapacks/recipe-edits/data/alexsmobs/tags/entity_type/mimic_octopus_fears.json"
+hash = "0dee91f3de2f4a8ea2e910948573324e81838dcc626caecf718566e1786eb6ab"
+
+[[files]]
 file = "moonlight-global-datapacks/recipe-edits/data/c/tags/item/foods/edible_when_placed.json"
 hash = "339583783e0b1a723ddac7246430b5b01d279ba0211718217a05f9aeedbd1767"
 
@@ -2909,6 +2917,10 @@ hash = "5e246cf999f7d8e13e9923d7608ad9823af4855a1489f87af9f5c33e30addb06"
 [[files]]
 file = "moonlight-global-datapacks/recipe-edits/data/sol_valheim_reforged/tags/item/not_food.json"
 hash = "b0df238f09c99a0fb9226038af2af1bf933096623f266e3b5edd90261753f9b3"
+
+[[files]]
+file = "moonlight-global-datapacks/recipe-edits/data/upgrade_aquatic/tags/entity_type/thrasher_sonar_targets.json"
+hash = "d359b6298fb12a1c3bede5e48c103f3905d8104f8184dbbad4af7924034b40fb"
 
 [[files]]
 file = "moonlight-global-datapacks/recipe-edits/pack.mcmeta"
