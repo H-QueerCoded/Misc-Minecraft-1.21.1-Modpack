@@ -1868,11 +1868,6 @@ hash = "45c8a115d9458f8b7564f9f24aaf9d9e49b94e25366591b72de583da917b6aea"
 metafile = true
 
 [[files]]
-file = "mods/thaumon.pw.toml"
-hash = "1f6514189ad1e70bd5ea8702d78d27f54e1d682d5644b0b9187e9830f7a8ac7b"
-metafile = true
-
-[[files]]
 file = "mods/the-afterdark.pw.toml"
 hash = "79c500952f474fcba455c37f9ec62f4ed2f8222de607c8269c0fef50f4b54ad6"
 metafile = true
