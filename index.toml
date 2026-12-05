@@ -1233,11 +1233,6 @@ hash = "afbf995d300c4337cc36704087731f5c9a3d7bc49f9110bcfe72b9c345f24bd7"
 metafile = true
 
 [[files]]
-file = "mods/haunt-furnace.pw.toml"
-hash = "80fa2da765d092f348abd3d105bda577bfb13df567d5411e4877b4ac430070d9"
-metafile = true
-
-[[files]]
 file = "mods/heartstone.pw.toml"
 hash = "3c55c3a6cccd345dd0b44f29678fde4a11dd9f7b1f35bae0d9f8e5e54c13a0f3"
 metafile = true
