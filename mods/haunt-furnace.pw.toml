@@ -1,0 +1,13 @@
+name = "Haunt Furnace"
+filename = "hauntfurnace-neoforge-0.5.9-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/G05u0Ety/versions/eoCbeQ3W/hauntfurnace-neoforge-0.5.9-1.21.1.jar"
+hash-format = "sha512"
+hash = "40b3636dd38853d6c9e0577c5935dabd204f8c2dd691746008a4c5d8214658b852f96ad7922cf5066b19304fa437981bf77e0f151d578c9894386e54a3f6d035"
+
+[update]
+[update.modrinth]
+mod-id = "G05u0Ety"
+version = "eoCbeQ3W"
