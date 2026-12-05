@@ -893,8 +893,8 @@ hash = "43776164891cfe7206bbb2a2d67afd80c22127b649c05e9642a4ad56a097b8fc"
 metafile = true
 
 [[files]]
-file = "mods/controlling.pw.toml"
-hash = "457183ffa57dbc41080df031a87117e511b6d5fa5c488bf21bbd2c02cb0c919b"
+file = "mods/control-freak.pw.toml"
+hash = "bf107e1100bd4756da63698e43198936806abe55852488222fee09314cc15150"
 metafile = true
 
 [[files]]
@@ -1788,11 +1788,6 @@ hash = "dec889942bdb87a8ace4019dfde24ad0430c29ab0ffff930e7a3a0f73ab29a59"
 metafile = true
 
 [[files]]
-file = "mods/searchables.pw.toml"
-hash = "ce9ddada6ffd55a512149cc474c6a453281a997a5fdf1b7b4a2cc73f875e704a"
-metafile = true
-
-[[files]]
 file = "mods/shatterbyte-lib.pw.toml"
 hash = "3a181c58191972f82c8d5b4f364d206da330acccc0fc4d3a4706d791e3cff7b1"
 metafile = true
@@ -1955,11 +1950,6 @@ metafile = true
 [[files]]
 file = "mods/variants-and-ventures.pw.toml"
 hash = "43617b75841f752c123f45701c7f3d6f99275815f13e821c4fe14dd62ce8154e"
-metafile = true
-
-[[files]]
-file = "mods/viewboard.pw.toml"
-hash = "505f8608505d15dc4e51eca710f60f7436f029834dc5f0ab4fa6d02745332403"
 metafile = true
 
 [[files]]
