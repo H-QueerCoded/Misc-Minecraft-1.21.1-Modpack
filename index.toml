@@ -313,6 +313,10 @@ file = "config/immersiveposts-server.toml"
 hash = "d6b136dcad61384652d24a8c0cd932976ba6453034e8e646a0da6b406849e3e5"
 
 [[files]]
+file = "config/incontrol/loot.json"
+hash = "1126249a23b5c8f9bb6d9c1ec0fe9224695226090253481e3c13887a8f9e3d36"
+
+[[files]]
 file = "config/incontrol/spawn.json"
 hash = "f85fa7ca02440b43834984297ab23baedfcef64054608b4e10073edd0cb4c0d7"
 
