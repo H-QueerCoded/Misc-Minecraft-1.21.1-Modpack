@@ -1,13 +1,13 @@
 name = "Nautec 2"
-filename = "nautec-1.21.1-NeoForge-2.0.30.jar"
+filename = "nautec-1.21.1-NeoForge-2.0.32.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "f7b4552c5ea1af6d5a97b166e66ae95312f18c02"
+hash = "9e030980d6e5791e7da41da4311740fd0be183b1"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9764466
+file-id = 10051188
 project-id = 1727082

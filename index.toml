@@ -1570,7 +1570,7 @@ metafile = true
 
 [[files]]
 file = "mods/nautec-2.pw.toml"
-hash = "88fa7cf05dc6d1bdc0b94aeb672cab7f3fc09e63ec02700e3e38bd323a625c05"
+hash = "2ece240e2110c8f9da461fec93528768e0280363d23a43c6cefbb56722978a91"
 metafile = true
 
 [[files]]
