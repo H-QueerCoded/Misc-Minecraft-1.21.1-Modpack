@@ -935,7 +935,7 @@ metafile = true
 
 [[files]]
 file = "mods/control-freak.pw.toml"
-hash = "bf107e1100bd4756da63698e43198936806abe55852488222fee09314cc15150"
+hash = "b09353c65207cfc88c3339fb0afb87cea750262dff83898c3f31b5399d89e640"
 metafile = true
 
 [[files]]
