@@ -429,6 +429,10 @@ file = "config/notenoughanimations.json"
 hash = "f72dc2bce12a55066bd33e50c47b1ad33b1bdda65778cb5653d876e1fec3694d"
 
 [[files]]
+file = "config/obe.json"
+hash = "3fa3bee2c76823ed818977ebdf1de737a39184258b237f059798acee38c5c791"
+
+[[files]]
 file = "config/oritech-common.toml"
 hash = "02ada02406f1719564dd96ddb6e7afafe41d0ec498b71bc1c3d18b31c14461fc"
 
@@ -1593,6 +1597,11 @@ metafile = true
 [[files]]
 file = "mods/notenoughrecipebook.pw.toml"
 hash = "79c3af7dc622ba501f8bd3a1a5ea7d582c62f85edc16c6365cf09ea70e244a28"
+metafile = true
+
+[[files]]
+file = "mods/obe.pw.toml"
+hash = "0b0aca84fd9a5414b46747ed10727074371a44c3a5538b7c012faf208beb0263"
 metafile = true
 
 [[files]]
