@@ -44,7 +44,7 @@
 	world = true
 	mobs = true
 	client = true
-	experimental = false
+	experimental = true
 	oddities = true
 
 [automation]
@@ -1667,8 +1667,8 @@
 	#Big Stone Clusters for Granite, Diorite, and Andesite, like Quark pre-1.18
 	"Vanilla Stone Clusters" = false
 	#Allows placing variant blocks automatically via a selector menu triggered from a keybind
-	"Variant Selector" = false
-	"Villager Rerolling Rework" = false
+	"Variant Selector" = true
+	"Villager Rerolling Rework" = true
 
 	[experimental.adjustable_chat]
 		"Horizontal Shift" = 0

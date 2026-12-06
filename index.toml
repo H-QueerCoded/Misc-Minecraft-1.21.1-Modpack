@@ -462,7 +462,7 @@ hash = "8bddb5b165a483b32ae500bf42501474fd0084115664221c5fb578540b1155ae"
 
 [[files]]
 file = "config/quark-common.toml"
-hash = "b8be8cdac058c6d92f52f36cfb83363e2b856b46ca3bcf13c40e83423fe83311"
+hash = "6e823a95655b5b2c70cf5d6573980284ed977e32b93faccb01cf14011b0b2fcb"
 
 [[files]]
 file = "config/reachbehind-server.toml"
@@ -632,6 +632,16 @@ hash = "ff37fc309857d2fcdbecd145580140a86e3bcdcecb0e62965d4b781d94eb5c2d"
 metafile = true
 
 [[files]]
+file = "mods/ae2-modular-energy-units.pw.toml"
+hash = "cb954d2d640bca970aeea690bf11f33028a82564473e3bf03641b5ee3362ec54"
+metafile = true
+
+[[files]]
+file = "mods/ae2-pattern-restocker.pw.toml"
+hash = "a078a37b2914520b41e47f865dc143f82142c89ba1cbc665649bbb1cdc247684"
+metafile = true
+
+[[files]]
 file = "mods/ae2-tangible-bookmarks.pw.toml"
 hash = "5d2040f9bfb57931fb8266e89dd911b4856519e853340b8cda595c562b4eaabb"
 metafile = true
@@ -639,6 +649,11 @@ metafile = true
 [[files]]
 file = "mods/ae2.pw.toml"
 hash = "e5a4c0315e40bab4b2ba410dd5d2dd8b7662eaea525c1b2e6bebfa35fe3e71c7"
+metafile = true
+
+[[files]]
+file = "mods/ae2helpers.pw.toml"
+hash = "f0f3c0a2043de2b5142f17c7dbb78356afcabef4b9582faab9832a668125cd41"
 metafile = true
 
 [[files]]
@@ -839,6 +854,11 @@ metafile = true
 [[files]]
 file = "mods/bookshelf-lib.pw.toml"
 hash = "68d6016fa3707c434b3aca5db041c7518c70feb53d0183faa2502cc6efd4c827"
+metafile = true
+
+[[files]]
+file = "mods/budding-nether-quartz.pw.toml"
+hash = "1963f75cf939c7515c0640fa847ec57879409ffb8003f54346f44df99c5bdb24"
 metafile = true
 
 [[files]]
@@ -1424,6 +1444,11 @@ metafile = true
 [[files]]
 file = "mods/merequester.pw.toml"
 hash = "b93a8c2cb2ec7515207f9ad906cb9a500744f7d270c6409ddbf2dd1a02640daa"
+metafile = true
+
+[[files]]
+file = "mods/mezzconfig.pw.toml"
+hash = "f1fecbcbee6806a14efb3bd38ccf10166b48004967fbe72b6c31224e5e9fc5ea"
 metafile = true
 
 [[files]]
