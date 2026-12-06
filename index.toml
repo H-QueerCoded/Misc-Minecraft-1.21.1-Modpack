@@ -1655,7 +1655,7 @@ metafile = true
 
 [[files]]
 file = "mods/particular-reforged.pw.toml"
-hash = "45d6f9ac203536d03136d75dff52c381daf72311af19bc12805a007b31c8f112"
+hash = "db41a7c1468ea4b50fbcb2635c299620e4564d9cc7b363f0f1e116cc4db827ed"
 metafile = true
 
 [[files]]
