@@ -1780,7 +1780,7 @@ metafile = true
 
 [[files]]
 file = "mods/reliquified-artifacts.pw.toml"
-hash = "5b36f54b38287951a128bcf9b357f9f9ff84ac7a62b53fa2101bb0255ce0c424"
+hash = "ec43f8771db8f39c8fda5def51c7d075ef6c7a2a4b17279267490f7eb5cb0255"
 metafile = true
 
 [[files]]
