@@ -1510,7 +1510,7 @@ metafile = true
 
 [[files]]
 file = "mods/modulation.pw.toml"
-hash = "7696a630e39ec4873c2e5027df54b774bc11f3da2d2617cbf7c512d6778758e1"
+hash = "e52959ac6446c83e71e238fa50fd02c910d9c4147b567361cdfea08b0bf7c39c"
 metafile = true
 
 [[files]]
