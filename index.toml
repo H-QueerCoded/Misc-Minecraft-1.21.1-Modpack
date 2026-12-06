@@ -262,7 +262,7 @@ hash = "b6c85cb392f799ed932ffe8d6051f48a283a0df3f8674acf4f8d89341836e686"
 
 [[files]]
 file = "config/fml.toml"
-hash = "ed186f0052e4d8565e8b5cecfe8fe0e7c6b22a4f4787fe60ca5d6fefe2f483ac"
+hash = "4298bff03d6026dbab9f465a87032520aa76e69ad57cc71f8d00ed3438991a60"
 
 [[files]]
 file = "config/friendsandfoes.json"
@@ -462,7 +462,7 @@ hash = "8bddb5b165a483b32ae500bf42501474fd0084115664221c5fb578540b1155ae"
 
 [[files]]
 file = "config/quark-common.toml"
-hash = "6e823a95655b5b2c70cf5d6573980284ed977e32b93faccb01cf14011b0b2fcb"
+hash = "9cb0005fee41b657e5078f6206dfcf8fcefaa8464a6fdb8edca6ee7de376761b"
 
 [[files]]
 file = "config/reachbehind-server.toml"
@@ -491,6 +491,10 @@ hash = "38ad6465608dd577493c081be47417a9d491be67cfd1e8cfeaa0ac4694d533bd"
 [[files]]
 file = "config/resourcepackoverrides.json"
 hash = "a0dfe6d35d70e7f3375f167234f1e0cf78df4a46d2daeb794774193ee335dc4a"
+
+[[files]]
+file = "config/retrorama.json"
+hash = "93d44f1f02c91e7ab1c9578cc7eb05a30f7cf26d8f0f97e14c8cc4590710176a"
 
 [[files]]
 file = "config/sawmill-common.toml"
@@ -1789,6 +1793,11 @@ metafile = true
 [[files]]
 file = "mods/respawning-animals.pw.toml"
 hash = "3e88d197a1ef48696cee4a7691155b50c27b8dd3bf14a1872780918e2362a4be"
+metafile = true
+
+[[files]]
+file = "mods/retrorama.pw.toml"
+hash = "cb0a41891907a43d1fa5d23fb594ba64e60129d4048b2028e4ae472556c071b6"
 metafile = true
 
 [[files]]

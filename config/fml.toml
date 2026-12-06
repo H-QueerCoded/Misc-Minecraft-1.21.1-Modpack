@@ -34,3 +34,4 @@ earlyWindowSquir = false
 	polymorph = ["-jei"]
 	ae2fct = ["-jei"]
 	ae2tb = ["-jei"]
+	ae2modularcells = ["-jei"]
