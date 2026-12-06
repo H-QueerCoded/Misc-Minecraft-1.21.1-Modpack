@@ -1356,7 +1356,7 @@
 [mobs]
 	Crabs = false
 	Forgotten = true
-	Foxhound = true
+	Foxhound = false
 	Shiba = true
 	Stonelings = false
 	Toretoise = true
