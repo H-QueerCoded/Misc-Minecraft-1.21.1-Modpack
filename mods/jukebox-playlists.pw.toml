@@ -1,0 +1,13 @@
+name = "Jukebox Playlists"
+filename = "jukeboxplaylists-1.0.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/lN6JdmKT/versions/zNxhVUP2/jukeboxplaylists-1.0.1.jar"
+hash-format = "sha512"
+hash = "cdad3339b97a2db97a5620b9de6b0599d74d2aa8f88f211365f34d42826e12616cd60d92fed81fa9f6f8642d2c42000c2a6f48dd478bfd84fc09fb2e638e4427"
+
+[update]
+[update.modrinth]
+mod-id = "lN6JdmKT"
+version = "zNxhVUP2"

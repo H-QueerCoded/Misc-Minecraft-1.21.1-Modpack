@@ -1354,6 +1354,11 @@ hash = "2649d9273df4a10cceeec5ca5d051a929df04f13d46d5418e8c2f226628219bb"
 metafile = true
 
 [[files]]
+file = "mods/jukebox-playlists.pw.toml"
+hash = "08611d9551797cd6a5fc8c549ffd8622d029220313d7498dac6c68db9c069d46"
+metafile = true
+
+[[files]]
 file = "mods/jungle-treehouse-village.pw.toml"
 hash = "b1154303f1513784ec1c482616c8ee5bb05efe996f7bfa29c1cd75277f28a9f3"
 metafile = true
