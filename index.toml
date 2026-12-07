@@ -1150,7 +1150,7 @@ metafile = true
 
 [[files]]
 file = "mods/every-compat.pw.toml"
-hash = "31883083979e7bb9439af3bf036ceefafd6c22ed3d98881dada573f7cdde9c98"
+hash = "99857db04ebd4c6fedbff4dede7032163f15ecd355699b3a496018e87bb967c5"
 metafile = true
 
 [[files]]
@@ -1395,7 +1395,7 @@ metafile = true
 
 [[files]]
 file = "mods/ldlib.pw.toml"
-hash = "3babadfb52c34fbffc34031551859d704856fa0c605c9ad602c375c67e8a48a1"
+hash = "10a80a4137ec5edc68bc01534fdab61440bf73d56c528f565d979e8d103ea9bf"
 metafile = true
 
 [[files]]
