@@ -710,7 +710,7 @@ metafile = true
 
 [[files]]
 file = "mods/amendments.pw.toml"
-hash = "77a64771394392c291b5eca89943972f3e9d42c0f66c01fc755d07c7a1bbc5cd"
+hash = "c2fb51dbf87b9d684fb3ce3a09bb15d210f8d65bd113e9de0e4d72ac36bf8a11"
 metafile = true
 
 [[files]]
