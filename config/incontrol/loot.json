@@ -1,6 +1,9 @@
 [
-    {
-        "mob": "minecraft:spider",
-        "remove": "e2s2:spider_egg"
-    }
+  {
+    "mob": [
+      "minecraft:spider",
+      "minecraft:cave_spider"
+    ],
+    "remove": "e2s2:spider_egg"
+  }
 ]

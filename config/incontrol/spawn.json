@@ -32,5 +32,10 @@
     "when": "onjoin",
     "mincount": 2,
     "result": "deny"
+  },
+  {
+    "mob": "minecraft:drowned",
+    "mincount": 10,
+    "result": "deny"
   }
 ]
