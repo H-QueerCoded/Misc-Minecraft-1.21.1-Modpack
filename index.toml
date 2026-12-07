@@ -518,7 +518,7 @@ hash = "df2f5f82cd136174167bf1febeaddfd2bf86ccf60c61d90afa56f81abe04d2cc"
 
 [[files]]
 file = "config/smarterfarmers-common.toml"
-hash = "b7b176461c4484b267d5aaab7f1e4b6cae9990b499313dcce84e7f32f109396e"
+hash = "b453fb23591f1a99d35cc61cf85b33dd2bfd9f9d2d98c6447cf55a1a0c1ff32f"
 
 [[files]]
 file = "config/sol_valheim_reforged-common.toml"
