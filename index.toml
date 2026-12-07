@@ -1515,7 +1515,7 @@ metafile = true
 
 [[files]]
 file = "mods/moonlight.pw.toml"
-hash = "a8f6a3c7c64622a647812fcb6948f3e81202a8f6f2fe9bbd252f678df8c87cbc"
+hash = "bb5f6ca342d78b5ca5a1c1fd0d31f0be6af40c0a9355fd5a75ee275c4b93e1c8"
 metafile = true
 
 [[files]]
