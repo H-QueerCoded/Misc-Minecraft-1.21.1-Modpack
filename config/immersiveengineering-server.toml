@@ -474,7 +474,7 @@
 		#The maximum size of a vein. Set to 0 to disable generation
 		# Default: 8
 		# Range: > 0
-		vein_size = 8
+		vein_size = 0
 		#The minimum Y coordinate this ore can spawn at
 		# Default: -32
 		# Range: > -2147483648

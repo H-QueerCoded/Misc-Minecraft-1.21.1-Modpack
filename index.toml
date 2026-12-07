@@ -54,7 +54,7 @@ hash = "2512b9c947342813ee667013941f07c3be8323ac4cb8d3d1686dd8530c7c66b1"
 
 [[files]]
 file = "config/almostunified/unification/materials.json"
-hash = "ab00b96c9c08c02ec162d862789fbb2414f1e21ad5c6ade7db07b6396fe83391"
+hash = "3d36b6d878256ca0359321c75048fffda71550f540982e2e51d670b1847d8b6f"
 
 [[files]]
 file = "config/alternatingflux-server.toml"
@@ -298,11 +298,11 @@ hash = "a6c9d147a51c9e432c5c74c00285cfc5ba8b6fa4a0c6686051a7168b158d0d7a"
 
 [[files]]
 file = "config/immersiveengineering-server.toml"
-hash = "15ea550d98437e84b58300bb848decc95612daae4ce5c13bb5576457a3bb97a8"
+hash = "bd83b0edee7f0fe4d415446992d7580eef3ccf9ecc5c64435db89d806f7a8c72"
 
 [[files]]
 file = "config/immersiveengineering-startup.toml"
-hash = "776cf15a4474e30ac7bdf944f44d0dca25851efad95b8d8055f3d3de29aad705"
+hash = "844b314915727b49e61ede84143ccb4f2fad03ae97539adb52ff6aefc1d337da"
 
 [[files]]
 file = "config/immersivepetroleum-server.toml"
@@ -1631,6 +1631,21 @@ metafile = true
 [[files]]
 file = "mods/oracle-index.pw.toml"
 hash = "ce3925472adf0c1abf2c102083d64039e0c63122246b69128000e2e92d02b79b"
+metafile = true
+
+[[files]]
+file = "mods/oreganized-armament.pw.toml"
+hash = "56ed47474b92f8a369241b5fb51ee524196754ce91691b207bca96b7958f5025"
+metafile = true
+
+[[files]]
+file = "mods/oreganized-core.pw.toml"
+hash = "770f33a32de717832274d413a4a886d47ea702ba2718c1bb8a7a3828e8ff634d"
+metafile = true
+
+[[files]]
+file = "mods/oreganized-plumbum.pw.toml"
+hash = "2122c37308f3bf008bd7a1f6e8e0863beef7a267ab3aea9c3bf74cade084a184"
 metafile = true
 
 [[files]]

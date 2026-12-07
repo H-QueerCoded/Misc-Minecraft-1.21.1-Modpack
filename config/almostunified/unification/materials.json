@@ -1,6 +1,7 @@
 {
   "mod_priorities": [
     "minecraft",
+    "oreganized",
     "immersiveengineering",
     "oritech",
     "crossroads",
@@ -32,11 +33,18 @@
     "c:wires/{material}"
   ],
   "ignored_tags": [],
-  "ignored_items": ["oritech:biosteel_ingot","e2s2:chilled_iron","e2s2:crushed_chilled_iron","crossroads:cast_iron_block"],
+  "ignored_items": [
+    "oritech:biosteel_ingot",
+    "e2s2:chilled_iron",
+    "e2s2:crushed_chilled_iron",
+    "crossroads:cast_iron_block"
+  ],
   "ignored_recipe_types": [
     "cucumber:shaped_tag"
   ],
-  "ignored_recipe_ids": [],
+  "ignored_recipe_ids": [
+    "minecraft:raw_iron_block"
+  ],
   "recipe_viewer_hiding": true,
   "loot_unification": true,
   "ignored_loot_tables": []

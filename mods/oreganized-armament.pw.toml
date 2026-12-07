@@ -1,0 +1,13 @@
+name = "Oreganized Armament"
+filename = "Oreganized Armament 5.5.0+mc1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/QYHZcaIZ/versions/gCbREDxS/Oreganized%20Armament%205.5.0%2Bmc1.21.1.jar"
+hash-format = "sha512"
+hash = "b2646859e92ff035231918b19c23a4813a0cd28f0bc656356cb57a0e736dd762ac2cb58ad963fe282b6f82c6927ee20815c6bc944b0453041e499f63684313ed"
+
+[update]
+[update.modrinth]
+mod-id = "QYHZcaIZ"
+version = "gCbREDxS"

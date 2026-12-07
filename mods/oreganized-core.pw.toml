@@ -1,0 +1,13 @@
+name = "Oreganized Core"
+filename = "Oreganized Core 5.5.0+mc1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/FP06GTKF/versions/waCHKzVz/Oreganized%20Core%205.5.0%2Bmc1.21.1.jar"
+hash-format = "sha512"
+hash = "d09e22c1eee0e9c4f0b705c11c4d6f3944fe9d94d24470d297f5ea701bd154a6d38664a95aea0bcc4146b73f45c34bc1c51b376f0a1536ab0254686fcd2c42ee"
+
+[update]
+[update.modrinth]
+mod-id = "FP06GTKF"
+version = "waCHKzVz"
