@@ -1,9 +1,0 @@
-{
-  "type": "hephaestus:casting_basin",
-  "input": {
-    "amount": 810,
-    "id": "hephaestus:molten_zinc"
-  },
-  "result": "create:zinc_block",
-  "time": 200
-}

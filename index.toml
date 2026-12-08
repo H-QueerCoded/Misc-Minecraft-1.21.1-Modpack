@@ -1584,6 +1584,11 @@ hash = "73eb1b11f9d84863c4b2b1c90114a9693b43ef26c3a0cf5b998022144f13557b"
 metafile = true
 
 [[files]]
+file = "mods/aluminium.pw.toml"
+hash = "7b5a5a7acfe0922e5df7acde0a0bae679bcc484bf547a5ba86d37ad7f92afe58"
+metafile = true
+
+[[files]]
 file = "mods/ambient-environment.pw.toml"
 hash = "92a2077fb3d27df20550d579d14c43b1feaa605796b217efb7a9d4bdd727f3bf"
 metafile = true
