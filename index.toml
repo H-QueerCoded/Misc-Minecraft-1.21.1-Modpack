@@ -1633,11 +1633,6 @@ hash = "2e5f7e96450ed1c9f094784926ef1c296c46cf1bbc76c309e50bb62ed825a4fc"
 metafile = true
 
 [[files]]
-file = "mods/aquatic-breeding.pw.toml"
-hash = "bb2d9cb473ac258569e8833bee20fcc97844f9c78616b6e00d89563e5033008e"
-metafile = true
-
-[[files]]
 file = "mods/architectury-api.pw.toml"
 hash = "21347d7f9c96cebacb7238dbef2670e2906a11572606016c8184e9485947dacc"
 metafile = true
@@ -1838,11 +1833,6 @@ hash = "b6b702e432d0a9089ab5ccbf0c83951f6afe1315822c668659b8b04e4f3b99f7"
 metafile = true
 
 [[files]]
-file = "mods/corn-delight.pw.toml"
-hash = "c7d7ee14a057fc2c5b1e36af8da13f4e702f15109d5bc247daa4246ca8302dc3"
-metafile = true
-
-[[files]]
 file = "mods/countereds-end-portals.pw.toml"
 hash = "26af64f8a3b88d0a1a5c94e9d5e12194eba090151218d2cda93a0c40ddd46f40"
 metafile = true
@@ -1915,6 +1905,11 @@ metafile = true
 [[files]]
 file = "mods/crossroads.pw.toml"
 hash = "984c0c6c4b90e6ef22fd473c2a6dfcd27aef2f04d4b24c06598a78b871f15f18"
+metafile = true
+
+[[files]]
+file = "mods/cultural-delights.pw.toml"
+hash = "07405961487e4b3d3c094205097b204e4ac18b7205374813201d07a22f6f531c"
 metafile = true
 
 [[files]]
