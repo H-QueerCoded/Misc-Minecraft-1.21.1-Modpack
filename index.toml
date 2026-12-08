@@ -161,6 +161,10 @@ file = "config/chickensshed.json"
 hash = "892908fc9a7cb390cb7937574cb3ef31bdf405988f552bac75bbbcbdccbda7fe"
 
 [[files]]
+file = "config/clutterbestiary_config.json"
+hash = "b3fbff1581c86e33dbb7b6155491d3080f3ac35cc4a0f2d606d41dedd89bad5d"
+
+[[files]]
 file = "config/copperagebackport.json"
 hash = "f71a73454fe686b435acf2028e5490de884980a13c7a298df38231c9e94b9998"
 
@@ -1781,6 +1785,11 @@ metafile = true
 [[files]]
 file = "mods/cloth-config.pw.toml"
 hash = "75181b55e0407d1fca1e2f346c6501f919f5109545990ddfb66db9cd1b771f8a"
+metafile = true
+
+[[files]]
+file = "mods/clutterbestiary.pw.toml"
+hash = "8a2ce163308d37d7d9a357e0bc5e96a9d3004034f3a2afa3b9d65b4307c1672e"
 metafile = true
 
 [[files]]
