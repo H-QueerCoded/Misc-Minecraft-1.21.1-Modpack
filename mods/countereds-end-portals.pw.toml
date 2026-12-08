@@ -1,0 +1,13 @@
+name = "Countered's End Portals"
+filename = "countereds_end_portals-neoforge-1.0.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/M9tbv2jn/versions/sHK4xuou/countereds_end_portals-neoforge-1.0.1.jar"
+hash-format = "sha512"
+hash = "3e93f72a3716a9e0b57d0feaeb087e5c6f3120d25c07a3530aa0c284ddbb73801208082f271aedb12602d2cdabdd1b6f10cf82b71bc4143b5f047a91fc88f8e5"
+
+[update]
+[update.modrinth]
+mod-id = "M9tbv2jn"
+version = "sHK4xuou"

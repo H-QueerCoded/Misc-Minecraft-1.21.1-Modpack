@@ -953,6 +953,11 @@ hash = "c7d7ee14a057fc2c5b1e36af8da13f4e702f15109d5bc247daa4246ca8302dc3"
 metafile = true
 
 [[files]]
+file = "mods/countereds-end-portals.pw.toml"
+hash = "26af64f8a3b88d0a1a5c94e9d5e12194eba090151218d2cda93a0c40ddd46f40"
+metafile = true
+
+[[files]]
 file = "mods/craft-config.pw.toml"
 hash = "9849c97a0d287156f7ac78ef8b8cfdac1e8eb4638a0b391be205418b49b0aed2"
 metafile = true
