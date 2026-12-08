@@ -1079,6 +1079,11 @@ hash = "02108e486442ddadbecc15151bb83f98cb8228833266cccb27152d13fdec54eb"
 metafile = true
 
 [[files]]
+file = "mods/easel-does-it.pw.toml"
+hash = "1dc50b5ec232dd762c4237b410e7e84c9febc2f03fda6147c204cea7ef76def6"
+metafile = true
+
+[[files]]
 file = "mods/easy-anvils.pw.toml"
 hash = "9f511e824978b45d8d90244e921dafcbb9bc01d1e4aced66afac71740ffa5ff6"
 metafile = true
@@ -1231,11 +1236,6 @@ metafile = true
 [[files]]
 file = "mods/fzzy-config.pw.toml"
 hash = "f2849c357f9c82d017ff71c6d5e91ac8e51d6b0f2de9e7ae8d95bfb81759cd63"
-metafile = true
-
-[[files]]
-file = "mods/gallery.pw.toml"
-hash = "b98c428b3eaca3332047b113673235526418fcc1d2b55e660dc4308d73b85ae5"
 metafile = true
 
 [[files]]
