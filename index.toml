@@ -840,7 +840,7 @@ metafile = true
 
 [[files]]
 file = "mods/biome-music.pw.toml"
-hash = "573acf7bca6da7a522178c3f3e8a1739a4cf74015c05552cb878b06281c34455"
+hash = "12d56697c2350c0bd9669e35bd87fba89984cfc0016be1cc3ec0eb05b876a3bc"
 metafile = true
 
 [[files]]
@@ -1265,7 +1265,7 @@ metafile = true
 
 [[files]]
 file = "mods/guide-shelf.pw.toml"
-hash = "e3c6a4166455dfed60bf848feaa049baa95d2d525ab7989ee57d71908d8f492a"
+hash = "bb06f69fb4e24f6bedba8ff7fae335f3b381809564073af4ec89a6e042f13b4b"
 metafile = true
 
 [[files]]
