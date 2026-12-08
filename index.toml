@@ -643,11 +643,6 @@ hash = "ff37fc309857d2fcdbecd145580140a86e3bcdcecb0e62965d4b781d94eb5c2d"
 metafile = true
 
 [[files]]
-file = "mods/ae2-modular-energy-units.pw.toml"
-hash = "cb954d2d640bca970aeea690bf11f33028a82564473e3bf03641b5ee3362ec54"
-metafile = true
-
-[[files]]
 file = "mods/ae2-pattern-restocker.pw.toml"
 hash = "a078a37b2914520b41e47f865dc143f82142c89ba1cbc665649bbb1cdc247684"
 metafile = true
