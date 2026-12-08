@@ -834,6 +834,11 @@ hash = "a4c595c147f06581211b021f46fa1eb6c6388ddca2647c824036eacc8fd6367a"
 metafile = true
 
 [[files]]
+file = "mods/biome-cleaner.pw.toml"
+hash = "f3b2e063123277aebdd897b14ffdea3cbac5c9722d2e020b59bd31e1f752365a"
+metafile = true
+
+[[files]]
 file = "mods/biome-music.pw.toml"
 hash = "12d56697c2350c0bd9669e35bd87fba89984cfc0016be1cc3ec0eb05b876a3bc"
 metafile = true
