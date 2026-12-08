@@ -710,11 +710,6 @@ hash = "4195acd6b49ba08e5a2dccafae7993a35abad4f88db0bcbc85ec2320efa24653"
 metafile = true
 
 [[files]]
-file = "mods/animal-garden-capybara.pw.toml"
-hash = "971132428adfb9a56f14339e05cbef644572e67f880d4a733e260256c5bc2289"
-metafile = true
-
-[[files]]
 file = "mods/animal-garden-manatee.pw.toml"
 hash = "0e08d28cc3450f34006c389a2abe16438182e833c3f98ac94a0d715d15840935"
 metafile = true
@@ -872,6 +867,11 @@ metafile = true
 [[files]]
 file = "mods/caelus.pw.toml"
 hash = "992b0dca9683f225fc774d779762d18a009f2d82b9d051e7c0b55a33a95d9238"
+metafile = true
+
+[[files]]
+file = "mods/capybara-uam.pw.toml"
+hash = "9055c43562b43f3ef88ec4f2cfed533ff6253b8695e77a65a30de9f680e8f155"
 metafile = true
 
 [[files]]
