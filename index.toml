@@ -918,6 +918,11 @@ hash = "62960c4bdf7d3fc4a60b4959360342b7a3af5b7ac054091121b336b8716887ba"
 metafile = true
 
 [[files]]
+file = "mods/complementary-nautilus.pw.toml"
+hash = "8c5b3807608ff5fed67eb117787e2d291b65cac4cb1c889d1cbb4e26fab0fbdd"
+metafile = true
+
+[[files]]
 file = "mods/contraption-lights.pw.toml"
 hash = "04721fe7db5c7e1586325cc56cec9c25b5d713ce7062a74f95e2df0b0c88001e"
 metafile = true

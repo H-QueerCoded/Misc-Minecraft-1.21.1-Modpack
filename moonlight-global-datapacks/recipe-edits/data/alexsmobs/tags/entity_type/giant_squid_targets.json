@@ -2,9 +2,6 @@
   "__comment": "all non-player, non-guardian targets of the giant squid mob.",
   "replace": false,
   "values": [
-    "upgrade_aquatic:perch",
-    "upgrade_aquatic:pike",
-    "unusual_fish:beaked_herring",
     "unusual_fish:blindsailfin",
     "unusual_fish:hatchet_fish",
     "nautec:abyssal_maw",
