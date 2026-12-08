@@ -586,7 +586,7 @@ hash = "7bc031c317ad4e1215de5aabf0acbc9c7d99387e58e82e9ac1d25992bb2f4dbd"
 
 [[files]]
 file = "config/vinery-common.toml"
-hash = "654dfe38970c2ed51667504674ad7dda71a4073055db3d1d3bb04913cf198301"
+hash = "091d18a1e5b7d18b5725ce960c8bd9ab16d1e0f28909f115c04cdceebd395bd9"
 
 [[files]]
 file = "config/visiting-villagers-common.toml"

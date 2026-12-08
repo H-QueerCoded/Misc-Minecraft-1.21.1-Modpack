@@ -87,7 +87,7 @@
 	#Chance in percent that the wandering winemaker spawns when a spawn is attempted.
 	# Default: 50
 	# Range: 0 ~ 100
-	spawnChance = 50
+	spawnChance = 0
 	#The wandering winemaker arrives with mules.
 	spawnWithMules = true
 	#Time between spawn attempts in ticks. 24000 ticks = 1 day.
