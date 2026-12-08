@@ -1084,6 +1084,11 @@ hash = "dc24e814f0794ed8cf8e16e6667736049e0763b4204369e07787559007cbcbbd"
 metafile = true
 
 [[files]]
+file = "mods/dynamic-village.pw.toml"
+hash = "2bcb5fbe083f3ace39698e890255eb0758116e395fb211d136c8a12369b529e0"
+metafile = true
+
+[[files]]
 file = "mods/e2s2.pw.toml"
 hash = "02108e486442ddadbecc15151bb83f98cb8228833266cccb27152d13fdec54eb"
 metafile = true
