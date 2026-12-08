@@ -609,11 +609,6 @@ file = "config/zfastnoise.mixin.properties"
 hash = "3897b6dfd4c32c63d597ec8631a71db69278f4d474b496e5610a452b9f3357b5"
 
 [[files]]
-file = "mods/abnormals-delight.pw.toml"
-hash = "afe15b7cef01239738641eaddfd0bafb9cd269624b891b39bc05e925a3365506"
-metafile = true
-
-[[files]]
 file = "mods/accessible-step.pw.toml"
 hash = "0a29963989ee266df0d14affbab7b080e48e1d03630c242edd3e32e19ced44eb"
 metafile = true
@@ -2006,11 +2001,6 @@ metafile = true
 [[files]]
 file = "mods/unusual-fish.pw.toml"
 hash = "b8b37ae172fcdd377ad422ba1bcadc10e2439ee36f66642d689d4d4b571b0904"
-metafile = true
-
-[[files]]
-file = "mods/upgrade-aquatic.pw.toml"
-hash = "09bbef89f8f99a1d499e60f4973cca3c46ccb0bf54eeb89723e7af5c739310eb"
 metafile = true
 
 [[files]]
