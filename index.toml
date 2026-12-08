@@ -1239,11 +1239,6 @@ hash = "35779b39ddc06059ec483b33de2ecfdc3adb95c0a49e69b6701fb0024827e2f5"
 metafile = true
 
 [[files]]
-file = "mods/gigeresque.pw.toml"
-hash = "29b7e184783ef77517e99d665be2d14332491bea31dfca96c6dbc1f761598e27"
-metafile = true
-
-[[files]]
 file = "mods/glodium.pw.toml"
 hash = "8b30d03470cc27030f42b6719cdb8975f163ed336fc8592f0277a4291bb08aec"
 metafile = true
