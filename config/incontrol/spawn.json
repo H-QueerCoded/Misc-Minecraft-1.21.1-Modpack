@@ -23,17 +23,6 @@
     "result": "deny"
   },
   {
-    "mob": "upgrade_aquatic:thrasher",
-    "mincount": 20,
-    "result": "deny"
-  },
-  {
-    "mob": "upgrade_aquatic:great_thrasher",
-    "when": "onjoin",
-    "mincount": 2,
-    "result": "deny"
-  },
-  {
     "mob": "minecraft:drowned",
     "mincount": 10,
     "result": "deny"

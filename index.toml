@@ -322,7 +322,7 @@ hash = "88e146c9af71325ec6cf164771692e3ba570350706a6a8114e964120532878ce"
 
 [[files]]
 file = "config/incontrol/spawn.json"
-hash = "2b21b9fcf4d859e5b9c3771efadb690edd4c619b19549bfe371d03ea51e0eae5"
+hash = "7a23ac4cd5ca0211f9010cb265caedeae971000833d8d80342c9fa2443f18f25"
 
 [[files]]
 file = "config/item_descriptions.toml"
@@ -2173,10 +2173,6 @@ hash = "f1424c9a7a883604cbc3c4d0b092c66d33ff6d38761a4d6c45c9cd0b56b1b083"
 metafile = true
 
 [[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/abnormals_delight/recipe/silver_knife.json"
-hash = "d263784d413763fd1faa94d1311b116cbd83c36555c2a9ae04978f6ccfe0e6ea"
-
-[[files]]
 file = "moonlight-global-datapacks/recipe-edits/data/accessories/tags/item/charm.json"
 hash = "fc1d819fefe0f52e6ac1f402fa10622189e52332ceb7a95db373e1b79aaf47a3"
 
@@ -2186,11 +2182,11 @@ hash = "4e56abebf0265f3040e28d8b9fce95951a536b6a7e6de7f21d1d5213cb02b434"
 
 [[files]]
 file = "moonlight-global-datapacks/recipe-edits/data/alexsmobs/tags/entity_type/giant_squid_targets.json"
-hash = "86703a6b747af4b30616100f8e8e5a87c4bddc4a97aec49a0415ba40ae113a0c"
+hash = "fb945512a26091dc957c7502ff3f3c7eaecc43f0f98a900dd5ce8abc28af5950"
 
 [[files]]
 file = "moonlight-global-datapacks/recipe-edits/data/alexsmobs/tags/entity_type/mimic_octopus_fears.json"
-hash = "0dee91f3de2f4a8ea2e910948573324e81838dcc626caecf718566e1786eb6ab"
+hash = "b1201752a437a7e4eb84717b664abb74693f8ae85d0a3ab5cd45f70d20e61b93"
 
 [[files]]
 file = "moonlight-global-datapacks/recipe-edits/data/c/tags/item/foods/edible_when_placed.json"
@@ -2987,10 +2983,6 @@ hash = "5e246cf999f7d8e13e9923d7608ad9823af4855a1489f87af9f5c33e30addb06"
 [[files]]
 file = "moonlight-global-datapacks/recipe-edits/data/sol_valheim_reforged/tags/item/not_food.json"
 hash = "b0df238f09c99a0fb9226038af2af1bf933096623f266e3b5edd90261753f9b3"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/upgrade_aquatic/tags/entity_type/thrasher_sonar_targets.json"
-hash = "fa9d0c532bbcc254314ba83cce171ea5a57c83bd17fc9a34fa35e6cd1fc5f444"
 
 [[files]]
 file = "moonlight-global-datapacks/recipe-edits/pack.mcmeta"
