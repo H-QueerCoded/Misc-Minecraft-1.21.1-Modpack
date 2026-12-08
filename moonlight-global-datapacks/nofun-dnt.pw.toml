@@ -1,6 +1,6 @@
 name = "NoFun DnT"
 filename = "NoFun DnT v1.1.zip"
-side = "both"
+side = "server"
 pin = true
 
 [download]

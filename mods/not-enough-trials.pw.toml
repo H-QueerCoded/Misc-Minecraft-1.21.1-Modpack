@@ -1,13 +1,13 @@
 name = "Not Enough Trials"
-filename = "NotEnoughTrials-1.21-v7.0-Neoforge.jar"
+filename = "NotEnoughTrials-1.21-v7.1-Neoforge.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "3fe0e9e2169072189d7925781527ef5009737037"
+hash = "ffbbcba31cd08680d8e7ef16096cc443be3f58d5"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9945634
+file-id = 9994699
 project-id = 1126706

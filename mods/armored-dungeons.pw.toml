@@ -1,13 +1,13 @@
 name = "Armored Dungeons"
-filename = "ArmoredDungeons-1.7.1-McNeoForge1.21.1.jar"
+filename = "ArmoredDungeons-1.7.2-McNeoForge1.21.1.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/NGBHbJzQ/versions/6GHMT7kH/ArmoredDungeons-1.7.1-McNeoForge1.21.1.jar"
+url = "https://cdn.modrinth.com/data/NGBHbJzQ/versions/BT9E9xoH/ArmoredDungeons-1.7.2-McNeoForge1.21.1.jar"
 hash-format = "sha512"
-hash = "b4eb1b177861357b3364ae1b3cec9f2f557ade8e328867c93839d74f5cd5266d2c131219dc280e5eb2c798917983b39197024db9b436554f54070c981f4b5e85"
+hash = "5dd2cbe1cebe19d987991a352a1e5256483bddcfb9a811d6e13b8e48f2f98f09107edc480d79057a0b69588ce3940766703615e936adad2c24a50d0aab4b761a"
 
 [update]
 [update.modrinth]
 mod-id = "NGBHbJzQ"
-version = "6GHMT7kH"
+version = "BT9E9xoH"

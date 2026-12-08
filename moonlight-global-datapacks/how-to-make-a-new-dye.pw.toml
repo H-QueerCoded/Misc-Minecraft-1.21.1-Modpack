@@ -1,6 +1,6 @@
 name = "How to make a new dye"
 filename = "how_to_make_a_new_dye-1.0.0-datapack-1.21.1.zip"
-side = "both"
+side = "server"
 
 [download]
 url = "https://cdn.modrinth.com/data/4kyqJn5j/versions/Ff2XXKlO/how_to_make_a_new_dye-1.0.0-datapack-1.21.1.zip"

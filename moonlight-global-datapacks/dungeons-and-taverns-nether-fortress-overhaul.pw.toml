@@ -1,6 +1,6 @@
 name = "Dungeons and Taverns Nether Fortress Overhaul"
 filename = "DnT Nether Fortress Overhaul 2.5.1.zip"
-side = "both"
+side = "server"
 pin = true
 
 [download]

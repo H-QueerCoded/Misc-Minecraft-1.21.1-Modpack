@@ -1,6 +1,6 @@
 name = "Dungeons and Taverns Jungle Temple Overhaul"
 filename = "DnT Jungle Temple Replacement.zip"
-side = "both"
+side = "server"
 pin = true
 
 [download]

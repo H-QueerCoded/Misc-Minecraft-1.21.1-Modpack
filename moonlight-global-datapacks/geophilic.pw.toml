@@ -1,6 +1,6 @@
 name = "Geophilic"
 filename = "Geophilic v3.7.dp.zip"
-side = "both"
+side = "server"
 pin = true
 
 [download]

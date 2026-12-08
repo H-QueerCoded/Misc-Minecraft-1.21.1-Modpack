@@ -1,6 +1,6 @@
 name = "Free The End"
 filename = "free-the-end-1.20-1.21.11.zip"
-side = "both"
+side = "server"
 pin = true
 
 [download]
