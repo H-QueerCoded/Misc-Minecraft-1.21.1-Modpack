@@ -1004,6 +1004,11 @@ hash = "dcaf5f2e28db0b9a127d0167456832341045ddc9aec058c3d9fcf53f618d2404"
 metafile = true
 
 [[files]]
+file = "mods/cristel-lib.pw.toml"
+hash = "08a334ae5565e122d26b819cba16ce784776a10fe100ab2b22de72a5a2bac653"
+metafile = true
+
+[[files]]
 file = "mods/crossroads.pw.toml"
 hash = "984c0c6c4b90e6ef22fd473c2a6dfcd27aef2f04d4b24c06598a78b871f15f18"
 metafile = true
@@ -1971,6 +1976,11 @@ metafile = true
 [[files]]
 file = "mods/toast-control.pw.toml"
 hash = "fa20fcc5ccc407316719932b62a59b7caa6829c28c28b7fd149ea82aa838b68f"
+metafile = true
+
+[[files]]
+file = "mods/towns-and-towers.pw.toml"
+hash = "a9afe82b3d1b4975dd9f8b3272898450aeb29365678b3779059977301f88c101"
 metafile = true
 
 [[files]]
