@@ -970,6 +970,11 @@ hash = "d9da6eb607351b0667e98eca68ff3fe3e5106cded14cb9c089147528d2fc35bb"
 metafile = true
 
 [[files]]
+file = "mods/create-estrogen.pw.toml"
+hash = "2e6b4b91ba3df20af4e4ff370a1ee2cd97211b066cd09c2c9f801ec96d592b63"
+metafile = true
+
+[[files]]
 file = "mods/create-ratatouille.pw.toml"
 hash = "a8ee3f904904738b7b87b032e17739fb76752e6a0080b8f7d435b91f236aaaf3"
 metafile = true
@@ -1162,6 +1167,11 @@ metafile = true
 [[files]]
 file = "mods/essentialsmod.pw.toml"
 hash = "79f9459660d5ad1d24632108b404f9f25e5d6ff4aa43b4c3c85abcdbddcc8044"
+metafile = true
+
+[[files]]
+file = "mods/estrogen.pw.toml"
+hash = "77ff717a26667119935730227356d7b56a8b97c7129797a1f06f5354562103b8"
 metafile = true
 
 [[files]]
