@@ -1000,6 +1000,11 @@ hash = "dcaf5f2e28db0b9a127d0167456832341045ddc9aec058c3d9fcf53f618d2404"
 metafile = true
 
 [[files]]
+file = "mods/createhydraulics.pw.toml"
+hash = "69ffa7abf1486f867d23ce48f304aff18bb2c19b2ac88ebc9bba927ab18665eb"
+metafile = true
+
+[[files]]
 file = "mods/cristel-lib.pw.toml"
 hash = "08a334ae5565e122d26b819cba16ce784776a10fe100ab2b22de72a5a2bac653"
 metafile = true

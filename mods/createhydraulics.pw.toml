@@ -1,0 +1,13 @@
+name = "Create: Hydraulics"
+filename = "createhydraulics-1.21.1-1.0.1-betaRC.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/iPiJOoXV/versions/sl5h5kr1/createhydraulics-1.21.1-1.0.1-betaRC.jar"
+hash-format = "sha512"
+hash = "0ccc61e740a9b530fa581fed31800151d38036c1d7a16a2f41a6b435b26683056df4cc791e07017fd7f63778e3d9b30bae6fa573fe834dcfa596f67729bf3372"
+
+[update]
+[update.modrinth]
+mod-id = "iPiJOoXV"
+version = "sl5h5kr1"
