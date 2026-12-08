@@ -1585,6 +1585,11 @@ hash = "e5e98cd5b63adeec29a60e22ea5699c28118daef8e69fce99dd7dbe150c48f3b"
 metafile = true
 
 [[files]]
+file = "mods/mutant-monsters-x-not-enough-trials.pw.toml"
+hash = "8e72ea32e094b47efd7fad8d42b944db0f6b9213cc320fdfbdbee02bd39185d2"
+metafile = true
+
+[[files]]
 file = "mods/mutant-monsters.pw.toml"
 hash = "e672245ac368cb42b521a0be668fed61a5b5129d25eec7b8db7722e8f49e2292"
 metafile = true

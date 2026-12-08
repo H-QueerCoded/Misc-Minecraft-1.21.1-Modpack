@@ -1,0 +1,13 @@
+name = "Mutant Monsters X Not Enough Trials"
+filename = "MutantMonstersXNET-1.21-v1.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "4231b450e23c0f47f8752c031437362ff2d87cb7"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9729489
+project-id = 1815644
