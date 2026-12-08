@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [],
+  "remove": [
+    "#artifacts:slot/face",
+    "goety:targeting_monocle",
+    "relics:piglin_mask"
+  ]
+}

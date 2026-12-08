@@ -1,0 +1,10 @@
+{
+  "__comment": "all non-player, non-guardian targets of the giant squid mob.",
+  "replace": false,
+  "values": [
+    "unusual_fish:blindsailfin",
+    "unusual_fish:hatchet_fish",
+    "nautec:abyssal_maw",
+    "nautec:silt_skipper"
+  ]
+}

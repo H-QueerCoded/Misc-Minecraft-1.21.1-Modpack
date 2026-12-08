@@ -386,7 +386,7 @@ hash = "8642fd83d4c24f1f8bf973fd42d25d5fa5ec6ebf8a03166a814a371ff59367de"
 
 [[files]]
 file = "config/moonlight-common.toml"
-hash = "ce17e22174f8d796e792c87dbe7c2cff8360686edfb59080adf905e26df144ea"
+hash = "9d6ff4415a0edeac0a2e077ca31e333f36ec59b176507e7bfd2059657cd55255"
 
 [[files]]
 file = "config/more_immersive_wires-common.toml"
@@ -603,6 +603,895 @@ hash = "ea1fa91de03d8f6f3c36b0c6cef77375a8365790ac0acb63fd558643d54d677f"
 [[files]]
 file = "config/zfastnoise.mixin.properties"
 hash = "3897b6dfd4c32c63d597ec8631a71db69278f4d474b496e5610a452b9f3357b5"
+
+[[files]]
+file = "datapacks/dungeons-and-taverns-end-castle-standalone.pw.toml"
+hash = "0f36cd054fd9cb5ff369dc443fa6af65f893d4c7661d2a5a7e14f6b504471ff2"
+metafile = true
+
+[[files]]
+file = "datapacks/dungeons-and-taverns-jungle-temple-overhaul.pw.toml"
+hash = "d34426e551f0c8bc91fe68f871ddf685c227ada7c2120904b9f64ca95f816148"
+metafile = true
+
+[[files]]
+file = "datapacks/dungeons-and-taverns-nether-fortress-overhaul.pw.toml"
+hash = "21cd9f8e05721e490f9b8c0cd630efe1a0f98888f6533f0e0d94c452f0b9b028"
+metafile = true
+
+[[files]]
+file = "datapacks/dungeons-and-taverns-ocean-monument-overhaul.pw.toml"
+hash = "be66f41ee7c72fbeb4eae860cd7e1a9fa7d2eb6342812972cbd3ee45884982af"
+metafile = true
+
+[[files]]
+file = "datapacks/free-the-end.pw.toml"
+hash = "def7ff89ddf91499ce6f03b5899628f9ceef51e714721c3afcc8bcabb6722491"
+metafile = true
+
+[[files]]
+file = "datapacks/geophilic.pw.toml"
+hash = "5279e7f3bf3a3d027fffbdad8cc9a32248663ef1e2af1857412546a823545dfc"
+metafile = true
+
+[[files]]
+file = "datapacks/global-trades.pw.toml"
+hash = "66ed697c2d2b745df3cbf9bcb903198957e23e97ee6b2039b0b34a208233d3c6"
+metafile = true
+
+[[files]]
+file = "datapacks/how-to-make-a-new-dye.pw.toml"
+hash = "59fac373fca61b2f9b15fa3bdb8f1f35d2cb619028af488bf18dbf9e3afd745a"
+metafile = true
+
+[[files]]
+file = "datapacks/improved-enchanting-lite/data/improvedenchanting/enchantment/cubism.json"
+hash = "6dab85cac863c7a25cd305c007e4ea494baf616430cfeab9fe1d69692d29f077"
+
+[[files]]
+file = "datapacks/improved-enchanting-lite/data/improvedenchanting/enchantment/illagers_bane.json"
+hash = "ad3c0c06bd98162f0b9f14353bb213ec26ada854885aba462b6eacf80e2d172d"
+
+[[files]]
+file = "datapacks/improved-enchanting-lite/data/improvedenchanting/tags/enchantment/in_enchanting_table.json"
+hash = "e45be0542e0177a1306e5d76777811179b016ac53341f27574d1ca3ea0cd3ee6"
+
+[[files]]
+file = "datapacks/improved-enchanting-lite/data/improvedenchanting/tags/enchantment/non_treasure.json"
+hash = "83743f37c6fdf31bb72e4bc85e25c926d41e96ed90ea01ee254910f741544913"
+
+[[files]]
+file = "datapacks/improved-enchanting-lite/pack.mcmeta"
+hash = "05e85711341a545f3c44630f4bdd68e7c16e9928a2bbd7220a2fc5fa30663349"
+
+[[files]]
+file = "datapacks/nofun-dnt.pw.toml"
+hash = "a4c2eea8264b2fe25f5bae466ce4a26883b45c1ef9f95f98cd5c10a604a9c409"
+metafile = true
+
+[[files]]
+file = "datapacks/recipe-edits/data/accessories/tags/item/charm.json"
+hash = "fc1d819fefe0f52e6ac1f402fa10622189e52332ceb7a95db373e1b79aaf47a3"
+
+[[files]]
+file = "datapacks/recipe-edits/data/accessories/tags/item/face.json"
+hash = "4e56abebf0265f3040e28d8b9fce95951a536b6a7e6de7f21d1d5213cb02b434"
+
+[[files]]
+file = "datapacks/recipe-edits/data/alexsmobs/tags/entity_type/giant_squid_targets.json"
+hash = "fb945512a26091dc957c7502ff3f3c7eaecc43f0f98a900dd5ce8abc28af5950"
+
+[[files]]
+file = "datapacks/recipe-edits/data/alexsmobs/tags/entity_type/mimic_octopus_fears.json"
+hash = "b1201752a437a7e4eb84717b664abb74693f8ae85d0a3ab5cd45f70d20e61b93"
+
+[[files]]
+file = "datapacks/recipe-edits/data/c/tags/item/foods/edible_when_placed.json"
+hash = "339583783e0b1a723ddac7246430b5b01d279ba0211718217a05f9aeedbd1767"
+
+[[files]]
+file = "datapacks/recipe-edits/data/c/tags/item/mushrooms.json"
+hash = "1c3cffe2aebf23d6034625c683c5bda6edacde42a6a04d4c363fb4ad7e7b2484"
+
+[[files]]
+file = "datapacks/recipe-edits/data/create/recipe/andesite_casing.json"
+hash = "b029e8e3c42dfea5f911fb3c1df8a6f41e8f1e99147e62bb87f3f6d17271fe5c"
+
+[[files]]
+file = "datapacks/recipe-edits/data/create/recipe/brass_casing.json"
+hash = "b58ebb954b593ced86f290b33fe744cb28c1502a3505e0048466fdc0fd40b470"
+
+[[files]]
+file = "datapacks/recipe-edits/data/create/recipe/contraption_controls.json"
+hash = "ddc019ae42dd6011cd311e16c2f231e9f5585f696bbe6ca4705e4677fa4c6ba7"
+
+[[files]]
+file = "datapacks/recipe-edits/data/create/recipe/controller_rail.json"
+hash = "d74cf379f7f342e5e7e1d57e4ad90c9b2de53183cc753c35eb9f1351e4180c4f"
+
+[[files]]
+file = "datapacks/recipe-edits/data/create/recipe/copper_casing.json"
+hash = "9180740fdbed2d84ade4dc7639bb12570a34e74986f73cc2d0e46585514a1094"
+
+[[files]]
+file = "datapacks/recipe-edits/data/create/recipe/industrial_iron_block_from_ingots_iron_stonecutting.json"
+hash = "91b75fee2139dbd872b001d18539ff3f0d4af83e81bdcc6b40956d95f26f0a18"
+
+[[files]]
+file = "datapacks/recipe-edits/data/create/recipe/mixing/brass_ingot.json"
+hash = "3ed49a23df1e49a582c5478e6ef68faf622c59598b94729cda7bbd79ec64cd77"
+
+[[files]]
+file = "datapacks/recipe-edits/data/create/recipe/railway_casing.json"
+hash = "e8349e63a4af1f066c6655de1255271c572247bba592475586ff28f2aca6fef0"
+
+[[files]]
+file = "datapacks/recipe-edits/data/create/recipe/rose_quartz_block.json"
+hash = "5c8cb0a47e4062ed7d7de086ef152bc2f8bb2f96641f4fc3786afc5e0a3a6373"
+
+[[files]]
+file = "datapacks/recipe-edits/data/create/recipe/rose_quartz_tiles.json"
+hash = "9f1be91ded67ad21a39e63c9ca04e445e96a10496a9e015ea9cde271d1b75726"
+
+[[files]]
+file = "datapacks/recipe-edits/data/create/recipe/track.json"
+hash = "63f8f8d0a1ccdfb8fd57f989646db451dbf21e04877965378888384ab43be17c"
+
+[[files]]
+file = "datapacks/recipe-edits/data/create/recipe/train_controls.json"
+hash = "ab770866fd1e51953c330425f5a871fcbf4cea092cf8797ea9a1b61cf11caea0"
+
+[[files]]
+file = "datapacks/recipe-edits/data/create/recipe/train_signal.json"
+hash = "e282fed7b3baac5c5e39386ecaee14b6ce2216556413e98874ca983723579076"
+
+[[files]]
+file = "datapacks/recipe-edits/data/create/recipe/weathered_iron_block_from_ingots_iron_stonecutting.json"
+hash = "1e3b9f2852a439ec751db4abcdfe2993efbf93f2f1a06b2b06e359c38dc66843"
+
+[[files]]
+file = "datapacks/recipe-edits/data/create/tags/item/sleepers.json"
+hash = "04fd356b430f0d918588f7a31182b2565744dcfa85b1c01acdce16d76f88c8ca"
+
+[[files]]
+file = "datapacks/recipe-edits/data/create_train_physics/data_maps/block/engine_fuels.json"
+hash = "5e89b7bda8571abeeacb5beadbc8391ea191c00594efb27c608e936a77b711e0"
+
+[[files]]
+file = "datapacks/recipe-edits/data/create_train_physics/tags/block/train_motor.json"
+hash = "a25373dd03f64b3337e219c057a400a394549612bfbfbb1e1abccc9486574318"
+
+[[files]]
+file = "datapacks/recipe-edits/data/curios/tags/item/charm.json"
+hash = "70bdec1026c67851f2f0c9a1822ddeaae3d938c19711d8beaf472e62ef59b235"
+
+[[files]]
+file = "datapacks/recipe-edits/data/curios/tags/item/head.json"
+hash = "77a3a697672b6bcf1ecd67af1ec7b1a432953d0a91d7d008beb9059efea1fac8"
+
+[[files]]
+file = "datapacks/recipe-edits/data/curios/tags/item/prism_monocle.json"
+hash = "bdafbcaab2ade55cf7afdd70b9aab2b35bf6c277d9fa21af4608f75bdd834be1"
+
+[[files]]
+file = "datapacks/recipe-edits/data/e2s2/chests/dragon_treasure.json"
+hash = "6bd9a8df006c05cd6bbb1b3a095ba8d18f8613758afd25b2788f882ea8fc2e8d"
+
+[[files]]
+file = "datapacks/recipe-edits/data/enderscape/worldgen/configured_feature/scattered_shadoline_ore.json"
+hash = "a9c982083005dbe3bfeb2d573835c4ca3b3e1f3776fad714cdd539b792cb56bd"
+
+[[files]]
+file = "datapacks/recipe-edits/data/enderscape/worldgen/configured_feature/shadoline_ore.json"
+hash = "0b3c8a2b19f472de82f13a2a9252caf01ca86bf2dbd07d3b1ebc3115f487cfea"
+
+[[files]]
+file = "datapacks/recipe-edits/data/farmersdelight/tags/item/pies.json"
+hash = "8fc628cdb713196a41a4cec866b6c0ce6750fad78d5f03c69ccad9154fddd963"
+
+[[files]]
+file = "datapacks/recipe-edits/data/halcyon/recipe/mod_integration/oritech/synthesis/electrum.json"
+hash = "059db5ad73a556797fcd55e979029d231b08a73263b076257734b635e0a3e52d"
+
+[[files]]
+file = "datapacks/recipe-edits/data/hephaestus/recipe/smeltery/alloying/brass.json"
+hash = "0a0f860d9acaeaf0e0b144a853b19b6057dc255e8837ebb1c55e6e75907dc94d"
+
+[[files]]
+file = "datapacks/recipe-edits/data/hephaestus/recipe/smeltery/alloying/netherite.json"
+hash = "7ec6b33036b49b8389c8f2ad55fdfe4b8db57da37801a7600b12dab8d0ec5f73"
+
+[[files]]
+file = "datapacks/recipe-edits/data/hephaestus/recipe/smeltery/casting/basin/aluminum/block_cast.json"
+hash = "2654f956f0da2a2fad792a0a805a2b7555add0f4406b44436292b7b89e30ae96"
+
+[[files]]
+file = "datapacks/recipe-edits/data/hephaestus/recipe/smeltery/casting/basin/brass/block_cast.json"
+hash = "f0df2f140c63104c669c16e1caa44dd0f187db795e54882156e113a28277e63b"
+
+[[files]]
+file = "datapacks/recipe-edits/data/hephaestus/recipe/smeltery/casting/basin/bronze/block_cast.json"
+hash = "5c662e40e0f4eac52f2ec70d91a407097bb52f002999ed2bda966bf2d4a351e7"
+
+[[files]]
+file = "datapacks/recipe-edits/data/hephaestus/recipe/smeltery/casting/basin/constantan/block_cast.json"
+hash = "1cc99df0c41437147fb99db813bb7720d35e4afd32519412185efa940c87f789"
+
+[[files]]
+file = "datapacks/recipe-edits/data/hephaestus/recipe/smeltery/casting/basin/electrum/block_cast.json"
+hash = "b45a753946b04274309393cd47585483ce577457ddba04d48dc9f4b88caa1e47"
+
+[[files]]
+file = "datapacks/recipe-edits/data/hephaestus/recipe/smeltery/casting/basin/lead/block_cast.json"
+hash = "d22653452ba298fef1cd2233e67b31d70253829f49aadbb51528e1aaa9094caa"
+
+[[files]]
+file = "datapacks/recipe-edits/data/hephaestus/recipe/smeltery/casting/basin/nickel/block_cast.json"
+hash = "baf786e1b545aae1c55cc7c9f2ab4499d96af60318a305ff9decb998f7cca425"
+
+[[files]]
+file = "datapacks/recipe-edits/data/hephaestus/recipe/smeltery/casting/basin/platinum/block.json"
+hash = "56999759145870590a57fb739b011a116733bb0d89d45db318a2238cefa3f9aa"
+
+[[files]]
+file = "datapacks/recipe-edits/data/hephaestus/recipe/smeltery/casting/basin/silver/block_cast.json"
+hash = "ab8fd3048a725582ac4834a1d439a014b3228a30f0602d12149c30a968a4bc37"
+
+[[files]]
+file = "datapacks/recipe-edits/data/hephaestus/recipe/smeltery/casting/basin/tin/block_cast.json"
+hash = "85f2816daea1ac67afdb45865e36013441485451ee65585076d80b925a6a9da3"
+
+[[files]]
+file = "datapacks/recipe-edits/data/hephaestus/recipe/smeltery/casting/basin/uranium/block_cast.json"
+hash = "85153ec6c29b9a382a13609fac9d631b85e0ed64998933e330b9dc8f91424037"
+
+[[files]]
+file = "datapacks/recipe-edits/data/hephaestus/recipe/smeltery/casting/basin/zinc/block_cast.json"
+hash = "5d3bfb8208f3406e27b2099d09d66df56d4b7666db0943c06e9aafec2abca707"
+
+[[files]]
+file = "datapacks/recipe-edits/data/hephaestus/recipe/smeltery/casting/table/aluminum/ingot_cast.json"
+hash = "d54c67cf5868c446cee0f3c976a9b28ce419924f3d686a30cf5d2089c4a39810"
+
+[[files]]
+file = "datapacks/recipe-edits/data/hephaestus/recipe/smeltery/casting/table/aluminum/nugget_cast.json"
+hash = "bc56ff205b469e755b3fa97e7fb50bbc16918f982ea6a8eba7c80e607242320a"
+
+[[files]]
+file = "datapacks/recipe-edits/data/hephaestus/recipe/smeltery/casting/table/aluminum/plate_cast.json"
+hash = "98108de5287d314da848274303bd3803d9769bb176f0e7919e91bb1d5fe6821b"
+
+[[files]]
+file = "datapacks/recipe-edits/data/hephaestus/recipe/smeltery/casting/table/aluminum/rod_cast.json"
+hash = "2f7ac131d1d12ebcfdd19879c2a590fa0ad021301118e4654010a26d9d852705"
+
+[[files]]
+file = "datapacks/recipe-edits/data/hephaestus/recipe/smeltery/casting/table/brass/ingot_cast.json"
+hash = "4d21908c05813909131ec61fc673e4b48ffca79d10ee2723e6b1890fe403d91d"
+
+[[files]]
+file = "datapacks/recipe-edits/data/hephaestus/recipe/smeltery/casting/table/brass/nugget_cast.json"
+hash = "c4d1bc2ee404273bfbd22a49995c14a5ca5b328bf98d304f4429053789a78eda"
+
+[[files]]
+file = "datapacks/recipe-edits/data/hephaestus/recipe/smeltery/casting/table/brass/plate_cast.json"
+hash = "10d3b8483cf3a5d2014033d4a8d474d2c1f71543cc48c118c1f33d91511bd2f2"
+
+[[files]]
+file = "datapacks/recipe-edits/data/hephaestus/recipe/smeltery/casting/table/bronze/ingot_cast.json"
+hash = "dbab7b059204af8a81d57e72005a997d23a6dfaa7e2950f6cdf92d0a2fc77c9a"
+
+[[files]]
+file = "datapacks/recipe-edits/data/hephaestus/recipe/smeltery/casting/table/bronze/nugget_cast.json"
+hash = "fbaffa714c6a8c5f5fdb04ecb1ed0055375ebb6ad3de9a62f12f84ca88f5f1c3"
+
+[[files]]
+file = "datapacks/recipe-edits/data/hephaestus/recipe/smeltery/casting/table/constantan/ingot_cast.json"
+hash = "42163af4aad706549706db0939727d59f00dce1f4d83e9014e03d332622f4f3e"
+
+[[files]]
+file = "datapacks/recipe-edits/data/hephaestus/recipe/smeltery/casting/table/constantan/nugget_cast.json"
+hash = "dfd42ccaa8394625dcad4d7f280df517373b635f3f824d7bd366a162ea13aaa6"
+
+[[files]]
+file = "datapacks/recipe-edits/data/hephaestus/recipe/smeltery/casting/table/constantan/plate_cast.json"
+hash = "d979b6a1371f8780d013a10543a9bb6c4cce91ce1a484d68e67520efcdd3c7b3"
+
+[[files]]
+file = "datapacks/recipe-edits/data/hephaestus/recipe/smeltery/casting/table/constantan/rod_cast.json"
+hash = "7d8349b01c7d8bce23538af4c9084dd8c4cb8eae9fd285d090d94b939655df49"
+
+[[files]]
+file = "datapacks/recipe-edits/data/hephaestus/recipe/smeltery/casting/table/electrum/ingot_cast.json"
+hash = "6d384fab1fbf2608082aadc337b6c44c077b72784e5408dbc6e51ee08db6da07"
+
+[[files]]
+file = "datapacks/recipe-edits/data/hephaestus/recipe/smeltery/casting/table/electrum/nugget_cast.json"
+hash = "c8d6edeffc81b2c0e8a994761365377fde73211784cf878e6e83123f9d0e81d9"
+
+[[files]]
+file = "datapacks/recipe-edits/data/hephaestus/recipe/smeltery/casting/table/electrum/plate_cast.json"
+hash = "f397069a5b3d97e6b39b2b09f2e0f944d74fdc15d315fb0be542361a60117832"
+
+[[files]]
+file = "datapacks/recipe-edits/data/hephaestus/recipe/smeltery/casting/table/electrum/rod_cast.json"
+hash = "da9d2e0b462fbd8a41c3b813a6233a99c6d577613c04f72a1fb15d259faddff1"
+
+[[files]]
+file = "datapacks/recipe-edits/data/hephaestus/recipe/smeltery/casting/table/lead/ingot_cast.json"
+hash = "3e9f206c0079dae4f54ec557d32b8433946f5b135d922fc4f07c3edfc8c561b6"
+
+[[files]]
+file = "datapacks/recipe-edits/data/hephaestus/recipe/smeltery/casting/table/lead/nugget_cast.json"
+hash = "421abf79d2ca6661017527b906a911beb98fb7ebe451afe67f263d414563a9f9"
+
+[[files]]
+file = "datapacks/recipe-edits/data/hephaestus/recipe/smeltery/casting/table/lead/plate_cast.json"
+hash = "747d20b1769d621d99824928de449ab4c96f021ae3df20b02c72bc3d2f10b8e8"
+
+[[files]]
+file = "datapacks/recipe-edits/data/hephaestus/recipe/smeltery/casting/table/lead/rod_cast.json"
+hash = "205e28145744f9c3b6e4b75b8efed56fc82a69def33f678e4fe0ece8800f5ca6"
+
+[[files]]
+file = "datapacks/recipe-edits/data/hephaestus/recipe/smeltery/casting/table/nickel/ingot_cast.json"
+hash = "bf79c1f5ed6f35cc084218b132eb962b49ceb005eaba5771509cc7b656e53339"
+
+[[files]]
+file = "datapacks/recipe-edits/data/hephaestus/recipe/smeltery/casting/table/nickel/nugget_cast.json"
+hash = "9045ddcc615e665110de1aa9d8c332cd94d1f95bb1ee64c513396e08cfadab6f"
+
+[[files]]
+file = "datapacks/recipe-edits/data/hephaestus/recipe/smeltery/casting/table/nickel/plate_cast.json"
+hash = "ad4af5df695afc0003f0c88b32dc4deb4ec2c789b4f13b9eac3ac1cd984d10cb"
+
+[[files]]
+file = "datapacks/recipe-edits/data/hephaestus/recipe/smeltery/casting/table/nickel/rod_cast.json"
+hash = "f855757285fc8a597505d184f16c5071b7720f6fbde74a03c1e56d9f346fac1c"
+
+[[files]]
+file = "datapacks/recipe-edits/data/hephaestus/recipe/smeltery/casting/table/platinum/ingot_cast.json"
+hash = "4a59a4b836c172f23daffff8b89343290001952fac829cd0bad3ab5f0df804c2"
+
+[[files]]
+file = "datapacks/recipe-edits/data/hephaestus/recipe/smeltery/casting/table/platinum/nugget_cast.json"
+hash = "42e7ae70b877dc65acba0ad23d946b0aea71a74bdbf61319f600ee508855d187"
+
+[[files]]
+file = "datapacks/recipe-edits/data/hephaestus/recipe/smeltery/casting/table/silver/ingot_cast.json"
+hash = "900b16f8cb1938b234d0624e664bcefe0495b0052839757438052510e4827414"
+
+[[files]]
+file = "datapacks/recipe-edits/data/hephaestus/recipe/smeltery/casting/table/silver/nugget_cast.json"
+hash = "55e7402a14376bca518334ed896ff44025285ab6ffc566f8e485458ab5555f4c"
+
+[[files]]
+file = "datapacks/recipe-edits/data/hephaestus/recipe/smeltery/casting/table/silver/plate_cast.json"
+hash = "db4cbc44b6ad38461a071a3d9dcc44b6819d0b188a46c59ef862c83d8a211dfc"
+
+[[files]]
+file = "datapacks/recipe-edits/data/hephaestus/recipe/smeltery/casting/table/silver/rod_cast.json"
+hash = "2968b91a37be82c5c7cc11b1dadd7b23ba1139d319780554f0c0b37f8971ca44"
+
+[[files]]
+file = "datapacks/recipe-edits/data/hephaestus/recipe/smeltery/casting/table/tin/ingot_cast.json"
+hash = "9d5ef35d845ec828588af2ec31df34935d2c86297d1d0d696dde68702c924f4d"
+
+[[files]]
+file = "datapacks/recipe-edits/data/hephaestus/recipe/smeltery/casting/table/tin/nugget_cast.json"
+hash = "c046664c6bae0c778dc57a8e8d4226e28821c6099fad95584395dbe0648f93a5"
+
+[[files]]
+file = "datapacks/recipe-edits/data/hephaestus/recipe/smeltery/casting/table/uranium/ingot_cast.json"
+hash = "907814ea0c8291f4f66a14a92c7345fadcd27c8654473603f19f700aa8080d39"
+
+[[files]]
+file = "datapacks/recipe-edits/data/hephaestus/recipe/smeltery/casting/table/uranium/nugget_cast.json"
+hash = "7c8360d3f0037ada68fc35ebd168ca0f307ff7fb168fc0d712678f59f5c4ccbe"
+
+[[files]]
+file = "datapacks/recipe-edits/data/hephaestus/recipe/smeltery/casting/table/uranium/plate_cast.json"
+hash = "354aee90a4134486621f7ac883c5e3da674f188e28c71b5ff6656214c2b384ad"
+
+[[files]]
+file = "datapacks/recipe-edits/data/hephaestus/recipe/smeltery/casting/table/uranium/rod_cast.json"
+hash = "4a15e6e5c4fe218e8cb726332139a093350a6a168def78cf4532d545fc22742f"
+
+[[files]]
+file = "datapacks/recipe-edits/data/hephaestus/recipe/smeltery/casting/table/zinc/ingot_cast.json"
+hash = "72715917e519d89bb8c835732287827ff376e1449d68bf155fc667cb9e3d148b"
+
+[[files]]
+file = "datapacks/recipe-edits/data/hephaestus/recipe/smeltery/casting/table/zinc/nugget_cast.json"
+hash = "54f98ec75ae1302aa44458fb992d9724f184cb0eca97d63b82745cc58900bc5b"
+
+[[files]]
+file = "datapacks/recipe-edits/data/hephaestus/recipe/smeltery/melting/aluminum/block.json"
+hash = "adeab1da282a1606687e83ab12ff4b7f7f46ed5c000981e74bb4c317b8fe1e1e"
+
+[[files]]
+file = "datapacks/recipe-edits/data/hephaestus/recipe/smeltery/melting/aluminum/dust.json"
+hash = "b768cfa4373d88d803be60d5d3aa61f6299f36d31de4b70e3501b2cbfc3404ba"
+
+[[files]]
+file = "datapacks/recipe-edits/data/hephaestus/recipe/smeltery/melting/aluminum/ingot.json"
+hash = "1bd55d6df8a4abbad88e49f070fa96c978a88ea8f76a816a506847df792703f9"
+
+[[files]]
+file = "datapacks/recipe-edits/data/hephaestus/recipe/smeltery/melting/aluminum/nugget.json"
+hash = "0d15f9d28f169d32ee0baf239bdde720ac1fd4da466473d4e26ff2f0d1cb191f"
+
+[[files]]
+file = "datapacks/recipe-edits/data/hephaestus/recipe/smeltery/melting/aluminum/plate.json"
+hash = "27b233634682a867b06e38ed1e67f9db105603bc8ab13b84d02798df64aba3ca"
+
+[[files]]
+file = "datapacks/recipe-edits/data/hephaestus/recipe/smeltery/melting/aluminum/raw.json"
+hash = "ce74d54bed6cc239416d3d5c805977d4e9cf1b21d4fe3fe52bb1ce29f67cb064"
+
+[[files]]
+file = "datapacks/recipe-edits/data/hephaestus/recipe/smeltery/melting/aluminum/raw_block.json"
+hash = "2ab724d2ab3ceaae67f4361aa3292b6eecf5886326a8154c55bb4cd8ce8751e1"
+
+[[files]]
+file = "datapacks/recipe-edits/data/hephaestus/recipe/smeltery/melting/aluminum/rod.json"
+hash = "62c2efb499e5d532b9dbde9c41bef02024855152482bfc5438fe0355cb319bd0"
+
+[[files]]
+file = "datapacks/recipe-edits/data/hephaestus/recipe/smeltery/melting/brass/block.json"
+hash = "8915423391cc3d90dffbf9b0c79043192da049075fcab985b7dc28a730adc55e"
+
+[[files]]
+file = "datapacks/recipe-edits/data/hephaestus/recipe/smeltery/melting/brass/ingot.json"
+hash = "97cab804234368e6df8e77cc2152c72577921cd144a07e9d3b071c6d1f402d5c"
+
+[[files]]
+file = "datapacks/recipe-edits/data/hephaestus/recipe/smeltery/melting/brass/nugget.json"
+hash = "08c859016dc0d2d8a2983130935be9d3b328b8fac2c1477b024efcd7641ac9c2"
+
+[[files]]
+file = "datapacks/recipe-edits/data/hephaestus/recipe/smeltery/melting/brass/plate.json"
+hash = "9fe8cf98ff852d37515735e54e849d8bc93a9ef6828e5fbc0db8c9aebfdb9027"
+
+[[files]]
+file = "datapacks/recipe-edits/data/hephaestus/recipe/smeltery/melting/bronze/block.json"
+hash = "cc74d7bd6dc4b52cf90cb8a46fb968a99f9fbabc252dcc892cd8f70454073642"
+
+[[files]]
+file = "datapacks/recipe-edits/data/hephaestus/recipe/smeltery/melting/bronze/ingot.json"
+hash = "99e20c540abe85aa56cb51fa73d96cdb6c07128201a6e67a1686a1388cc830f5"
+
+[[files]]
+file = "datapacks/recipe-edits/data/hephaestus/recipe/smeltery/melting/bronze/nugget.json"
+hash = "dfa52b38a85f9105b89ff1eca1d1e569368f9e5d83c3cf4079e0fea9dcf7e4a2"
+
+[[files]]
+file = "datapacks/recipe-edits/data/hephaestus/recipe/smeltery/melting/constantan/block.json"
+hash = "0c7df5e60c514bd66138d4f68ba01f4932ff55d45b3921c30ea3ae4ea506ef2c"
+
+[[files]]
+file = "datapacks/recipe-edits/data/hephaestus/recipe/smeltery/melting/constantan/dust.json"
+hash = "25168257b35b6c0a0f60345bded7d6fe79c1fd69c32d63e8532def7cc19fb673"
+
+[[files]]
+file = "datapacks/recipe-edits/data/hephaestus/recipe/smeltery/melting/constantan/ingot.json"
+hash = "56af939430fb97ac877a4a73b2243aae1a3436e904c002d71c5953685ce455b9"
+
+[[files]]
+file = "datapacks/recipe-edits/data/hephaestus/recipe/smeltery/melting/constantan/nugget.json"
+hash = "6ce16eab07f766dd1546ec8ccd095c88a79e19cb2a707b490c02428b56d2eac9"
+
+[[files]]
+file = "datapacks/recipe-edits/data/hephaestus/recipe/smeltery/melting/constantan/plate.json"
+hash = "152aa27b7a50355636b4a3d2479cd87bead5d3c0147764194dfe4f35ad7863ef"
+
+[[files]]
+file = "datapacks/recipe-edits/data/hephaestus/recipe/smeltery/melting/constantan/rod.json"
+hash = "7a5f5d79838cfbb978cd9af762fd3a0d81ce31950ccddf6ea02e1b93885ee11d"
+
+[[files]]
+file = "datapacks/recipe-edits/data/hephaestus/recipe/smeltery/melting/electrum/block.json"
+hash = "11cd2157a885756489aad51388aa8d1eff7d181e24ecb775498a9f8a12aa1c39"
+
+[[files]]
+file = "datapacks/recipe-edits/data/hephaestus/recipe/smeltery/melting/electrum/dust.json"
+hash = "caa60c5865fe29981c3689c783e38673cd44ce6bc8eb6fb140c0d5b148a3b5b0"
+
+[[files]]
+file = "datapacks/recipe-edits/data/hephaestus/recipe/smeltery/melting/electrum/ingot.json"
+hash = "73193591b0e388af4f64b209eb06f51c6fdbeebda3b8c6197972205ae1be2e1d"
+
+[[files]]
+file = "datapacks/recipe-edits/data/hephaestus/recipe/smeltery/melting/electrum/nugget.json"
+hash = "2d6f327aaaa900f5de8bf27fa25a993db8674335a7088d17d63d5123c528e36b"
+
+[[files]]
+file = "datapacks/recipe-edits/data/hephaestus/recipe/smeltery/melting/electrum/plate.json"
+hash = "42af67ad8b300631d2a7d72c5c2c94cb6ce1b839d0863b1b1e374d01d9e5bbc0"
+
+[[files]]
+file = "datapacks/recipe-edits/data/hephaestus/recipe/smeltery/melting/electrum/rod.json"
+hash = "c4a1fcf6bafd8e714eac7d3c52010ee428af63100c41638fc6dbb16fbc744a28"
+
+[[files]]
+file = "datapacks/recipe-edits/data/hephaestus/recipe/smeltery/melting/invar/block.json"
+hash = "374b2f3eeaaa5f96576aca59faf28d3eab873c97d283d69e8db2aca2f42e71ef"
+
+[[files]]
+file = "datapacks/recipe-edits/data/hephaestus/recipe/smeltery/melting/lead/block.json"
+hash = "eab76acf1e2ff2732f7ac8b5caa34b2daf0c8ff4972bef013548950383e03a01"
+
+[[files]]
+file = "datapacks/recipe-edits/data/hephaestus/recipe/smeltery/melting/lead/dust.json"
+hash = "f8b188bd66115e8c60bcd56370db1ef86396f937d1130d0a3f45867cf19c7af7"
+
+[[files]]
+file = "datapacks/recipe-edits/data/hephaestus/recipe/smeltery/melting/lead/ingot.json"
+hash = "e82d3f738c67b0bbf3d6189a5ac38dd2e60df5a573cee7c9ae0a6bb0ea3bae79"
+
+[[files]]
+file = "datapacks/recipe-edits/data/hephaestus/recipe/smeltery/melting/lead/nugget.json"
+hash = "bdb43a547733b9799eaad8c23db443ddf18578b08195cefa82fad3ebba2251ce"
+
+[[files]]
+file = "datapacks/recipe-edits/data/hephaestus/recipe/smeltery/melting/lead/plate.json"
+hash = "8547210415fec173a746115c97d599ddbf1b1fd73f7821d66c28b803f4d08a9a"
+
+[[files]]
+file = "datapacks/recipe-edits/data/hephaestus/recipe/smeltery/melting/lead/raw.json"
+hash = "ae4a8fa52d3da50c15fe32b187724334b2840a4b15652b8a91d9ef02515bb579"
+
+[[files]]
+file = "datapacks/recipe-edits/data/hephaestus/recipe/smeltery/melting/lead/raw_block.json"
+hash = "7e32f1d502ad9f190daaaf24676946cbf367c7908796c8ede7e438c608c48858"
+
+[[files]]
+file = "datapacks/recipe-edits/data/hephaestus/recipe/smeltery/melting/lead/rod.json"
+hash = "82f3b3e7c5ebb03ec61177aada653d0b5f796fa1b9af1fe04acb0cd07e1234a7"
+
+[[files]]
+file = "datapacks/recipe-edits/data/hephaestus/recipe/smeltery/melting/nickel/block.json"
+hash = "1fd8233bc74bd9bab1d632132f2d98d783da10a7dca6366f41bd562d0b9bd246"
+
+[[files]]
+file = "datapacks/recipe-edits/data/hephaestus/recipe/smeltery/melting/nickel/dust.json"
+hash = "a39316bc6fdbff06b8daad451316749dafb3f771f8ae83e5cc92061c23c9a27c"
+
+[[files]]
+file = "datapacks/recipe-edits/data/hephaestus/recipe/smeltery/melting/nickel/ingot.json"
+hash = "ecddd8bbd79f31f1a138f6496361491f0d85b0218d7a785f0845e015a677bc17"
+
+[[files]]
+file = "datapacks/recipe-edits/data/hephaestus/recipe/smeltery/melting/nickel/nugget.json"
+hash = "1c10fdb97a055bb3fb346bbecd4f189f1052fb7036a05ee6c24eb9ae5b7457c2"
+
+[[files]]
+file = "datapacks/recipe-edits/data/hephaestus/recipe/smeltery/melting/nickel/plate.json"
+hash = "43a7acf290201aa649eb879b87ae7ba20dd5da7b202f0490e93b9e29b913efe5"
+
+[[files]]
+file = "datapacks/recipe-edits/data/hephaestus/recipe/smeltery/melting/nickel/raw.json"
+hash = "13b324ddacc2b7d68f66e25b9329c83ca138ba4b4175a44a643e6c6832a158df"
+
+[[files]]
+file = "datapacks/recipe-edits/data/hephaestus/recipe/smeltery/melting/nickel/raw_block.json"
+hash = "8c466fcc10893169af4634e76dd21aa7aa3022469a30b94f70ff990e8b5074eb"
+
+[[files]]
+file = "datapacks/recipe-edits/data/hephaestus/recipe/smeltery/melting/nickel/rod.json"
+hash = "df9f21b8f7c17334b92592e3776fc8290266514296fb17481fd78cdc94187b87"
+
+[[files]]
+file = "datapacks/recipe-edits/data/hephaestus/recipe/smeltery/melting/platinum/block.json"
+hash = "cdde4e6fb3293390002e4f609f04865a2ae6f0c9b8aa6e21f00d899397af2aef"
+
+[[files]]
+file = "datapacks/recipe-edits/data/hephaestus/recipe/smeltery/melting/platinum/dust.json"
+hash = "4081d90815a4e06c52ed8bce264f96db4f24b07d937e5ff32c4e266b3021e227"
+
+[[files]]
+file = "datapacks/recipe-edits/data/hephaestus/recipe/smeltery/melting/platinum/ingot.json"
+hash = "c8cd58cf1b195dadcf0fa1da66bc0ce3ed43c8d39fd108b9667e8e54edd80bc0"
+
+[[files]]
+file = "datapacks/recipe-edits/data/hephaestus/recipe/smeltery/melting/platinum/nugget.json"
+hash = "436b20e97ab13563005f20f24699091d4da500e13e21e273a9269875e4037877"
+
+[[files]]
+file = "datapacks/recipe-edits/data/hephaestus/recipe/smeltery/melting/platinum/raw.json"
+hash = "b99c691abec8369e9de510209edfbc450849a6adea45ebbf8cdd508063417e4a"
+
+[[files]]
+file = "datapacks/recipe-edits/data/hephaestus/recipe/smeltery/melting/platinum/raw_block.json"
+hash = "3439a16f848534cc49c982602e4540fadeb02ab2711c57e6b2004949a96c53c2"
+
+[[files]]
+file = "datapacks/recipe-edits/data/hephaestus/recipe/smeltery/melting/silver/block.json"
+hash = "0105a4c19aad5b773d07c689ae14e8141bda50b22c17b4b8684f21108e30f8af"
+
+[[files]]
+file = "datapacks/recipe-edits/data/hephaestus/recipe/smeltery/melting/silver/dust.json"
+hash = "20209faa246dabbcddd7c0a1a369a057c3899cfaa16e3113e0586f920ad0de80"
+
+[[files]]
+file = "datapacks/recipe-edits/data/hephaestus/recipe/smeltery/melting/silver/ingot.json"
+hash = "a426f9a5bcde3073b6b36f18ad62cb5474d352859c50f9028d84c2a8f26a5246"
+
+[[files]]
+file = "datapacks/recipe-edits/data/hephaestus/recipe/smeltery/melting/silver/nugget.json"
+hash = "c94c17317a7a4c2870ea3bba0e9195f77e0514b82dff532364466faf710a679c"
+
+[[files]]
+file = "datapacks/recipe-edits/data/hephaestus/recipe/smeltery/melting/silver/plate.json"
+hash = "5819b73b35bd1e88185f8af67a53a274c2a6fd6493c004f6c8ff4d79476ad219"
+
+[[files]]
+file = "datapacks/recipe-edits/data/hephaestus/recipe/smeltery/melting/silver/raw.json"
+hash = "97cdaee4e2ac588a3cf7d41ff638f453b879c509414018091e2adb1321856f5b"
+
+[[files]]
+file = "datapacks/recipe-edits/data/hephaestus/recipe/smeltery/melting/silver/raw_block.json"
+hash = "5243876361a3df2df97c05a47e3af04f2da8dcedf042215c6bda6e210a1a9170"
+
+[[files]]
+file = "datapacks/recipe-edits/data/hephaestus/recipe/smeltery/melting/silver/rod.json"
+hash = "a56a8b628a9279acac2ba404d2835f0d84b7e03ceec79a7876260aa8e825a756"
+
+[[files]]
+file = "datapacks/recipe-edits/data/hephaestus/recipe/smeltery/melting/tin/block.json"
+hash = "e24437904a87735b81a6abfe70f6389dedb921a22805c9da9bfff799a90e4e05"
+
+[[files]]
+file = "datapacks/recipe-edits/data/hephaestus/recipe/smeltery/melting/tin/dust.json"
+hash = "904ece519a2c41d42c6659ddc79510c8c12229eae31de5d0044052a016dbd8dd"
+
+[[files]]
+file = "datapacks/recipe-edits/data/hephaestus/recipe/smeltery/melting/tin/ingot.json"
+hash = "d25e890b778b623ef0336d81bc154273a1dbbd2027f56635810060a2705b7880"
+
+[[files]]
+file = "datapacks/recipe-edits/data/hephaestus/recipe/smeltery/melting/tin/nugget.json"
+hash = "c3b85e37d3deab8b759799e8354c05c65cb28a3a0cd8f85552f85acc402685f7"
+
+[[files]]
+file = "datapacks/recipe-edits/data/hephaestus/recipe/smeltery/melting/tin/raw.json"
+hash = "b552f84b0ee79acd429b4da47580a19f29e1fb0b461be7b63ac9179cb11164f0"
+
+[[files]]
+file = "datapacks/recipe-edits/data/hephaestus/recipe/smeltery/melting/tin/raw_block.json"
+hash = "8d241bc756918c659ea3a894953f197a0c71495cbb01191b00284bb709db2cb7"
+
+[[files]]
+file = "datapacks/recipe-edits/data/hephaestus/recipe/smeltery/melting/uranium/block.json"
+hash = "54890cfb46c9c72718b68a23443c91832c60a9c4a1ff266bc3b0458d86c68c7d"
+
+[[files]]
+file = "datapacks/recipe-edits/data/hephaestus/recipe/smeltery/melting/uranium/dust.json"
+hash = "753027ecb65ba771f77529fcf311a68f234a4c6a077d78743fe8f5778dc120a5"
+
+[[files]]
+file = "datapacks/recipe-edits/data/hephaestus/recipe/smeltery/melting/uranium/ingot.json"
+hash = "719e1ba6da93db8088c0cf526ef71162ec6a8735160d499f9a5dc2a74b85b418"
+
+[[files]]
+file = "datapacks/recipe-edits/data/hephaestus/recipe/smeltery/melting/uranium/nugget.json"
+hash = "ad08978b74ea4a83786f2098701e36eaa7ec1ae91de3bb0931ce5b7c3aa7ebdb"
+
+[[files]]
+file = "datapacks/recipe-edits/data/hephaestus/recipe/smeltery/melting/uranium/plate.json"
+hash = "dafe929fbc3088c1e514dadda790ea2c77374e5859225d118457a043c4500820"
+
+[[files]]
+file = "datapacks/recipe-edits/data/hephaestus/recipe/smeltery/melting/uranium/raw.json"
+hash = "3f2ec05677b46915fe8bf5aa44c53d025dee706ef87eff714e2511c1005a90c5"
+
+[[files]]
+file = "datapacks/recipe-edits/data/hephaestus/recipe/smeltery/melting/uranium/raw_block.json"
+hash = "d5eed7b6b75672c2161dace929a186ebc9f9af468e54a869d7b0ff2df4eab53b"
+
+[[files]]
+file = "datapacks/recipe-edits/data/hephaestus/recipe/smeltery/melting/uranium/rod.json"
+hash = "8a406e105b4c5277fc170d980101a309d066a8393f993e3b5f7693b022751ab9"
+
+[[files]]
+file = "datapacks/recipe-edits/data/hephaestus/recipe/smeltery/melting/zinc/block.json"
+hash = "661dee7551ffb61da3483cef40f126ca10f9404032355a58a8c2d718ad491c51"
+
+[[files]]
+file = "datapacks/recipe-edits/data/hephaestus/recipe/smeltery/melting/zinc/ingot.json"
+hash = "265fea7b69545638cedbaa94f1cbd04f8b49952dc5756b4f25f386dfef4a0a37"
+
+[[files]]
+file = "datapacks/recipe-edits/data/hephaestus/recipe/smeltery/melting/zinc/nugget.json"
+hash = "1467108406f6f19292756980d2427cf3174f1dd8abd389bd620be07760a175fa"
+
+[[files]]
+file = "datapacks/recipe-edits/data/hephaestus/recipe/smeltery/melting/zinc/plate.json"
+hash = "cddbb63123fe035c0a8a9b19c5f41c07eb8e70c732687f6ed4440b392a589f2a"
+
+[[files]]
+file = "datapacks/recipe-edits/data/hephaestus/recipe/smeltery/melting/zinc/raw.json"
+hash = "10d81c866909a08af8fa7c9ffc4f75a4ec26a4aaee599e67f9b047868a0d3814"
+
+[[files]]
+file = "datapacks/recipe-edits/data/hephaestus/recipe/smeltery/melting/zinc/raw_block.json"
+hash = "56526c5a6a210897f6829ffbd72e026075c50fdbd4e73ade65930b03a9a706f1"
+
+[[files]]
+file = "datapacks/recipe-edits/data/immersiveengineering/recipe/alloysmelter/brass.json"
+hash = "4f9750ef86a364b7cd234d9d62268b85880d0ad42ef4f3c176736b1737e2dc90"
+
+[[files]]
+file = "datapacks/recipe-edits/data/immersiveengineering/recipe/alloysmelter/netherite.json"
+hash = "b370b9b41f279756c4735c48ba9b08eb202a08731c86e74eda2b8fd495f000f3"
+
+[[files]]
+file = "datapacks/recipe-edits/data/immersiveengineering/recipe/alloysmelter/rose_gold.json"
+hash = "03c7c86d0c8a9a6dd1b900c56a35c03b4b76155130a156a2ae31092dca7cbf39"
+
+[[files]]
+file = "datapacks/recipe-edits/data/immersiveengineering/recipe/arcfurnace/alloy_brass.json"
+hash = "d9b26ef6477462c76024744c38a087d26940fe72a1815214c97223bda8acc8d4"
+
+[[files]]
+file = "datapacks/recipe-edits/data/immersiveengineering/recipe/arcfurnace/alloy_rose_gold.json"
+hash = "d7e428844e128ea1856f2886d65c69f522ec10a66e9e018525ecf0c29c426113"
+
+[[files]]
+file = "datapacks/recipe-edits/data/immersiveengineering/recipe/blastfurnace/cast_iron.json"
+hash = "9bf4b3a6e1ca1c4cf3f41ad59a5f0d6c340154eff1b0669583f3b838c167240f"
+
+[[files]]
+file = "datapacks/recipe-edits/data/immersiveengineering/recipe/crusher/slush.json"
+hash = "646da885f9c90f138a1a0713d38ac687c0dcf08f1afa836ea8489c7b4c5b3d7a"
+
+[[files]]
+file = "datapacks/recipe-edits/data/immersiveengineering/recipe/crusher/wheat.json"
+hash = "6aae01411943751a8822fa541a9be1e0e227cd68b011d8a2ea8a24248bb94b45"
+
+[[files]]
+file = "datapacks/recipe-edits/data/immersiveengineering/recipe/metalpress/rod_cast_iron.json"
+hash = "c4c6f02d3ad485cbaa99b8f7e9f73e78e43d94d1209f7b428f5b956ceb716fbe"
+
+[[files]]
+file = "datapacks/recipe-edits/data/oritech/recipe/foundry/alloy/electrum.json"
+hash = "65b9aae20029bbc299b2b6c620f990ef00b5a5cf5e7686d0cb12b83814ce1a47"
+
+[[files]]
+file = "datapacks/recipe-edits/data/railways/railways_liquid_fuel/biodiesel.json"
+hash = "0241d3ad0c55da65b2d270f009823d375273e94a05b6b0cbe24e9b99ea9cfe8d"
+
+[[files]]
+file = "datapacks/recipe-edits/data/railways/railways_liquid_fuel/biodiesel_high.json"
+hash = "126241a78a1cd1093919b2a0e3464464f4a73552838665ddfccefc194abeb58c"
+
+[[files]]
+file = "datapacks/recipe-edits/data/railways/railways_liquid_fuel/diesel.json"
+hash = "c83b856ed12985e5d4df699bd229d756964cf87dae9bc92327fcd5c85116c316"
+
+[[files]]
+file = "datapacks/recipe-edits/data/railways/recipe/fuel_tank.json"
+hash = "d84258f9c54691657cc3d0fa8d5f5e7d74ca7c2d2e984e4cae1c54a07b5ff375"
+
+[[files]]
+file = "datapacks/recipe-edits/data/railways/recipe/nether_track/blackstone_track.json"
+hash = "ea826014b76d85ef65485f77a809e835f0f935755b38f089e7d8440def5e7720"
+
+[[files]]
+file = "datapacks/recipe-edits/data/railways/recipe/nether_track/blackstone_track_narrow.json"
+hash = "b3cd81190e5e693fb0268fd2cad9e7cd86047529eb60a17b95bef7e8cb6b4bdd"
+
+[[files]]
+file = "datapacks/recipe-edits/data/railways/recipe/nether_track/blackstone_track_wide.json"
+hash = "0e02a718ec1fd1dd76e5ee19237389af9a74475779e6c61f569d3c04f8b28996"
+
+[[files]]
+file = "datapacks/recipe-edits/data/railways/recipe/nether_track/crimson_track.json"
+hash = "5cb39016d12dc8ee06d068c3cff9fd78e4ff811ddaa32d88647147109c35a876"
+
+[[files]]
+file = "datapacks/recipe-edits/data/railways/recipe/nether_track/crimson_track_narrow.json"
+hash = "e29abc3ff1925cb38f5fd8cf6659fdf2b7ada4b586378a076ad2fdf78512eedc"
+
+[[files]]
+file = "datapacks/recipe-edits/data/railways/recipe/nether_track/crimson_track_wide.json"
+hash = "9a1693854445a1ab085bf4d1c82f3e6da3eb04482c223f4e63a8ab0ef8f1808d"
+
+[[files]]
+file = "datapacks/recipe-edits/data/railways/recipe/nether_track/warped_track.json"
+hash = "329b1443910ba853400723572e4ff6276e5187b7668df7b09eb3be5bf1587e30"
+
+[[files]]
+file = "datapacks/recipe-edits/data/railways/recipe/nether_track/warped_track_narrow.json"
+hash = "268a651a8e5af8690addc6b0895a0b76bc80c0a5c508c50491dcb28328b58314"
+
+[[files]]
+file = "datapacks/recipe-edits/data/railways/recipe/nether_track/warped_track_wide.json"
+hash = "08ef7bf99d040dc4677663427ae281347531f7165081e58a65a6730dc2999205"
+
+[[files]]
+file = "datapacks/recipe-edits/data/railways/recipe/semaphore.json"
+hash = "44a1b2f9f85dc64e175e30d81dd83f1f6889efd3cb3c9c443a9c402b5ffbe621"
+
+[[files]]
+file = "datapacks/recipe-edits/data/railways/recipe/track_narrow.json"
+hash = "918b8b803f98073f2b8c2c354b52956a0e95482d69ecc015961f3508c73b8642"
+
+[[files]]
+file = "datapacks/recipe-edits/data/railways/recipe/track_switch_brass.json"
+hash = "1a061c907e9ad34188718d2e247d516768a5fd1d91317e0e24ea5423577c8bf4"
+
+[[files]]
+file = "datapacks/recipe-edits/data/railways/recipe/track_wide.json"
+hash = "5a6d627fa98214e75b6fbed5ce0948315fcfc70d2c7efd23fbe203e80d3c6af3"
+
+[[files]]
+file = "datapacks/recipe-edits/data/railways/recipe/wood_track/dark_oak_track.json"
+hash = "6e64ddf745e1d28b643319be94a41268d288c9162f1734f94e1a454fb864ac55"
+
+[[files]]
+file = "datapacks/recipe-edits/data/railways/recipe/wood_track/dark_oak_track_narrow.json"
+hash = "c81695a69fa18f2c60849b049bbb63fc0efe6aad5a09b2cc4956fdd7bd95de7a"
+
+[[files]]
+file = "datapacks/recipe-edits/data/railways/recipe/wood_track/dark_oak_track_wide.json"
+hash = "ddcc850a1a112828ac7b613897bd8955c9ea3032ad7a52191b7dcf66cfd905d8"
+
+[[files]]
+file = "datapacks/recipe-edits/data/sawmill/recipe/treated_wood_fence.json"
+hash = "8b461d05b4807505456e0949e1394486682cd8579ec9149fe62834e6a27e55d7"
+
+[[files]]
+file = "datapacks/recipe-edits/data/sawmill/recipe/treated_wood_planks_horizontal.json"
+hash = "418582fc3210794fc055b2e3dbbacc67f30c5ee8043f132b97183f57039f75cb"
+
+[[files]]
+file = "datapacks/recipe-edits/data/sawmill/recipe/treated_wood_planks_packaged.json"
+hash = "2e7774e6f21c057e18b5480237d81111a8af2932924bd3520e2678d008fa7392"
+
+[[files]]
+file = "datapacks/recipe-edits/data/sawmill/recipe/treated_wood_planks_vertical.json"
+hash = "f3b08b114b00df2f334d5386bab019ebbc91c51f2ab1157f1a9dae3dff989ee1"
+
+[[files]]
+file = "datapacks/recipe-edits/data/sawmill/recipe/treated_wood_slab_horizontal.json"
+hash = "3788725f792c3c83e193b52541270134240bebedc5b42113a71f16fec56fa965"
+
+[[files]]
+file = "datapacks/recipe-edits/data/sawmill/recipe/treated_wood_slab_packaged.json"
+hash = "3f87b850e05f1490d0102cd5e6517f6c1f9df65711ad6e33021ca81ffa0e27ec"
+
+[[files]]
+file = "datapacks/recipe-edits/data/sawmill/recipe/treated_wood_slab_vertical.json"
+hash = "b2aedd29345577d9f8805e377993605ca00fb6322fe247791368b655030de576"
+
+[[files]]
+file = "datapacks/recipe-edits/data/sawmill/recipe/treated_wood_stairs_horizontal.json"
+hash = "9eb20892bf38f520c61909b3d221697ff4d6d20fa2411a42c5b4bc1886c74915"
+
+[[files]]
+file = "datapacks/recipe-edits/data/sawmill/recipe/treated_wood_stairs_packaged.json"
+hash = "c808fbe5f10206309e63a5f188b0baef45a2b6c046991b883a19e45ec922fc1d"
+
+[[files]]
+file = "datapacks/recipe-edits/data/sawmill/recipe/treated_wood_stairs_vertical.json"
+hash = "373f8178943f1f70ab12dcaa8bcb3ee097f89a2f8f64db3636c67036c1fb4a9f"
+
+[[files]]
+file = "datapacks/recipe-edits/data/sawmill/recipe/treated_wood_stick.json"
+hash = "55695e5775f47de10ceb2e3e0742edd27f55fc51de4cac8c33e7aa50fd60f58c"
+
+[[files]]
+file = "datapacks/recipe-edits/data/sol_valheim_reforged/tags/item/always_edible.json"
+hash = "5e246cf999f7d8e13e9923d7608ad9823af4855a1489f87af9f5c33e30addb06"
+
+[[files]]
+file = "datapacks/recipe-edits/data/sol_valheim_reforged/tags/item/not_food.json"
+hash = "b0df238f09c99a0fb9226038af2af1bf933096623f266e3b5edd90261753f9b3"
+
+[[files]]
+file = "datapacks/recipe-edits/pack.mcmeta"
+hash = "22183e863df012d0be43a517542d91b755497aba92a678510f92f8275a2a6ca5"
 
 [[files]]
 file = "mods/accessible-step.pw.toml"
@@ -972,6 +1861,11 @@ metafile = true
 [[files]]
 file = "mods/create-ratatouille.pw.toml"
 hash = "a8ee3f904904738b7b87b032e17739fb76752e6a0080b8f7d435b91f236aaaf3"
+metafile = true
+
+[[files]]
+file = "mods/create-rustic-structures.pw.toml"
+hash = "ee564898ada12be2660c3ece6a7433f46c13983cb183549310209116cb54742b"
 metafile = true
 
 [[files]]
@@ -2118,895 +3012,6 @@ metafile = true
 file = "mods/zeta.pw.toml"
 hash = "4a7817ccda08202a8eeb61e696b4be8e6e9c5ea144c535940f78bade1032bb55"
 metafile = true
-
-[[files]]
-file = "moonlight-global-datapacks/dungeons-and-taverns-end-castle-standalone.pw.toml"
-hash = "0f36cd054fd9cb5ff369dc443fa6af65f893d4c7661d2a5a7e14f6b504471ff2"
-metafile = true
-
-[[files]]
-file = "moonlight-global-datapacks/dungeons-and-taverns-jungle-temple-overhaul.pw.toml"
-hash = "d34426e551f0c8bc91fe68f871ddf685c227ada7c2120904b9f64ca95f816148"
-metafile = true
-
-[[files]]
-file = "moonlight-global-datapacks/dungeons-and-taverns-nether-fortress-overhaul.pw.toml"
-hash = "21cd9f8e05721e490f9b8c0cd630efe1a0f98888f6533f0e0d94c452f0b9b028"
-metafile = true
-
-[[files]]
-file = "moonlight-global-datapacks/dungeons-and-taverns-ocean-monument-overhaul.pw.toml"
-hash = "be66f41ee7c72fbeb4eae860cd7e1a9fa7d2eb6342812972cbd3ee45884982af"
-metafile = true
-
-[[files]]
-file = "moonlight-global-datapacks/free-the-end.pw.toml"
-hash = "def7ff89ddf91499ce6f03b5899628f9ceef51e714721c3afcc8bcabb6722491"
-metafile = true
-
-[[files]]
-file = "moonlight-global-datapacks/geophilic.pw.toml"
-hash = "5279e7f3bf3a3d027fffbdad8cc9a32248663ef1e2af1857412546a823545dfc"
-metafile = true
-
-[[files]]
-file = "moonlight-global-datapacks/global-trades.pw.toml"
-hash = "66ed697c2d2b745df3cbf9bcb903198957e23e97ee6b2039b0b34a208233d3c6"
-metafile = true
-
-[[files]]
-file = "moonlight-global-datapacks/how-to-make-a-new-dye.pw.toml"
-hash = "59fac373fca61b2f9b15fa3bdb8f1f35d2cb619028af488bf18dbf9e3afd745a"
-metafile = true
-
-[[files]]
-file = "moonlight-global-datapacks/improved-enchanting-lite/data/improvedenchanting/enchantment/cubism.json"
-hash = "6dab85cac863c7a25cd305c007e4ea494baf616430cfeab9fe1d69692d29f077"
-
-[[files]]
-file = "moonlight-global-datapacks/improved-enchanting-lite/data/improvedenchanting/enchantment/illagers_bane.json"
-hash = "ad3c0c06bd98162f0b9f14353bb213ec26ada854885aba462b6eacf80e2d172d"
-
-[[files]]
-file = "moonlight-global-datapacks/improved-enchanting-lite/data/improvedenchanting/tags/enchantment/in_enchanting_table.json"
-hash = "e45be0542e0177a1306e5d76777811179b016ac53341f27574d1ca3ea0cd3ee6"
-
-[[files]]
-file = "moonlight-global-datapacks/improved-enchanting-lite/data/improvedenchanting/tags/enchantment/non_treasure.json"
-hash = "83743f37c6fdf31bb72e4bc85e25c926d41e96ed90ea01ee254910f741544913"
-
-[[files]]
-file = "moonlight-global-datapacks/improved-enchanting-lite/pack.mcmeta"
-hash = "05e85711341a545f3c44630f4bdd68e7c16e9928a2bbd7220a2fc5fa30663349"
-
-[[files]]
-file = "moonlight-global-datapacks/nofun-dnt.pw.toml"
-hash = "a4c2eea8264b2fe25f5bae466ce4a26883b45c1ef9f95f98cd5c10a604a9c409"
-metafile = true
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/accessories/tags/item/charm.json"
-hash = "fc1d819fefe0f52e6ac1f402fa10622189e52332ceb7a95db373e1b79aaf47a3"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/accessories/tags/item/face.json"
-hash = "4e56abebf0265f3040e28d8b9fce95951a536b6a7e6de7f21d1d5213cb02b434"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/alexsmobs/tags/entity_type/giant_squid_targets.json"
-hash = "fb945512a26091dc957c7502ff3f3c7eaecc43f0f98a900dd5ce8abc28af5950"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/alexsmobs/tags/entity_type/mimic_octopus_fears.json"
-hash = "b1201752a437a7e4eb84717b664abb74693f8ae85d0a3ab5cd45f70d20e61b93"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/c/tags/item/foods/edible_when_placed.json"
-hash = "339583783e0b1a723ddac7246430b5b01d279ba0211718217a05f9aeedbd1767"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/c/tags/item/mushrooms.json"
-hash = "1c3cffe2aebf23d6034625c683c5bda6edacde42a6a04d4c363fb4ad7e7b2484"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/create/recipe/andesite_casing.json"
-hash = "b029e8e3c42dfea5f911fb3c1df8a6f41e8f1e99147e62bb87f3f6d17271fe5c"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/create/recipe/brass_casing.json"
-hash = "b58ebb954b593ced86f290b33fe744cb28c1502a3505e0048466fdc0fd40b470"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/create/recipe/contraption_controls.json"
-hash = "ddc019ae42dd6011cd311e16c2f231e9f5585f696bbe6ca4705e4677fa4c6ba7"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/create/recipe/controller_rail.json"
-hash = "d74cf379f7f342e5e7e1d57e4ad90c9b2de53183cc753c35eb9f1351e4180c4f"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/create/recipe/copper_casing.json"
-hash = "9180740fdbed2d84ade4dc7639bb12570a34e74986f73cc2d0e46585514a1094"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/create/recipe/industrial_iron_block_from_ingots_iron_stonecutting.json"
-hash = "91b75fee2139dbd872b001d18539ff3f0d4af83e81bdcc6b40956d95f26f0a18"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/create/recipe/mixing/brass_ingot.json"
-hash = "3ed49a23df1e49a582c5478e6ef68faf622c59598b94729cda7bbd79ec64cd77"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/create/recipe/railway_casing.json"
-hash = "e8349e63a4af1f066c6655de1255271c572247bba592475586ff28f2aca6fef0"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/create/recipe/rose_quartz_block.json"
-hash = "5c8cb0a47e4062ed7d7de086ef152bc2f8bb2f96641f4fc3786afc5e0a3a6373"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/create/recipe/rose_quartz_tiles.json"
-hash = "9f1be91ded67ad21a39e63c9ca04e445e96a10496a9e015ea9cde271d1b75726"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/create/recipe/track.json"
-hash = "63f8f8d0a1ccdfb8fd57f989646db451dbf21e04877965378888384ab43be17c"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/create/recipe/train_controls.json"
-hash = "ab770866fd1e51953c330425f5a871fcbf4cea092cf8797ea9a1b61cf11caea0"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/create/recipe/train_signal.json"
-hash = "e282fed7b3baac5c5e39386ecaee14b6ce2216556413e98874ca983723579076"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/create/recipe/weathered_iron_block_from_ingots_iron_stonecutting.json"
-hash = "1e3b9f2852a439ec751db4abcdfe2993efbf93f2f1a06b2b06e359c38dc66843"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/create/tags/item/sleepers.json"
-hash = "04fd356b430f0d918588f7a31182b2565744dcfa85b1c01acdce16d76f88c8ca"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/create_train_physics/data_maps/block/engine_fuels.json"
-hash = "5e89b7bda8571abeeacb5beadbc8391ea191c00594efb27c608e936a77b711e0"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/create_train_physics/tags/block/train_motor.json"
-hash = "a25373dd03f64b3337e219c057a400a394549612bfbfbb1e1abccc9486574318"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/curios/tags/item/charm.json"
-hash = "70bdec1026c67851f2f0c9a1822ddeaae3d938c19711d8beaf472e62ef59b235"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/curios/tags/item/head.json"
-hash = "77a3a697672b6bcf1ecd67af1ec7b1a432953d0a91d7d008beb9059efea1fac8"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/curios/tags/item/prism_monocle.json"
-hash = "bdafbcaab2ade55cf7afdd70b9aab2b35bf6c277d9fa21af4608f75bdd834be1"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/e2s2/chests/dragon_treasure.json"
-hash = "6bd9a8df006c05cd6bbb1b3a095ba8d18f8613758afd25b2788f882ea8fc2e8d"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/enderscape/worldgen/configured_feature/scattered_shadoline_ore.json"
-hash = "a9c982083005dbe3bfeb2d573835c4ca3b3e1f3776fad714cdd539b792cb56bd"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/enderscape/worldgen/configured_feature/shadoline_ore.json"
-hash = "0b3c8a2b19f472de82f13a2a9252caf01ca86bf2dbd07d3b1ebc3115f487cfea"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/farmersdelight/tags/item/pies.json"
-hash = "8fc628cdb713196a41a4cec866b6c0ce6750fad78d5f03c69ccad9154fddd963"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/halcyon/recipe/mod_integration/oritech/synthesis/electrum.json"
-hash = "059db5ad73a556797fcd55e979029d231b08a73263b076257734b635e0a3e52d"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/hephaestus/recipe/smeltery/alloying/brass.json"
-hash = "0a0f860d9acaeaf0e0b144a853b19b6057dc255e8837ebb1c55e6e75907dc94d"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/hephaestus/recipe/smeltery/alloying/netherite.json"
-hash = "7ec6b33036b49b8389c8f2ad55fdfe4b8db57da37801a7600b12dab8d0ec5f73"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/hephaestus/recipe/smeltery/casting/basin/aluminum/block_cast.json"
-hash = "2654f956f0da2a2fad792a0a805a2b7555add0f4406b44436292b7b89e30ae96"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/hephaestus/recipe/smeltery/casting/basin/brass/block_cast.json"
-hash = "f0df2f140c63104c669c16e1caa44dd0f187db795e54882156e113a28277e63b"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/hephaestus/recipe/smeltery/casting/basin/bronze/block_cast.json"
-hash = "5c662e40e0f4eac52f2ec70d91a407097bb52f002999ed2bda966bf2d4a351e7"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/hephaestus/recipe/smeltery/casting/basin/constantan/block_cast.json"
-hash = "1cc99df0c41437147fb99db813bb7720d35e4afd32519412185efa940c87f789"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/hephaestus/recipe/smeltery/casting/basin/electrum/block_cast.json"
-hash = "b45a753946b04274309393cd47585483ce577457ddba04d48dc9f4b88caa1e47"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/hephaestus/recipe/smeltery/casting/basin/lead/block_cast.json"
-hash = "d22653452ba298fef1cd2233e67b31d70253829f49aadbb51528e1aaa9094caa"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/hephaestus/recipe/smeltery/casting/basin/nickel/block_cast.json"
-hash = "baf786e1b545aae1c55cc7c9f2ab4499d96af60318a305ff9decb998f7cca425"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/hephaestus/recipe/smeltery/casting/basin/platinum/block.json"
-hash = "56999759145870590a57fb739b011a116733bb0d89d45db318a2238cefa3f9aa"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/hephaestus/recipe/smeltery/casting/basin/silver/block_cast.json"
-hash = "ab8fd3048a725582ac4834a1d439a014b3228a30f0602d12149c30a968a4bc37"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/hephaestus/recipe/smeltery/casting/basin/tin/block_cast.json"
-hash = "85f2816daea1ac67afdb45865e36013441485451ee65585076d80b925a6a9da3"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/hephaestus/recipe/smeltery/casting/basin/uranium/block_cast.json"
-hash = "85153ec6c29b9a382a13609fac9d631b85e0ed64998933e330b9dc8f91424037"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/hephaestus/recipe/smeltery/casting/basin/zinc/block_cast.json"
-hash = "5d3bfb8208f3406e27b2099d09d66df56d4b7666db0943c06e9aafec2abca707"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/hephaestus/recipe/smeltery/casting/table/aluminum/ingot_cast.json"
-hash = "d54c67cf5868c446cee0f3c976a9b28ce419924f3d686a30cf5d2089c4a39810"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/hephaestus/recipe/smeltery/casting/table/aluminum/nugget_cast.json"
-hash = "bc56ff205b469e755b3fa97e7fb50bbc16918f982ea6a8eba7c80e607242320a"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/hephaestus/recipe/smeltery/casting/table/aluminum/plate_cast.json"
-hash = "98108de5287d314da848274303bd3803d9769bb176f0e7919e91bb1d5fe6821b"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/hephaestus/recipe/smeltery/casting/table/aluminum/rod_cast.json"
-hash = "2f7ac131d1d12ebcfdd19879c2a590fa0ad021301118e4654010a26d9d852705"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/hephaestus/recipe/smeltery/casting/table/brass/ingot_cast.json"
-hash = "4d21908c05813909131ec61fc673e4b48ffca79d10ee2723e6b1890fe403d91d"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/hephaestus/recipe/smeltery/casting/table/brass/nugget_cast.json"
-hash = "c4d1bc2ee404273bfbd22a49995c14a5ca5b328bf98d304f4429053789a78eda"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/hephaestus/recipe/smeltery/casting/table/brass/plate_cast.json"
-hash = "10d3b8483cf3a5d2014033d4a8d474d2c1f71543cc48c118c1f33d91511bd2f2"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/hephaestus/recipe/smeltery/casting/table/bronze/ingot_cast.json"
-hash = "dbab7b059204af8a81d57e72005a997d23a6dfaa7e2950f6cdf92d0a2fc77c9a"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/hephaestus/recipe/smeltery/casting/table/bronze/nugget_cast.json"
-hash = "fbaffa714c6a8c5f5fdb04ecb1ed0055375ebb6ad3de9a62f12f84ca88f5f1c3"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/hephaestus/recipe/smeltery/casting/table/constantan/ingot_cast.json"
-hash = "42163af4aad706549706db0939727d59f00dce1f4d83e9014e03d332622f4f3e"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/hephaestus/recipe/smeltery/casting/table/constantan/nugget_cast.json"
-hash = "dfd42ccaa8394625dcad4d7f280df517373b635f3f824d7bd366a162ea13aaa6"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/hephaestus/recipe/smeltery/casting/table/constantan/plate_cast.json"
-hash = "d979b6a1371f8780d013a10543a9bb6c4cce91ce1a484d68e67520efcdd3c7b3"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/hephaestus/recipe/smeltery/casting/table/constantan/rod_cast.json"
-hash = "7d8349b01c7d8bce23538af4c9084dd8c4cb8eae9fd285d090d94b939655df49"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/hephaestus/recipe/smeltery/casting/table/electrum/ingot_cast.json"
-hash = "6d384fab1fbf2608082aadc337b6c44c077b72784e5408dbc6e51ee08db6da07"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/hephaestus/recipe/smeltery/casting/table/electrum/nugget_cast.json"
-hash = "c8d6edeffc81b2c0e8a994761365377fde73211784cf878e6e83123f9d0e81d9"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/hephaestus/recipe/smeltery/casting/table/electrum/plate_cast.json"
-hash = "f397069a5b3d97e6b39b2b09f2e0f944d74fdc15d315fb0be542361a60117832"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/hephaestus/recipe/smeltery/casting/table/electrum/rod_cast.json"
-hash = "da9d2e0b462fbd8a41c3b813a6233a99c6d577613c04f72a1fb15d259faddff1"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/hephaestus/recipe/smeltery/casting/table/lead/ingot_cast.json"
-hash = "3e9f206c0079dae4f54ec557d32b8433946f5b135d922fc4f07c3edfc8c561b6"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/hephaestus/recipe/smeltery/casting/table/lead/nugget_cast.json"
-hash = "421abf79d2ca6661017527b906a911beb98fb7ebe451afe67f263d414563a9f9"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/hephaestus/recipe/smeltery/casting/table/lead/plate_cast.json"
-hash = "747d20b1769d621d99824928de449ab4c96f021ae3df20b02c72bc3d2f10b8e8"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/hephaestus/recipe/smeltery/casting/table/lead/rod_cast.json"
-hash = "205e28145744f9c3b6e4b75b8efed56fc82a69def33f678e4fe0ece8800f5ca6"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/hephaestus/recipe/smeltery/casting/table/nickel/ingot_cast.json"
-hash = "bf79c1f5ed6f35cc084218b132eb962b49ceb005eaba5771509cc7b656e53339"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/hephaestus/recipe/smeltery/casting/table/nickel/nugget_cast.json"
-hash = "9045ddcc615e665110de1aa9d8c332cd94d1f95bb1ee64c513396e08cfadab6f"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/hephaestus/recipe/smeltery/casting/table/nickel/plate_cast.json"
-hash = "ad4af5df695afc0003f0c88b32dc4deb4ec2c789b4f13b9eac3ac1cd984d10cb"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/hephaestus/recipe/smeltery/casting/table/nickel/rod_cast.json"
-hash = "f855757285fc8a597505d184f16c5071b7720f6fbde74a03c1e56d9f346fac1c"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/hephaestus/recipe/smeltery/casting/table/platinum/ingot_cast.json"
-hash = "4a59a4b836c172f23daffff8b89343290001952fac829cd0bad3ab5f0df804c2"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/hephaestus/recipe/smeltery/casting/table/platinum/nugget_cast.json"
-hash = "42e7ae70b877dc65acba0ad23d946b0aea71a74bdbf61319f600ee508855d187"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/hephaestus/recipe/smeltery/casting/table/silver/ingot_cast.json"
-hash = "900b16f8cb1938b234d0624e664bcefe0495b0052839757438052510e4827414"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/hephaestus/recipe/smeltery/casting/table/silver/nugget_cast.json"
-hash = "55e7402a14376bca518334ed896ff44025285ab6ffc566f8e485458ab5555f4c"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/hephaestus/recipe/smeltery/casting/table/silver/plate_cast.json"
-hash = "db4cbc44b6ad38461a071a3d9dcc44b6819d0b188a46c59ef862c83d8a211dfc"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/hephaestus/recipe/smeltery/casting/table/silver/rod_cast.json"
-hash = "2968b91a37be82c5c7cc11b1dadd7b23ba1139d319780554f0c0b37f8971ca44"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/hephaestus/recipe/smeltery/casting/table/tin/ingot_cast.json"
-hash = "9d5ef35d845ec828588af2ec31df34935d2c86297d1d0d696dde68702c924f4d"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/hephaestus/recipe/smeltery/casting/table/tin/nugget_cast.json"
-hash = "c046664c6bae0c778dc57a8e8d4226e28821c6099fad95584395dbe0648f93a5"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/hephaestus/recipe/smeltery/casting/table/uranium/ingot_cast.json"
-hash = "907814ea0c8291f4f66a14a92c7345fadcd27c8654473603f19f700aa8080d39"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/hephaestus/recipe/smeltery/casting/table/uranium/nugget_cast.json"
-hash = "7c8360d3f0037ada68fc35ebd168ca0f307ff7fb168fc0d712678f59f5c4ccbe"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/hephaestus/recipe/smeltery/casting/table/uranium/plate_cast.json"
-hash = "354aee90a4134486621f7ac883c5e3da674f188e28c71b5ff6656214c2b384ad"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/hephaestus/recipe/smeltery/casting/table/uranium/rod_cast.json"
-hash = "4a15e6e5c4fe218e8cb726332139a093350a6a168def78cf4532d545fc22742f"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/hephaestus/recipe/smeltery/casting/table/zinc/ingot_cast.json"
-hash = "72715917e519d89bb8c835732287827ff376e1449d68bf155fc667cb9e3d148b"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/hephaestus/recipe/smeltery/casting/table/zinc/nugget_cast.json"
-hash = "54f98ec75ae1302aa44458fb992d9724f184cb0eca97d63b82745cc58900bc5b"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/hephaestus/recipe/smeltery/melting/aluminum/block.json"
-hash = "adeab1da282a1606687e83ab12ff4b7f7f46ed5c000981e74bb4c317b8fe1e1e"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/hephaestus/recipe/smeltery/melting/aluminum/dust.json"
-hash = "b768cfa4373d88d803be60d5d3aa61f6299f36d31de4b70e3501b2cbfc3404ba"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/hephaestus/recipe/smeltery/melting/aluminum/ingot.json"
-hash = "1bd55d6df8a4abbad88e49f070fa96c978a88ea8f76a816a506847df792703f9"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/hephaestus/recipe/smeltery/melting/aluminum/nugget.json"
-hash = "0d15f9d28f169d32ee0baf239bdde720ac1fd4da466473d4e26ff2f0d1cb191f"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/hephaestus/recipe/smeltery/melting/aluminum/plate.json"
-hash = "27b233634682a867b06e38ed1e67f9db105603bc8ab13b84d02798df64aba3ca"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/hephaestus/recipe/smeltery/melting/aluminum/raw.json"
-hash = "ce74d54bed6cc239416d3d5c805977d4e9cf1b21d4fe3fe52bb1ce29f67cb064"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/hephaestus/recipe/smeltery/melting/aluminum/raw_block.json"
-hash = "2ab724d2ab3ceaae67f4361aa3292b6eecf5886326a8154c55bb4cd8ce8751e1"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/hephaestus/recipe/smeltery/melting/aluminum/rod.json"
-hash = "62c2efb499e5d532b9dbde9c41bef02024855152482bfc5438fe0355cb319bd0"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/hephaestus/recipe/smeltery/melting/brass/block.json"
-hash = "8915423391cc3d90dffbf9b0c79043192da049075fcab985b7dc28a730adc55e"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/hephaestus/recipe/smeltery/melting/brass/ingot.json"
-hash = "97cab804234368e6df8e77cc2152c72577921cd144a07e9d3b071c6d1f402d5c"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/hephaestus/recipe/smeltery/melting/brass/nugget.json"
-hash = "08c859016dc0d2d8a2983130935be9d3b328b8fac2c1477b024efcd7641ac9c2"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/hephaestus/recipe/smeltery/melting/brass/plate.json"
-hash = "9fe8cf98ff852d37515735e54e849d8bc93a9ef6828e5fbc0db8c9aebfdb9027"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/hephaestus/recipe/smeltery/melting/bronze/block.json"
-hash = "cc74d7bd6dc4b52cf90cb8a46fb968a99f9fbabc252dcc892cd8f70454073642"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/hephaestus/recipe/smeltery/melting/bronze/ingot.json"
-hash = "99e20c540abe85aa56cb51fa73d96cdb6c07128201a6e67a1686a1388cc830f5"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/hephaestus/recipe/smeltery/melting/bronze/nugget.json"
-hash = "dfa52b38a85f9105b89ff1eca1d1e569368f9e5d83c3cf4079e0fea9dcf7e4a2"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/hephaestus/recipe/smeltery/melting/constantan/block.json"
-hash = "0c7df5e60c514bd66138d4f68ba01f4932ff55d45b3921c30ea3ae4ea506ef2c"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/hephaestus/recipe/smeltery/melting/constantan/dust.json"
-hash = "25168257b35b6c0a0f60345bded7d6fe79c1fd69c32d63e8532def7cc19fb673"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/hephaestus/recipe/smeltery/melting/constantan/ingot.json"
-hash = "56af939430fb97ac877a4a73b2243aae1a3436e904c002d71c5953685ce455b9"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/hephaestus/recipe/smeltery/melting/constantan/nugget.json"
-hash = "6ce16eab07f766dd1546ec8ccd095c88a79e19cb2a707b490c02428b56d2eac9"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/hephaestus/recipe/smeltery/melting/constantan/plate.json"
-hash = "152aa27b7a50355636b4a3d2479cd87bead5d3c0147764194dfe4f35ad7863ef"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/hephaestus/recipe/smeltery/melting/constantan/rod.json"
-hash = "7a5f5d79838cfbb978cd9af762fd3a0d81ce31950ccddf6ea02e1b93885ee11d"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/hephaestus/recipe/smeltery/melting/electrum/block.json"
-hash = "11cd2157a885756489aad51388aa8d1eff7d181e24ecb775498a9f8a12aa1c39"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/hephaestus/recipe/smeltery/melting/electrum/dust.json"
-hash = "caa60c5865fe29981c3689c783e38673cd44ce6bc8eb6fb140c0d5b148a3b5b0"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/hephaestus/recipe/smeltery/melting/electrum/ingot.json"
-hash = "73193591b0e388af4f64b209eb06f51c6fdbeebda3b8c6197972205ae1be2e1d"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/hephaestus/recipe/smeltery/melting/electrum/nugget.json"
-hash = "2d6f327aaaa900f5de8bf27fa25a993db8674335a7088d17d63d5123c528e36b"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/hephaestus/recipe/smeltery/melting/electrum/plate.json"
-hash = "42af67ad8b300631d2a7d72c5c2c94cb6ce1b839d0863b1b1e374d01d9e5bbc0"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/hephaestus/recipe/smeltery/melting/electrum/rod.json"
-hash = "c4a1fcf6bafd8e714eac7d3c52010ee428af63100c41638fc6dbb16fbc744a28"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/hephaestus/recipe/smeltery/melting/invar/block.json"
-hash = "374b2f3eeaaa5f96576aca59faf28d3eab873c97d283d69e8db2aca2f42e71ef"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/hephaestus/recipe/smeltery/melting/lead/block.json"
-hash = "eab76acf1e2ff2732f7ac8b5caa34b2daf0c8ff4972bef013548950383e03a01"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/hephaestus/recipe/smeltery/melting/lead/dust.json"
-hash = "f8b188bd66115e8c60bcd56370db1ef86396f937d1130d0a3f45867cf19c7af7"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/hephaestus/recipe/smeltery/melting/lead/ingot.json"
-hash = "e82d3f738c67b0bbf3d6189a5ac38dd2e60df5a573cee7c9ae0a6bb0ea3bae79"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/hephaestus/recipe/smeltery/melting/lead/nugget.json"
-hash = "bdb43a547733b9799eaad8c23db443ddf18578b08195cefa82fad3ebba2251ce"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/hephaestus/recipe/smeltery/melting/lead/plate.json"
-hash = "8547210415fec173a746115c97d599ddbf1b1fd73f7821d66c28b803f4d08a9a"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/hephaestus/recipe/smeltery/melting/lead/raw.json"
-hash = "ae4a8fa52d3da50c15fe32b187724334b2840a4b15652b8a91d9ef02515bb579"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/hephaestus/recipe/smeltery/melting/lead/raw_block.json"
-hash = "7e32f1d502ad9f190daaaf24676946cbf367c7908796c8ede7e438c608c48858"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/hephaestus/recipe/smeltery/melting/lead/rod.json"
-hash = "82f3b3e7c5ebb03ec61177aada653d0b5f796fa1b9af1fe04acb0cd07e1234a7"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/hephaestus/recipe/smeltery/melting/nickel/block.json"
-hash = "1fd8233bc74bd9bab1d632132f2d98d783da10a7dca6366f41bd562d0b9bd246"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/hephaestus/recipe/smeltery/melting/nickel/dust.json"
-hash = "a39316bc6fdbff06b8daad451316749dafb3f771f8ae83e5cc92061c23c9a27c"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/hephaestus/recipe/smeltery/melting/nickel/ingot.json"
-hash = "ecddd8bbd79f31f1a138f6496361491f0d85b0218d7a785f0845e015a677bc17"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/hephaestus/recipe/smeltery/melting/nickel/nugget.json"
-hash = "1c10fdb97a055bb3fb346bbecd4f189f1052fb7036a05ee6c24eb9ae5b7457c2"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/hephaestus/recipe/smeltery/melting/nickel/plate.json"
-hash = "43a7acf290201aa649eb879b87ae7ba20dd5da7b202f0490e93b9e29b913efe5"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/hephaestus/recipe/smeltery/melting/nickel/raw.json"
-hash = "13b324ddacc2b7d68f66e25b9329c83ca138ba4b4175a44a643e6c6832a158df"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/hephaestus/recipe/smeltery/melting/nickel/raw_block.json"
-hash = "8c466fcc10893169af4634e76dd21aa7aa3022469a30b94f70ff990e8b5074eb"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/hephaestus/recipe/smeltery/melting/nickel/rod.json"
-hash = "df9f21b8f7c17334b92592e3776fc8290266514296fb17481fd78cdc94187b87"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/hephaestus/recipe/smeltery/melting/platinum/block.json"
-hash = "cdde4e6fb3293390002e4f609f04865a2ae6f0c9b8aa6e21f00d899397af2aef"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/hephaestus/recipe/smeltery/melting/platinum/dust.json"
-hash = "4081d90815a4e06c52ed8bce264f96db4f24b07d937e5ff32c4e266b3021e227"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/hephaestus/recipe/smeltery/melting/platinum/ingot.json"
-hash = "c8cd58cf1b195dadcf0fa1da66bc0ce3ed43c8d39fd108b9667e8e54edd80bc0"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/hephaestus/recipe/smeltery/melting/platinum/nugget.json"
-hash = "436b20e97ab13563005f20f24699091d4da500e13e21e273a9269875e4037877"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/hephaestus/recipe/smeltery/melting/platinum/raw.json"
-hash = "b99c691abec8369e9de510209edfbc450849a6adea45ebbf8cdd508063417e4a"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/hephaestus/recipe/smeltery/melting/platinum/raw_block.json"
-hash = "3439a16f848534cc49c982602e4540fadeb02ab2711c57e6b2004949a96c53c2"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/hephaestus/recipe/smeltery/melting/silver/block.json"
-hash = "0105a4c19aad5b773d07c689ae14e8141bda50b22c17b4b8684f21108e30f8af"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/hephaestus/recipe/smeltery/melting/silver/dust.json"
-hash = "20209faa246dabbcddd7c0a1a369a057c3899cfaa16e3113e0586f920ad0de80"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/hephaestus/recipe/smeltery/melting/silver/ingot.json"
-hash = "a426f9a5bcde3073b6b36f18ad62cb5474d352859c50f9028d84c2a8f26a5246"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/hephaestus/recipe/smeltery/melting/silver/nugget.json"
-hash = "c94c17317a7a4c2870ea3bba0e9195f77e0514b82dff532364466faf710a679c"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/hephaestus/recipe/smeltery/melting/silver/plate.json"
-hash = "5819b73b35bd1e88185f8af67a53a274c2a6fd6493c004f6c8ff4d79476ad219"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/hephaestus/recipe/smeltery/melting/silver/raw.json"
-hash = "97cdaee4e2ac588a3cf7d41ff638f453b879c509414018091e2adb1321856f5b"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/hephaestus/recipe/smeltery/melting/silver/raw_block.json"
-hash = "5243876361a3df2df97c05a47e3af04f2da8dcedf042215c6bda6e210a1a9170"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/hephaestus/recipe/smeltery/melting/silver/rod.json"
-hash = "a56a8b628a9279acac2ba404d2835f0d84b7e03ceec79a7876260aa8e825a756"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/hephaestus/recipe/smeltery/melting/tin/block.json"
-hash = "e24437904a87735b81a6abfe70f6389dedb921a22805c9da9bfff799a90e4e05"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/hephaestus/recipe/smeltery/melting/tin/dust.json"
-hash = "904ece519a2c41d42c6659ddc79510c8c12229eae31de5d0044052a016dbd8dd"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/hephaestus/recipe/smeltery/melting/tin/ingot.json"
-hash = "d25e890b778b623ef0336d81bc154273a1dbbd2027f56635810060a2705b7880"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/hephaestus/recipe/smeltery/melting/tin/nugget.json"
-hash = "c3b85e37d3deab8b759799e8354c05c65cb28a3a0cd8f85552f85acc402685f7"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/hephaestus/recipe/smeltery/melting/tin/raw.json"
-hash = "b552f84b0ee79acd429b4da47580a19f29e1fb0b461be7b63ac9179cb11164f0"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/hephaestus/recipe/smeltery/melting/tin/raw_block.json"
-hash = "8d241bc756918c659ea3a894953f197a0c71495cbb01191b00284bb709db2cb7"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/hephaestus/recipe/smeltery/melting/uranium/block.json"
-hash = "54890cfb46c9c72718b68a23443c91832c60a9c4a1ff266bc3b0458d86c68c7d"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/hephaestus/recipe/smeltery/melting/uranium/dust.json"
-hash = "753027ecb65ba771f77529fcf311a68f234a4c6a077d78743fe8f5778dc120a5"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/hephaestus/recipe/smeltery/melting/uranium/ingot.json"
-hash = "719e1ba6da93db8088c0cf526ef71162ec6a8735160d499f9a5dc2a74b85b418"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/hephaestus/recipe/smeltery/melting/uranium/nugget.json"
-hash = "ad08978b74ea4a83786f2098701e36eaa7ec1ae91de3bb0931ce5b7c3aa7ebdb"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/hephaestus/recipe/smeltery/melting/uranium/plate.json"
-hash = "dafe929fbc3088c1e514dadda790ea2c77374e5859225d118457a043c4500820"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/hephaestus/recipe/smeltery/melting/uranium/raw.json"
-hash = "3f2ec05677b46915fe8bf5aa44c53d025dee706ef87eff714e2511c1005a90c5"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/hephaestus/recipe/smeltery/melting/uranium/raw_block.json"
-hash = "d5eed7b6b75672c2161dace929a186ebc9f9af468e54a869d7b0ff2df4eab53b"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/hephaestus/recipe/smeltery/melting/uranium/rod.json"
-hash = "8a406e105b4c5277fc170d980101a309d066a8393f993e3b5f7693b022751ab9"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/hephaestus/recipe/smeltery/melting/zinc/block.json"
-hash = "661dee7551ffb61da3483cef40f126ca10f9404032355a58a8c2d718ad491c51"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/hephaestus/recipe/smeltery/melting/zinc/ingot.json"
-hash = "265fea7b69545638cedbaa94f1cbd04f8b49952dc5756b4f25f386dfef4a0a37"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/hephaestus/recipe/smeltery/melting/zinc/nugget.json"
-hash = "1467108406f6f19292756980d2427cf3174f1dd8abd389bd620be07760a175fa"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/hephaestus/recipe/smeltery/melting/zinc/plate.json"
-hash = "cddbb63123fe035c0a8a9b19c5f41c07eb8e70c732687f6ed4440b392a589f2a"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/hephaestus/recipe/smeltery/melting/zinc/raw.json"
-hash = "10d81c866909a08af8fa7c9ffc4f75a4ec26a4aaee599e67f9b047868a0d3814"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/hephaestus/recipe/smeltery/melting/zinc/raw_block.json"
-hash = "56526c5a6a210897f6829ffbd72e026075c50fdbd4e73ade65930b03a9a706f1"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/immersiveengineering/recipe/alloysmelter/brass.json"
-hash = "4f9750ef86a364b7cd234d9d62268b85880d0ad42ef4f3c176736b1737e2dc90"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/immersiveengineering/recipe/alloysmelter/netherite.json"
-hash = "b370b9b41f279756c4735c48ba9b08eb202a08731c86e74eda2b8fd495f000f3"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/immersiveengineering/recipe/alloysmelter/rose_gold.json"
-hash = "03c7c86d0c8a9a6dd1b900c56a35c03b4b76155130a156a2ae31092dca7cbf39"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/immersiveengineering/recipe/arcfurnace/alloy_brass.json"
-hash = "d9b26ef6477462c76024744c38a087d26940fe72a1815214c97223bda8acc8d4"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/immersiveengineering/recipe/arcfurnace/alloy_rose_gold.json"
-hash = "d7e428844e128ea1856f2886d65c69f522ec10a66e9e018525ecf0c29c426113"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/immersiveengineering/recipe/blastfurnace/cast_iron.json"
-hash = "9bf4b3a6e1ca1c4cf3f41ad59a5f0d6c340154eff1b0669583f3b838c167240f"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/immersiveengineering/recipe/crusher/slush.json"
-hash = "646da885f9c90f138a1a0713d38ac687c0dcf08f1afa836ea8489c7b4c5b3d7a"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/immersiveengineering/recipe/crusher/wheat.json"
-hash = "6aae01411943751a8822fa541a9be1e0e227cd68b011d8a2ea8a24248bb94b45"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/immersiveengineering/recipe/metalpress/rod_cast_iron.json"
-hash = "c4c6f02d3ad485cbaa99b8f7e9f73e78e43d94d1209f7b428f5b956ceb716fbe"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/oritech/recipe/foundry/alloy/electrum.json"
-hash = "65b9aae20029bbc299b2b6c620f990ef00b5a5cf5e7686d0cb12b83814ce1a47"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/railways/railways_liquid_fuel/biodiesel.json"
-hash = "0241d3ad0c55da65b2d270f009823d375273e94a05b6b0cbe24e9b99ea9cfe8d"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/railways/railways_liquid_fuel/biodiesel_high.json"
-hash = "126241a78a1cd1093919b2a0e3464464f4a73552838665ddfccefc194abeb58c"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/railways/railways_liquid_fuel/diesel.json"
-hash = "c83b856ed12985e5d4df699bd229d756964cf87dae9bc92327fcd5c85116c316"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/railways/recipe/fuel_tank.json"
-hash = "d84258f9c54691657cc3d0fa8d5f5e7d74ca7c2d2e984e4cae1c54a07b5ff375"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/railways/recipe/nether_track/blackstone_track.json"
-hash = "ea826014b76d85ef65485f77a809e835f0f935755b38f089e7d8440def5e7720"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/railways/recipe/nether_track/blackstone_track_narrow.json"
-hash = "b3cd81190e5e693fb0268fd2cad9e7cd86047529eb60a17b95bef7e8cb6b4bdd"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/railways/recipe/nether_track/blackstone_track_wide.json"
-hash = "0e02a718ec1fd1dd76e5ee19237389af9a74475779e6c61f569d3c04f8b28996"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/railways/recipe/nether_track/crimson_track.json"
-hash = "5cb39016d12dc8ee06d068c3cff9fd78e4ff811ddaa32d88647147109c35a876"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/railways/recipe/nether_track/crimson_track_narrow.json"
-hash = "e29abc3ff1925cb38f5fd8cf6659fdf2b7ada4b586378a076ad2fdf78512eedc"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/railways/recipe/nether_track/crimson_track_wide.json"
-hash = "9a1693854445a1ab085bf4d1c82f3e6da3eb04482c223f4e63a8ab0ef8f1808d"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/railways/recipe/nether_track/warped_track.json"
-hash = "329b1443910ba853400723572e4ff6276e5187b7668df7b09eb3be5bf1587e30"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/railways/recipe/nether_track/warped_track_narrow.json"
-hash = "268a651a8e5af8690addc6b0895a0b76bc80c0a5c508c50491dcb28328b58314"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/railways/recipe/nether_track/warped_track_wide.json"
-hash = "08ef7bf99d040dc4677663427ae281347531f7165081e58a65a6730dc2999205"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/railways/recipe/semaphore.json"
-hash = "44a1b2f9f85dc64e175e30d81dd83f1f6889efd3cb3c9c443a9c402b5ffbe621"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/railways/recipe/track_narrow.json"
-hash = "918b8b803f98073f2b8c2c354b52956a0e95482d69ecc015961f3508c73b8642"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/railways/recipe/track_switch_brass.json"
-hash = "1a061c907e9ad34188718d2e247d516768a5fd1d91317e0e24ea5423577c8bf4"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/railways/recipe/track_wide.json"
-hash = "5a6d627fa98214e75b6fbed5ce0948315fcfc70d2c7efd23fbe203e80d3c6af3"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/railways/recipe/wood_track/dark_oak_track.json"
-hash = "6e64ddf745e1d28b643319be94a41268d288c9162f1734f94e1a454fb864ac55"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/railways/recipe/wood_track/dark_oak_track_narrow.json"
-hash = "c81695a69fa18f2c60849b049bbb63fc0efe6aad5a09b2cc4956fdd7bd95de7a"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/railways/recipe/wood_track/dark_oak_track_wide.json"
-hash = "ddcc850a1a112828ac7b613897bd8955c9ea3032ad7a52191b7dcf66cfd905d8"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/sawmill/recipe/treated_wood_fence.json"
-hash = "8b461d05b4807505456e0949e1394486682cd8579ec9149fe62834e6a27e55d7"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/sawmill/recipe/treated_wood_planks_horizontal.json"
-hash = "418582fc3210794fc055b2e3dbbacc67f30c5ee8043f132b97183f57039f75cb"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/sawmill/recipe/treated_wood_planks_packaged.json"
-hash = "2e7774e6f21c057e18b5480237d81111a8af2932924bd3520e2678d008fa7392"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/sawmill/recipe/treated_wood_planks_vertical.json"
-hash = "f3b08b114b00df2f334d5386bab019ebbc91c51f2ab1157f1a9dae3dff989ee1"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/sawmill/recipe/treated_wood_slab_horizontal.json"
-hash = "3788725f792c3c83e193b52541270134240bebedc5b42113a71f16fec56fa965"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/sawmill/recipe/treated_wood_slab_packaged.json"
-hash = "3f87b850e05f1490d0102cd5e6517f6c1f9df65711ad6e33021ca81ffa0e27ec"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/sawmill/recipe/treated_wood_slab_vertical.json"
-hash = "b2aedd29345577d9f8805e377993605ca00fb6322fe247791368b655030de576"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/sawmill/recipe/treated_wood_stairs_horizontal.json"
-hash = "9eb20892bf38f520c61909b3d221697ff4d6d20fa2411a42c5b4bc1886c74915"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/sawmill/recipe/treated_wood_stairs_packaged.json"
-hash = "c808fbe5f10206309e63a5f188b0baef45a2b6c046991b883a19e45ec922fc1d"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/sawmill/recipe/treated_wood_stairs_vertical.json"
-hash = "373f8178943f1f70ab12dcaa8bcb3ee097f89a2f8f64db3636c67036c1fb4a9f"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/sawmill/recipe/treated_wood_stick.json"
-hash = "55695e5775f47de10ceb2e3e0742edd27f55fc51de4cac8c33e7aa50fd60f58c"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/sol_valheim_reforged/tags/item/always_edible.json"
-hash = "5e246cf999f7d8e13e9923d7608ad9823af4855a1489f87af9f5c33e30addb06"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/data/sol_valheim_reforged/tags/item/not_food.json"
-hash = "b0df238f09c99a0fb9226038af2af1bf933096623f266e3b5edd90261753f9b3"
-
-[[files]]
-file = "moonlight-global-datapacks/recipe-edits/pack.mcmeta"
-hash = "22183e863df012d0be43a517542d91b755497aba92a678510f92f8275a2a6ca5"
 
 [[files]]
 file = "resourcepacks/bare-bones-boss-bars.pw.toml"

@@ -1,0 +1,70 @@
+{
+  "pack": {
+    "description": "Edits for the modpack",
+    "pack_format": 48
+  },
+  "filter": {
+    "block": [
+      {
+        "namespace": "crossroads",
+        "path": "recipe/base_materials/bronze_alloy_ingot.json"
+      },
+      {
+      	"namespace": "create",
+      	"path": "recipe/(small_)?rose_quartz([a-z]|_)*stonecutting.json"
+      },
+      {
+        "namespace": "oritech",
+        "path": "recipe/crafting/alloy/(steel|electrum|adamant).json"
+      },
+      {
+        "namespace": "oritech",
+        "path": "recipe/foundry/alloy/compat/create/brass.json"
+      },
+      {
+        "namespace": "oritech",
+        "path": "recipe/foundry/alloy/(steel|netherite).json"
+      },
+      {
+        "namespace": "oritech",
+        "path": "recipe/compat/immersiveengineering/(arc)?alloying/electrum.json"
+      },
+      {
+        "namespace": "oritech",
+        "path": "recipe/mixing/compat/create/[a-z]*.json"
+      },
+      {
+      	"namespace": "halcyon",
+      	"path": "recipe/mod_integration/oritech/synthesis/steel.json"
+      },
+      {
+        "namespace": "hephaestus",
+        "path": "recipe/smeltery/alloying/steel.json"
+      },
+      {
+      	"namespace": "oooh_pinky",
+      	"path": "recipe/rose_gold_ingot_manual_only"
+      },
+      {
+        "namespace": "farmersdelight",
+        "path": "recipe/wheat_dough_from_water.json"
+      },
+      {
+      	"namespace": "nautec",
+      	"path": "curios/slots/(prism_monocle|battery).json"
+      },
+      {
+      	"namespace": "alexsmobs",
+      	"path": "recipe/animal_dictionary.json"
+      },
+      {
+        "namespace": "minecraft",
+        "path": "recipe/netherite_ingot.json"
+      },
+      {
+        "namespace": "minecraft",
+        "path": "recipe/bread.json"
+      }
+    ]
+  }
+}

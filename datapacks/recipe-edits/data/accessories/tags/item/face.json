@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "#artifacts:slot/face",
+    "goety:targeting_monocle",
+    "relics:piglin_mask",
+    "nautec:prism_monocle"
+  ]
+}
