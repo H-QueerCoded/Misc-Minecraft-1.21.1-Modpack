@@ -882,7 +882,7 @@
 	#Percent chance for leafcutter anthills to spawn as world gen in each chunk. Set to zero to disable spawning.
 	# Default: 0.004999999888241291
 	# Range: 0.0 ~ 1.0
-	leafcutterAnthillSpawnChance = 0.004999999888241291
+	leafcutterAnthillSpawnChance = 0
 	#Minimum world y-level that gelada monkeys can spawn at
 	# Default: 0
 	# Range: -64 ~ 320
