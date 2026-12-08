@@ -1,0 +1,13 @@
+name = "Aquatic Breeding"
+filename = "fisheggs-1.0.2+neoforge.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/g326EYcN/versions/LJl1ctuu/fisheggs-1.0.2%2Bneoforge.jar"
+hash-format = "sha512"
+hash = "d8da039932fc1b10abb82afde048ad0a8535d3225769badfab785d08c9f77444d937ae4ea038c51331344529213f60ec3ca52555277e7c70f5ff115fb07b2f3f"
+
+[update]
+[update.modrinth]
+mod-id = "g326EYcN"
+version = "LJl1ctuu"

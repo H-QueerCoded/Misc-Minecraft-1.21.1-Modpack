@@ -753,6 +753,11 @@ hash = "2e5f7e96450ed1c9f094784926ef1c296c46cf1bbc76c309e50bb62ed825a4fc"
 metafile = true
 
 [[files]]
+file = "mods/aquatic-breeding.pw.toml"
+hash = "bb2d9cb473ac258569e8833bee20fcc97844f9c78616b6e00d89563e5033008e"
+metafile = true
+
+[[files]]
 file = "mods/architectury-api.pw.toml"
 hash = "187eafde5974beee1263538b462b7b8fe2fc8948c5d413980d9796d55928580b"
 metafile = true
