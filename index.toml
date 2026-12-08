@@ -1263,6 +1263,11 @@ hash = "8b30d03470cc27030f42b6719cdb8975f163ed336fc8592f0277a4291bb08aec"
 metafile = true
 
 [[files]]
+file = "mods/glows.pw.toml"
+hash = "29212d323c3997d13f47dfe86500095f09c478855e9f9ea20e8d7285305006fe"
+metafile = true
+
+[[files]]
 file = "mods/goety.pw.toml"
 hash = "e41fde783f2f9c53e3b4f887cd05f5063c758810a07e97f1710aa679874a9cc6"
 metafile = true
