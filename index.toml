@@ -1420,6 +1420,11 @@ hash = "583a335211bc3a21bb379394344b67d64bffea421e7f7942c254903e1d607814"
 metafile = true
 
 [[files]]
+file = "mods/legionary.pw.toml"
+hash = "65d2ca0c7dfe6f735be0236dce59d53f3b05b0cbb012054c9bb94ea0f75acc22"
+metafile = true
+
+[[files]]
 file = "mods/lets-do-foundation.pw.toml"
 hash = "eede425f26764e520d80d6d76f132b450eab91b1c3ac642b62f2e613444a3818"
 metafile = true

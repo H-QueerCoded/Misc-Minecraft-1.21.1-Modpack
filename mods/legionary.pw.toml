@@ -1,0 +1,13 @@
+name = "Legionary"
+filename = "legionary-1.21.1-1.2.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/GR9gtj6y/versions/clHwP2dD/legionary-1.21.1-1.2.2.jar"
+hash-format = "sha512"
+hash = "0aab2ce82ca515b1384228c8345d8fccdafce89c3ad5034570e8b3ea21a264b12e9d441202c2a75e03806210880be372483dae761dedcf2010ffc980d6a0b4dc"
+
+[update]
+[update.modrinth]
+mod-id = "GR9gtj6y"
+version = "clHwP2dD"
