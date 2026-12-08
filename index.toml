@@ -2759,6 +2759,11 @@ hash = "73d08f8ff9736353b8dda9d80dd140273f5232768ac70e28115505033c2d0a36"
 metafile = true
 
 [[files]]
+file = "mods/sage-brush.pw.toml"
+hash = "f340248eac635f0898004503e0139dab89e1e5032930dca2d2ed4ef69c8b10ed"
+metafile = true
+
+[[files]]
 file = "mods/savage-ender-dragon.pw.toml"
 hash = "8976e8d4e21594aee48e6a0205f7938ae05767704ecf98dd5fb884abd46a371f"
 metafile = true
