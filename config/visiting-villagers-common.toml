@@ -16,7 +16,7 @@
 	#Percentage of villagers that can be visitors. (0-100)
 	# Default: 100
 	# Range: 0 ~ 100
-	visitorSpawnPercentage = 75
+	visitorSpawnPercentage = 50
 	#Maximum number of adult visitors that can spawn in a single check cycle.
 	# Default: 3
 	# Range: 1 ~ 10

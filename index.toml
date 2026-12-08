@@ -253,6 +253,10 @@ file = "config/fastbench.cfg"
 hash = "fe014b978a15ec5008eac8b2acceefbd93dde1a89faf41ca47ef80360b1f170e"
 
 [[files]]
+file = "config/fastpaintings-common.toml"
+hash = "cc3eb643e2db8f10d7a336b83022b7b1b5374bc0d091085877370186917c6dce"
+
+[[files]]
 file = "config/fastsuite.cfg"
 hash = "4d26b4c93838e3e912a8e09f9be0395cd0b7a264f250ea8aa72d68507ce12250"
 
@@ -590,7 +594,7 @@ hash = "091d18a1e5b7d18b5725ce960c8bd9ab16d1e0f28909f115c04cdceebd395bd9"
 
 [[files]]
 file = "config/visiting-villagers-common.toml"
-hash = "1bff8bf377e26657e8950b0c4865ed0547979fc519794f5acac26a7e0c67514b"
+hash = "abd0b98bb49a813d6ea749643ada913e69899969172c074c0c2aac16b207e917"
 
 [[files]]
 file = "config/waterdripsound.json"
