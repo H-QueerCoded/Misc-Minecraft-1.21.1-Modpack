@@ -1340,6 +1340,11 @@ hash = "e7e6b3effe3022cf1fdb900c857111fdcbfd6b385c2d5bd28c914efaed436ecb"
 metafile = true
 
 [[files]]
+file = "mods/isleweaver.pw.toml"
+hash = "15d2c7e53a83da104acaba60b80a6d00355700e084d9bd5c8c8375573b26be21"
+metafile = true
+
+[[files]]
 file = "mods/item-descriptions.pw.toml"
 hash = "e5347f876614ddeaff10c2e7417f946ac5ef56c56acf7838d166d1cd5a8d9d1c"
 metafile = true
@@ -1942,6 +1947,11 @@ metafile = true
 [[files]]
 file = "mods/the-afterdark.pw.toml"
 hash = "79c500952f474fcba455c37f9ec62f4ed2f8222de607c8269c0fef50f4b54ad6"
+metafile = true
+
+[[files]]
+file = "mods/the-beyond.pw.toml"
+hash = "75e9f36f23f4c82685c030ff3e66bc22cb8afcfcb0e07ca01fe8929836c9aa4f"
 metafile = true
 
 [[files]]
