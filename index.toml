@@ -664,6 +664,11 @@ hash = "f0f3c0a2043de2b5142f17c7dbb78356afcabef4b9582faab9832a668125cd41"
 metafile = true
 
 [[files]]
+file = "mods/aggro-fix.pw.toml"
+hash = "1fa6729559a9db8cc494d0f2b033b72ef4ee1852601d7db2cf803411746ef9bf"
+metafile = true
+
+[[files]]
 file = "mods/akashic-tome.pw.toml"
 hash = "18a5b572a9afdb84b24f5c58c4a53022158f8db746dde95531b780d4713f3fc8"
 metafile = true
