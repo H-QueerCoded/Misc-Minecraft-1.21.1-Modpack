@@ -970,11 +970,6 @@ hash = "d9da6eb607351b0667e98eca68ff3fe3e5106cded14cb9c089147528d2fc35bb"
 metafile = true
 
 [[files]]
-file = "mods/create-estrogen.pw.toml"
-hash = "2e6b4b91ba3df20af4e4ff370a1ee2cd97211b066cd09c2c9f801ec96d592b63"
-metafile = true
-
-[[files]]
 file = "mods/create-ratatouille.pw.toml"
 hash = "a8ee3f904904738b7b87b032e17739fb76752e6a0080b8f7d435b91f236aaaf3"
 metafile = true
@@ -1167,11 +1162,6 @@ metafile = true
 [[files]]
 file = "mods/essentialsmod.pw.toml"
 hash = "79f9459660d5ad1d24632108b404f9f25e5d6ff4aa43b4c3c85abcdbddcc8044"
-metafile = true
-
-[[files]]
-file = "mods/estrogen.pw.toml"
-hash = "77ff717a26667119935730227356d7b56a8b97c7129797a1f06f5354562103b8"
 metafile = true
 
 [[files]]
@@ -2126,22 +2116,22 @@ metafile = true
 
 [[files]]
 file = "moonlight-global-datapacks/dungeons-and-taverns-end-castle-standalone.pw.toml"
-hash = "c5336deda4307fdf494100b0c3d1ae36a29ab8c489c16126cd509ab9d0572035"
+hash = "0f36cd054fd9cb5ff369dc443fa6af65f893d4c7661d2a5a7e14f6b504471ff2"
 metafile = true
 
 [[files]]
 file = "moonlight-global-datapacks/dungeons-and-taverns-jungle-temple-overhaul.pw.toml"
-hash = "01693ed82b7df524ec20c9708d03a5d820f8a16d92fa0c225c22cc427dc0ca80"
+hash = "d34426e551f0c8bc91fe68f871ddf685c227ada7c2120904b9f64ca95f816148"
 metafile = true
 
 [[files]]
 file = "moonlight-global-datapacks/dungeons-and-taverns-nether-fortress-overhaul.pw.toml"
-hash = "275beb44f0b07dc07d6dd0d9600066f4bb2f4053b307377c63861683f23835ff"
+hash = "21cd9f8e05721e490f9b8c0cd630efe1a0f98888f6533f0e0d94c452f0b9b028"
 metafile = true
 
 [[files]]
 file = "moonlight-global-datapacks/dungeons-and-taverns-ocean-monument-overhaul.pw.toml"
-hash = "caff92a00eb64b3eabb514d232aec4e4defe7712c1c80c69365e1b89f16750e5"
+hash = "be66f41ee7c72fbeb4eae860cd7e1a9fa7d2eb6342812972cbd3ee45884982af"
 metafile = true
 
 [[files]]
@@ -2151,7 +2141,7 @@ metafile = true
 
 [[files]]
 file = "moonlight-global-datapacks/geophilic.pw.toml"
-hash = "f97b2c4f62dc4b30c7504e139ba7ca7e80c7ee64d038d5d701e601944171b7d7"
+hash = "5279e7f3bf3a3d027fffbdad8cc9a32248663ef1e2af1857412546a823545dfc"
 metafile = true
 
 [[files]]
@@ -2161,7 +2151,7 @@ metafile = true
 
 [[files]]
 file = "moonlight-global-datapacks/how-to-make-a-new-dye.pw.toml"
-hash = "a28e2cfadcb264fca49678fcc944ea4e3800206c3f95ad00e02e7634340069e2"
+hash = "59fac373fca61b2f9b15fa3bdb8f1f35d2cb619028af488bf18dbf9e3afd745a"
 metafile = true
 
 [[files]]
@@ -2186,12 +2176,7 @@ hash = "05e85711341a545f3c44630f4bdd68e7c16e9928a2bbd7220a2fc5fa30663349"
 
 [[files]]
 file = "moonlight-global-datapacks/nofun-dnt.pw.toml"
-hash = "2ae1ea6bcdfa3b7a2812e5073473f4cbd1de97cae15acc37b71e56865105a16d"
-metafile = true
-
-[[files]]
-file = "moonlight-global-datapacks/purpurpack-breed-axolotl-with-tropical-fish-item.pw.toml"
-hash = "399991766f67d18fb34c1b21a4963b34eb3deac0c6612e05f27fb109ccc53c63"
+hash = "a4c2eea8264b2fe25f5bae466ce4a26883b45c1ef9f95f98cd5c10a604a9c409"
 metafile = true
 
 [[files]]

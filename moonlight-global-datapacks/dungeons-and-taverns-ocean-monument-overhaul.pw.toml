@@ -1,6 +1,6 @@
 name = "Dungeons and Taverns Ocean Monument Overhaul"
 filename = "DnT Ocean Monument Replacement v1.2.zip"
-side = "server"
+side = "both"
 pin = true
 
 [download]

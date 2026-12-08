@@ -1,6 +1,6 @@
 name = "[RETIRED] Dungeons and Taverns End Castle Standalone"
 filename = "DnT End Castle Standalone v1.1.zip"
-side = "server"
+side = "both"
 pin = true
 
 [download]
