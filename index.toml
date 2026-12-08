@@ -2303,6 +2303,14 @@ file = "moonlight-global-datapacks/recipe-edits/data/e2s2/chests/dragon_treasure
 hash = "6bd9a8df006c05cd6bbb1b3a095ba8d18f8613758afd25b2788f882ea8fc2e8d"
 
 [[files]]
+file = "moonlight-global-datapacks/recipe-edits/data/enderscape/worldgen/configured_feature/scattered_shadoline_ore.json"
+hash = "a9c982083005dbe3bfeb2d573835c4ca3b3e1f3776fad714cdd539b792cb56bd"
+
+[[files]]
+file = "moonlight-global-datapacks/recipe-edits/data/enderscape/worldgen/configured_feature/shadoline_ore.json"
+hash = "0b3c8a2b19f472de82f13a2a9252caf01ca86bf2dbd07d3b1ebc3115f487cfea"
+
+[[files]]
 file = "moonlight-global-datapacks/recipe-edits/data/farmersdelight/tags/item/pies.json"
 hash = "8fc628cdb713196a41a4cec866b6c0ce6750fad78d5f03c69ccad9154fddd963"
 
