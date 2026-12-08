@@ -1360,7 +1360,7 @@
 	Shiba = true
 	Stonelings = false
 	Toretoise = true
-	Wraith = true
+	Wraith = false
 
 	[mobs.crabs]
 		"Enable Brewing" = true

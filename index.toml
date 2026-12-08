@@ -30,7 +30,7 @@ hash = "15478fc0d78ee4a5c8664c42fa13b55f53abfc30250d165b13f3848eb8253342"
 
 [[files]]
 file = "config/alexsmobs.toml"
-hash = "68def6a41249bc083889cf3138c4519dfe4ef85aefbfb674c75aa719132f9408"
+hash = "566b34428979155d344916808649447e43dcf0692e614edf62d9a9e16eca5796"
 
 [[files]]
 file = "config/alltheleaks.json"
@@ -470,7 +470,7 @@ hash = "8bddb5b165a483b32ae500bf42501474fd0084115664221c5fb578540b1155ae"
 
 [[files]]
 file = "config/quark-common.toml"
-hash = "9cb0005fee41b657e5078f6206dfcf8fcefaa8464a6fdb8edca6ee7de376761b"
+hash = "c82ec1eea57edb860199dd5f38208f131e2b5e5991133f5b850403b91a03ac20"
 
 [[files]]
 file = "config/reachbehind-server.toml"
