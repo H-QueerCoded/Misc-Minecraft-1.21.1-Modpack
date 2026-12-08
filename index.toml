@@ -3037,11 +3037,6 @@ hash = "3e5dda711668d17b90682ed97de17bb6b5dfd7039b360103199c38a1463ab184"
 metafile = true
 
 [[files]]
-file = "resourcepacks/realistic_villagers.pw.toml"
-hash = "901f058610542712dafc808bc9c9566e516acbef172fd01a5a4e51b2c287f34a"
-metafile = true
-
-[[files]]
 file = "resourcepacks/updated-mobs.pw.toml"
 hash = "fd1f90cc1f5c4514451c82bac0a80126f94e3a225e17674c96d75dc593f61739"
 metafile = true
