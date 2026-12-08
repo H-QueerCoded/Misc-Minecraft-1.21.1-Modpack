@@ -2,7 +2,7 @@
   "delayModifier": {
     // Modifies the delay between songs(requires a game restart), lower = shorter delay (1.0 = vanilla). 
     // Default = 0.25
-    "delayModifier": 0.35
+    "delayModifier": 1.0
   },
 
   "pitchVariance": {
