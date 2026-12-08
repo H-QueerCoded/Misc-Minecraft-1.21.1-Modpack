@@ -883,11 +883,6 @@ hash = "bf0c5cf4279509496b9763b7f04449862fbc7277da2c7d368c8caa439c7c3e65"
 metafile = true
 
 [[files]]
-file = "mods/chickensshed.pw.toml"
-hash = "8f88eb95fa761145f8116cda7529086b8c0593aeb419432dd2ad0f9a5b6c21b5"
-metafile = true
-
-[[files]]
 file = "mods/citadel.pw.toml"
 hash = "3ed4424f0c3fb9c2f5ff6ca9a5835b60da4f213d122e48615e26e18d8bbf66bf"
 metafile = true
