@@ -402,7 +402,7 @@ hash = "6ba27cb06047e62b4feb4c626caf9867fee8a0101e3bb037fe0fb09f4c3cb0f2"
 
 [[files]]
 file = "config/morphtool-common.toml"
-hash = "203058b89da362f725041fa2dcdd9a3284b0ba37fb34e61d02602536b6c3ded8"
+hash = "f8f775511515550e355a65fcfe613471ee37fed9417471c85103baf221374269"
 
 [[files]]
 file = "config/mysterious_mountain_lib-common.toml"
