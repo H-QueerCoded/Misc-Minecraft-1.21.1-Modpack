@@ -1898,11 +1898,6 @@ hash = "69ffa7abf1486f867d23ce48f304aff18bb2c19b2ac88ebc9bba927ab18665eb"
 metafile = true
 
 [[files]]
-file = "mods/cristel-lib.pw.toml"
-hash = "08a334ae5565e122d26b819cba16ce784776a10fe100ab2b22de72a5a2bac653"
-metafile = true
-
-[[files]]
 file = "mods/crossroads.pw.toml"
 hash = "984c0c6c4b90e6ef22fd473c2a6dfcd27aef2f04d4b24c06598a78b871f15f18"
 metafile = true
@@ -3015,6 +3010,11 @@ metafile = true
 [[files]]
 file = "mods/zeta.pw.toml"
 hash = "4a7817ccda08202a8eeb61e696b4be8e6e9c5ea144c535940f78bade1032bb55"
+metafile = true
+
+[[files]]
+file = "moonlight-global-datapacks/mansion-redux.pw.toml"
+hash = "70bc742a30b764424404b9435f72ab3d7ca0b94ee367046123cb5af47612171f"
 metafile = true
 
 [[files]]

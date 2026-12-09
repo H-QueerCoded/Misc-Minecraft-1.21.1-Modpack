@@ -1,0 +1,13 @@
+name = "Mansion Redux"
+filename = "Mansion Redux 1.2.zip"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/ojGCcCCI/versions/dL5REzbv/Mansion%20Redux%201.2.zip"
+hash-format = "sha512"
+hash = "751c09b2d8531b332322e21c592e45f6c10e2b40a96f6911dce931be4d019bda2fb080a705b4758487632ff268e1997e7c23831ab5c2cc92220e86332faad4d4"
+
+[update]
+[update.modrinth]
+mod-id = "ojGCcCCI"
+version = "dL5REzbv"
