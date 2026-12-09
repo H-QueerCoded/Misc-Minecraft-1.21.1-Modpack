@@ -1498,6 +1498,14 @@ file = "datapacks/recipe-edits/pack.mcmeta"
 hash = "22183e863df012d0be43a517542d91b755497aba92a678510f92f8275a2a6ca5"
 
 [[files]]
+file = "kubejs/server_scripts/theurgy.js"
+hash = "2dde4f0c2bc8365b4b7d982e212d380c7146cfa18d241dd56a32b6295f72dcf5"
+
+[[files]]
+file = "kubejs/startup_scripts/sulfurs.js"
+hash = "5f6e18bc40ac2e957007afabb08b58d20f4c359d9733ef74ca9de52da9e21c8f"
+
+[[files]]
 file = "mods/accessible-step.pw.toml"
 hash = "0a29963989ee266df0d14affbab7b080e48e1d03630c242edd3e32e19ced44eb"
 metafile = true
@@ -2288,6 +2296,11 @@ hash = "52be2f8af37fa9a10f817b3a676e56c9cdf33a3632048d8e922312878244b794"
 metafile = true
 
 [[files]]
+file = "mods/kubejs.pw.toml"
+hash = "be9f3f981dd69822b4a3e5ab6fd677ec69a4e01dcf66c62e239b6ef65f31f0fd"
+metafile = true
+
+[[files]]
 file = "mods/labels.pw.toml"
 hash = "457684159486fddf4466a106290ebe2c4a3d32023535312a25f09bfa7f9a8994"
 metafile = true
@@ -2738,6 +2751,11 @@ hash = "cb0a41891907a43d1fa5d23fb594ba64e60129d4048b2028e4ae472556c071b6"
 metafile = true
 
 [[files]]
+file = "mods/rhino.pw.toml"
+hash = "e55ca32b338a0e0540f4fec5170675d860566255ae0f45692a00cb4ebf2eb535"
+metafile = true
+
+[[files]]
 file = "mods/right-click-and-milk.pw.toml"
 hash = "73d08f8ff9736353b8dda9d80dd140273f5232768ac70e28115505033c2d0a36"
 metafile = true
@@ -2850,6 +2868,11 @@ metafile = true
 [[files]]
 file = "mods/the-beyond.pw.toml"
 hash = "75e9f36f23f4c82685c030ff3e66bc22cb8afcfcb0e07ca01fe8929836c9aa4f"
+metafile = true
+
+[[files]]
+file = "mods/theurgy-kubejs.pw.toml"
+hash = "8cf0e965913054f8f5c5b4a93549185912e6ad7241d5f6f8d424a554f3df0d3f"
 metafile = true
 
 [[files]]
