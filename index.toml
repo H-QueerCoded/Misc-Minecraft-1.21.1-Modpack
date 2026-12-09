@@ -2414,7 +2414,7 @@ metafile = true
 
 [[files]]
 file = "mods/modonomicon.pw.toml"
-hash = "f527b20bcb20d862d1679b4c02d40fd736690175a95789ec5a810c49063881c4"
+hash = "baffe975cc50a52d106aa2449dc539f000b339419f5527d85b7fc840efaf9cc1"
 metafile = true
 
 [[files]]
