@@ -1447,6 +1447,10 @@ file = "datapacks/recipe-edits/data/railways/recipe/wood_track/dark_oak_track_wi
 hash = "ddcc850a1a112828ac7b613897bd8955c9ea3032ad7a52191b7dcf66cfd905d8"
 
 [[files]]
+file = "datapacks/recipe-edits/data/respawninganimals/tags/entity_type/persistent_animals.json"
+hash = "d34c9c60f1ed6a846c44ef4e1716a40cfcd5872e4dfc2954c9c21c0ce6d6cf52"
+
+[[files]]
 file = "datapacks/recipe-edits/data/sawmill/recipe/treated_wood_fence.json"
 hash = "8b461d05b4807505456e0949e1394486682cd8579ec9149fe62834e6a27e55d7"
 

@@ -1,0 +1,12 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:sniffer",
+    "minecraft:axolotl",
+    "species:springling",
+    "species:goober",
+    "species:cruncher",
+    "species:treeper",
+    "species:mammutilation"
+  ]
+}
