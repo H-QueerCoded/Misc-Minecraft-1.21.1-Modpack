@@ -2674,7 +2674,7 @@ metafile = true
 
 [[files]]
 file = "mods/rearm.pw.toml"
-hash = "0252f074c9b8a9ef31b60ea5cc2535433cc69a06214e4e7aeaaffe2144d5d803"
+hash = "5ef539941e27de8f5d33dcf3fbfc74778739aab31fe883d0cda9572b658f087f"
 metafile = true
 
 [[files]]

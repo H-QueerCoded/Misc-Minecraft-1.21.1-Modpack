@@ -1,13 +1,13 @@
 name = "ReArm: Combat Overhaul"
-filename = "rearm-neoforge-2.5.10+1.21.1.jar"
+filename = "rearm-neoforge-2.5.11+1.21.1.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/NHzN2FGz/versions/2T1oQ5Ad/rearm-neoforge-2.5.10%2B1.21.1.jar"
+url = "https://cdn.modrinth.com/data/NHzN2FGz/versions/orNix8jX/rearm-neoforge-2.5.11%2B1.21.1.jar"
 hash-format = "sha512"
-hash = "650f78d3ee546adbbe48645b759a664b96a58bc3d3b8238631b7429f2cc30b52ccea54cb3859cfed402b3f8277a16df5557d2a1c26bdb1d7ec767eb3f1ac806e"
+hash = "f4fd384900c93e72acc487442e9d36b7ec64e3ba85da6244cc77299a5e62123fa0ec0cdc6a8a5df01f8c4b5645f0cf066e41eae9c4c578afa5c4cb7b034f30f6"
 
 [update]
 [update.modrinth]
 mod-id = "NHzN2FGz"
-version = "2T1oQ5Ad"
+version = "orNix8jX"
