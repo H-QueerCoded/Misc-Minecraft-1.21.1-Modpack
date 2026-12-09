@@ -602,7 +602,7 @@ hash = "0cbcb619e283317d79134886b2b5cf73bb165a3b13ee328ae4461ddcfd61c02a"
 
 [[files]]
 file = "config/witherreincarnated/client.toml"
-hash = "5da643a7792bf045ff7df6ef2b0e65a6bec78084f65f17b07c9cd57cc2bee0e8"
+hash = "686c2d9cf08cb7cdea6121306d63fa3cea54048adbe4f710a20073b54c218ecd"
 
 [[files]]
 file = "config/witherreincarnated/common.toml"
@@ -662,7 +662,7 @@ hash = "6dab85cac863c7a25cd305c007e4ea494baf616430cfeab9fe1d69692d29f077"
 
 [[files]]
 file = "datapacks/improved-enchanting-lite/data/improvedenchanting/enchantment/illagers_bane.json"
-hash = "ad3c0c06bd98162f0b9f14353bb213ec26ada854885aba462b6eacf80e2d172d"
+hash = "c97f51118a89ced485f8434244218c8eaaeb032c452e450f58b29ebf3c28f4cf"
 
 [[files]]
 file = "datapacks/improved-enchanting-lite/data/improvedenchanting/tags/enchantment/in_enchanting_table.json"

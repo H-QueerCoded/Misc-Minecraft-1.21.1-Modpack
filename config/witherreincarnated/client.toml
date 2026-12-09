@@ -11,7 +11,7 @@
 "Wither Shine Colour (default: 0xFFFFFF)" = 16777215
 "Wither Death Flare Colour (default: 0x5be3e8)" = 6022120
 "Remove Wither Wings (default: false)" = true
-"Vanilla Wither Bossbar (default: false)" = false
+"Vanilla Wither Bossbar (default: false)" = true
 "Wither Ribcage Item (default: \"minecraft:nether_star\")" = "minecraft:nether_star"
 "Distant Fire Detail (default: 1.0)" = 1.0
 "Wither Shine Detail (default: 1.0)" = 1.0
