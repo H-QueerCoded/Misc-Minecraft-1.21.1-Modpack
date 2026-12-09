@@ -669,6 +669,11 @@ file = "datapacks/improved-enchanting-lite/pack.mcmeta"
 hash = "05e85711341a545f3c44630f4bdd68e7c16e9928a2bbd7220a2fc5fa30663349"
 
 [[files]]
+file = "datapacks/mansion-redux.pw.toml"
+hash = "70bc742a30b764424404b9435f72ab3d7ca0b94ee367046123cb5af47612171f"
+metafile = true
+
+[[files]]
 file = "datapacks/nofun-dnt.pw.toml"
 hash = "a4c2eea8264b2fe25f5bae466ce4a26883b45c1ef9f95f98cd5c10a604a9c409"
 metafile = true
@@ -3018,11 +3023,6 @@ metafile = true
 [[files]]
 file = "mods/zeta.pw.toml"
 hash = "4a7817ccda08202a8eeb61e696b4be8e6e9c5ea144c535940f78bade1032bb55"
-metafile = true
-
-[[files]]
-file = "moonlight-global-datapacks/mansion-redux.pw.toml"
-hash = "70bc742a30b764424404b9435f72ab3d7ca0b94ee367046123cb5af47612171f"
 metafile = true
 
 [[files]]
