@@ -30,7 +30,7 @@ hash = "15478fc0d78ee4a5c8664c42fa13b55f53abfc30250d165b13f3848eb8253342"
 
 [[files]]
 file = "config/alexsmobs.toml"
-hash = "566b34428979155d344916808649447e43dcf0692e614edf62d9a9e16eca5796"
+hash = "ee274cdf55e197e242d26c6427a67a249dc1357ccf53707aba6fac99a85cc72e"
 
 [[files]]
 file = "config/alltheleaks.json"
