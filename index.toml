@@ -1718,11 +1718,6 @@ hash = "12d56697c2350c0bd9669e35bd87fba89984cfc0016be1cc3ec0eb05b876a3bc"
 metafile = true
 
 [[files]]
-file = "mods/blazing-bamboo-continued.pw.toml"
-hash = "413364f900b3ae67d8ad06171c19553c9da5ba94d1244d7a096364617d0a841d"
-metafile = true
-
-[[files]]
 file = "mods/blocks-bogies.pw.toml"
 hash = "07f30551060d5eb77a36ad9eb26131751d790d8e43378faf4143c6f53f0da245"
 metafile = true
