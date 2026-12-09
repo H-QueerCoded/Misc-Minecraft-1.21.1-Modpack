@@ -14,6 +14,14 @@
       	"path": "recipe/(small_)?rose_quartz([a-z]|_)*stonecutting.json"
       },
       {
+      	"namespace": "goety",
+      	"path": "worldgen/placed_feature/pine_tree.json"
+      },
+      {
+      	"namespace": "goety",
+      	"path": "neoforge/biome_modifier/add_pine_tree.json"
+      },
+      {
         "namespace": "oritech",
         "path": "recipe/crafting/alloy/(steel|electrum|adamant).json"
       },

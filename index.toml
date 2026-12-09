@@ -229,20 +229,16 @@ file = "config/essentials-server.toml"
 hash = "b4ed06783003490d0476f5a80db37f204ecc61e55da3bc0bb02e2e01a3cde0cd"
 
 [[files]]
+file = "config/everycomp-client.toml"
+hash = "bd8ae14b1e306fc8ba820e20bb80643fd9844e04e69489012824425c785887d6"
+
+[[files]]
 file = "config/everycomp-common.toml"
 hash = "0c9e53beefd9e8f6e081ee7f7283c66a870e0c41e5c4512cd508ae5aa01e5362"
 
 [[files]]
 file = "config/everycomp-entries.toml"
-hash = "402a27067ee1add36b1d2f00af7ca8cf9d01b38d1a1f755383cf98a8099e9876"
-
-[[files]]
-file = "config/everycomp-hazardous.toml"
-hash = "690479feb778b02366b4def6f58586dca088b9472065a0a9d373101d66698ccd"
-
-[[files]]
-file = "config/expandeddelight-common.toml"
-hash = "075fa7464a4a36fa1c79f3f93c6408b99f8e0e05e66cd4dca075757c2462cb59"
+hash = "fcc3f3e2b6296e857e74056e2b8dbe14f9b2e503a23c40fbd0b8d71815b421a4"
 
 [[files]]
 file = "config/experience_obliterator.json"
@@ -254,7 +250,7 @@ hash = "1eecc5b541b94652f11619de138f2f958a71034e3466a7d7096f1b739060dce6"
 
 [[files]]
 file = "config/fastbench.cfg"
-hash = "fe014b978a15ec5008eac8b2acceefbd93dde1a89faf41ca47ef80360b1f170e"
+hash = "b06bddf57a5f4b03799f10498da261a71970657374c6af82f1e3bff2292a563c"
 
 [[files]]
 file = "config/fastpaintings-common.toml"
@@ -1512,7 +1508,7 @@ hash = "b0df238f09c99a0fb9226038af2af1bf933096623f266e3b5edd90261753f9b3"
 
 [[files]]
 file = "datapacks/recipe-edits/pack.mcmeta"
-hash = "22183e863df012d0be43a517542d91b755497aba92a678510f92f8275a2a6ca5"
+hash = "8eeac0fd42a4a7a4e7e12248a5712ac33bba5d7b41e252a9e17dd7651c46b9dd"
 
 [[files]]
 file = "kubejs/server_scripts/theurgy.js"

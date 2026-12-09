@@ -1,17 +1,5 @@
-		[types.wood_type.thaumon]
-			greatwood = true
-			silverwood = true
-
-		[types.wood_type.upgrade_aquatic]
-			driftwood = true
-			river = true
-
 		[types.wood_type.vinery]
 			dark_cherry = true
-
-		[types.wood_type.resonantend]
-			chorus = true
-			chorus_heartwood = true
 
 		[types.wood_type.windswept]
 			holly = true
@@ -23,27 +11,33 @@
 			ancient = true
 			blossom = false
 
-		[types.leaves_type.thaumon]
-			greatwood = true
-			silverwood = true
+		[types.wood_type.enderscape]
+			veiled = true
+			celestial = true
+			murublight = true
 
-		[types.leaves_type.upgrade_aquatic]
-			river = true
+		[types.wood_type.goety]
+			haunted = true
+			rotten = true
+			marsh = true
+			windswept = true
+			pine = false
+			chorus = true
+			corrupt_chorus = true
+
+		[types.wood_type.culturaldelights]
+			beanstalk = true
 
 		[types.leaves_type.vinery]
-			grapevine = true
+			grapevine = false
 			dark_cherry = true
-			apple = true
-
-		[types.leaves_type.resonantend]
-			yellow_chorus = false
-			chorus_blossom = true
+			apple = false
 
 		[types.leaves_type.windswept]
 			holly = true
 			chestnut = true
 			pine = true
-			flowering_acacia = true
+			flowering_acacia = false
 
 		[types.leaves_type.quark]
 			ancient = true
@@ -52,6 +46,21 @@
 			orange_blossom = false
 			yellow_blossom = false
 			red_blossom = false
+
+		[types.leaves_type.goety]
+			hardened = true
+			rotten = true
+			marsh = true
+			windswept = true
+			pine = false
+			chorus = true
+			chorus_blossom = true
+
+		[types.leaves_type.culturaldelights]
+			avocado = false
+			fruiting_avocado = false
+			lemon = false
+			fruiting_lemon = false
 
 		[types.stone_type.ae2]
 			quartz = true
@@ -67,15 +76,6 @@
 			shale = false
 			myalite = true
 			permafrost = false
-
-		[types.stone_type.thaumon]
-			amber = true
-			arcane_stone = true
-			eldritch_stone = true
-			ancient_stone = true
-
-		[types.stone_type.upgrade_aquatic]
-			tooth = false
 
 		[types.stone_type.windswept]
 			shale = true
@@ -94,59 +94,19 @@
 			scoria = true
 			scorchia = true
 
-		[types.crystal_type.ae2]
-			quartz = true
+		[types.stone_type.enderscape]
+			mirestone = true
+			veradite = true
+			kurodite = true
 
-		[types.dust_type.ae2]
-			fluix = true
+		[types.stone_type.goety]
+			shade_stone = true
+			highrock = true
+			siltstone = true
+			ominous_stone = true
 
-		[types.metal_type.create]
-			zinc = true
-			brass = true
-
-		[types.metal_type.e2s2]
-			asterite = false
-			voidmetal = false
-			sunbeam = false
-			godsoul = false
-			platinum = false
-			tungsten = false
-			tungsten_carbide = false
-
-		[types.metal_type.extendedae]
-			entro = true
-
-		[types.metal_type.halcyon]
-			ecliptrum = false
-
-		[types.metal_type.hephaestus]
-			cobalt = false
-			steel = false
-
-		[types.metal_type.lingua_mundi]
-			infused_iron = true
-
-		[types.metal_type.nautec]
-			aquarine_steel = true
-			cast_iron = true
-			aquarine_copper = true
-
-		[types.metal_type.neoecoae]
-			aluminum = false
-			tungsten = true
-			aluminum_alloy = false
-			black_tungsten_alloy = false
-			energized_superconductive = false
-
-		[types.metal_type.oritech]
-			steel = false
-			energite = false
-			nickel = false
-			biosteel = false
-			platinum = true
-			adamant = false
-			electrum = false
-			duratium = false
+		[types.stone_type.the_beyond]
+			pearl = true
 
 		[types.cake.vanilladelight]
 			carrot_cake = true
@@ -157,6 +117,13 @@
 
 		[types.lantern.windswept]
 			ice_lantern = true
+
+		[types.lantern.enderscape]
+			bulb_lantern = true
+
+		[types.lantern.legionary]
+			golden_lantern = true
+			golden_soul_lantern = true
 
 		[entries.wood_type.copperagebackport]
 			shelf = true
@@ -197,6 +164,31 @@
 		[entries.wood_type.create]
 			window = true
 			window_pane = true
+
+		[entries.wood_type.furniture]
+			shutter = true
+			clock = true
+			dresser = true
+			cabinet = true
+			mirror = true
+			wardrobe = true
+			desk = true
+			bench = true
+			desk_chair = true
+			grandfather_clock = true
+
+		[entries.wood_type.vinery]
+			wine_rack_mid = true
+			chair = true
+			barrel = true
+			drawer = true
+			wine_rack_small = true
+			shelf = true
+			wine_rack_big = true
+			table = true
+			big_table = true
+			cabinet = true
+			lattice = true
 
 		[entries.leaves_type.quark]
 			hedge = true
@@ -263,95 +255,3 @@
 			carved_bricks = true
 			pillar = true
 			brick_lattice = true
-
-		[entries.crystal_type.lapidarist]
-			polished = true
-			pillar = true
-			brick_stairs = true
-			bricks = true
-			brick_slab = true
-			chiseled = true
-
-		[entries.dust_type.lapidarist]
-			cut = true
-			tiles = true
-			brick_stairs = true
-			pillar = true
-			tile_stairs = true
-			bricks = true
-			cut_slab = true
-			tile_slab = true
-			brick_slab = true
-			cut_stairs = true
-			chiseled = true
-
-		[entries.metal_type.create]
-			table_cloth = false
-			tile_slab = false
-			ornate_window = false
-			ladder = false
-			ornate_window_pane = false
-			scaffolding = false
-			encased_shaft = false
-			belt_funnel = false
-			tiles = false
-			shingles = false
-			tile_stairs = false
-			encased_large_cogwheel = false
-			door = false
-			sheet = false
-			valve_handle = false
-			shingle_slab = false
-			shingle_stairs = false
-			encased_cogwheel = false
-			funnel = false
-			casing = false
-
-		[entries.metal_type.lapidarist]
-			cut = true
-			tiles = true
-			tile_stairs = true
-			bricks = true
-			cut_slab = true
-			cut_stairs = true
-			brick_stairs = true
-			pillar = true
-			tile_slab = true
-			brick_slab = true
-			chiseled = true
-
-		[entries.metal_type.minecraft]
-			nugget = false
-			bars = false
-
-		[entries.metal_type.createdeco]
-			catwalk = false
-			mesh_fence = false
-			blue_lamp = false
-			ladder = false
-			yellow_lamp = false
-			catwalk_stairs = false
-			sheet_metal = false
-			support_wedge = false
-			window = false
-			red_lamp = false
-			catwalk_railing = false
-			green_lamp = false
-			window_pane = false
-			hull = false
-			bars_overlay = false
-			support = false
-			bars = false
-
-		[entries.gem_type.lapidarist]
-			cut = true
-			tiles = true
-			brick_stairs = true
-			pillar = true
-			tile_stairs = true
-			bricks = true
-			cut_slab = true
-			tile_slab = true
-			brick_slab = true
-			cut_stairs = true
-			chiseled = true
