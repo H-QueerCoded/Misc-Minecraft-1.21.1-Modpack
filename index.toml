@@ -1579,6 +1579,11 @@ hash = "18a5b572a9afdb84b24f5c58c4a53022158f8db746dde95531b780d4713f3fc8"
 metafile = true
 
 [[files]]
+file = "mods/alexs-delight.pw.toml"
+hash = "516e0ce480882c6a73773d685dfc00b2228e1be6f2108488a614063d0dca261e"
+metafile = true
+
+[[files]]
 file = "mods/alexsmobsneo.pw.toml"
 hash = "db70d90901a8ec61b653a502d98fc34ae69803ea45a91a03a32a4d708630bb6f"
 metafile = true
