@@ -1,0 +1,13 @@
+name = "No Creeper Grief"
+filename = "NoCreeperGrief-[1.21.5]-v.1.2.0.zip"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/flHpkyzN/versions/SOrT6q75/NoCreeperGrief-%5B1.21.5%5D-v.1.2.0.zip"
+hash-format = "sha512"
+hash = "b5bead27ba91a9a5740adf853e315fb4f6d2552e679f4a11e60b1e41107ab86538ba9d83fac003c0f1270520998b0cc902fae29391fe3fee8776e3b3ca77db01"
+
+[update]
+[update.modrinth]
+mod-id = "flHpkyzN"
+version = "SOrT6q75"

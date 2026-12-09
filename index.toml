@@ -678,6 +678,11 @@ hash = "70bc742a30b764424404b9435f72ab3d7ca0b94ee367046123cb5af47612171f"
 metafile = true
 
 [[files]]
+file = "datapacks/no-creeper-grief.pw.toml"
+hash = "a891c90c61df8dc91a2d408d17c476ab05d077228ac32474febd19ff30c7ec9c"
+metafile = true
+
+[[files]]
 file = "datapacks/nofun-dnt.pw.toml"
 hash = "a4c2eea8264b2fe25f5bae466ce4a26883b45c1ef9f95f98cd5c10a604a9c409"
 metafile = true
