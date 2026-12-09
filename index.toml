@@ -1668,11 +1668,6 @@ hash = "654a1d71b0c4fab1b60733516939772bd1627c88bb70c2405841cf62a959aedb"
 metafile = true
 
 [[files]]
-file = "mods/azurelib.pw.toml"
-hash = "ec80c2b62fbf93a70aae05bdcedf59102bab665a9f5cc3991998a7e448e106ac"
-metafile = true
-
-[[files]]
 file = "mods/backport-copper-age.pw.toml"
 hash = "af9a5e8ab68afb107f5fd808b25171ce09096c98b6f5865d8b688ca3148cd516"
 metafile = true
@@ -2400,11 +2395,6 @@ metafile = true
 [[files]]
 file = "mods/mini-boss-boss-bars.pw.toml"
 hash = "a28f2c74954df344af085c32fe9a71c7fe07c836b733b6c006a8c9883749391c"
-metafile = true
-
-[[files]]
-file = "mods/mmlib.pw.toml"
-hash = "65db1262f3d0823a0795b8b38328c0eceeb4632892f7c168e3c8e6abf4638735"
 metafile = true
 
 [[files]]
