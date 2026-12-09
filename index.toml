@@ -601,6 +601,14 @@ file = "config/windswept-common.toml"
 hash = "0cbcb619e283317d79134886b2b5cf73bb165a3b13ee328ae4461ddcfd61c02a"
 
 [[files]]
+file = "config/witherreincarnated/client.toml"
+hash = "5da643a7792bf045ff7df6ef2b0e65a6bec78084f65f17b07c9cd57cc2bee0e8"
+
+[[files]]
+file = "config/witherreincarnated/common.toml"
+hash = "7a7d8a05baff160c978e50e235b5a2d634ed16ee837d859834364b8ec775ebdb"
+
+[[files]]
 file = "config/zeta-common.toml"
 hash = "ea1fa91de03d8f6f3c36b0c6cef77375a8365790ac0acb63fd558643d54d677f"
 
