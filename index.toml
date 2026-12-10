@@ -61,6 +61,10 @@ file = "config/alternatingflux-server.toml"
 hash = "f50ca81b0d535a363a7a23f9f414d04812f79b0025a33a6e1bf75b530c298e50"
 
 [[files]]
+file = "config/amendments-client.toml"
+hash = "ee6012a5c6047969d92d2d63f2258b7f595f7b7e7db450870fdf0e341b175063"
+
+[[files]]
 file = "config/applieddelight-server.toml"
 hash = "2e51875fd8ff9ea82cf510d28faf5d016f18f7201d14ba33ad3ed84e0ce2c4a4"
 
@@ -109,16 +113,8 @@ file = "config/betterdeserttemples/neoforge-1_21/itemframes.json"
 hash = "5997f8df9f3487c89e3b113ba19b425877989815efceaceb103e5c5ba9e80464"
 
 [[files]]
-file = "config/betterdungeons-neoforge-1_21.toml"
-hash = "001af14b87e8ac35e7524cc243a43ad01596d1b12b3065add54701000be27527"
-
-[[files]]
 file = "config/bettermineshafts-neoforge-1_21.toml"
 hash = "ee344cb26d156e67baa987f193fb44947fa6b3869b80aa16ef2b257370dc1ff1"
-
-[[files]]
-file = "config/betteroceanmonuments-neoforge-1_21.toml"
-hash = "25d995ddf8f2a61c241358cd806555513d7d262a326b82eb610e01cfac1d3161"
 
 [[files]]
 file = "config/betterstrongholds-neoforge-1_21.toml"
@@ -230,7 +226,7 @@ hash = "b4ed06783003490d0476f5a80db37f204ecc61e55da3bc0bb02e2e01a3cde0cd"
 
 [[files]]
 file = "config/everycomp-client.toml"
-hash = "bd8ae14b1e306fc8ba820e20bb80643fd9844e04e69489012824425c785887d6"
+hash = "9638682a4e4fc05d48316a817e4b27514ab1cca2e07c9ef781002a87591320b4"
 
 [[files]]
 file = "config/everycomp-common.toml"
@@ -266,7 +262,7 @@ hash = "b6c85cb392f799ed932ffe8d6051f48a283a0df3f8674acf4f8d89341836e686"
 
 [[files]]
 file = "config/fml.toml"
-hash = "ed186f0052e4d8565e8b5cecfe8fe0e7c6b22a4f4787fe60ca5d6fefe2f483ac"
+hash = "bbcd418cf591562157076eecda5aa45882a9700ea6255de2fbb7f6ff733d4884"
 
 [[files]]
 file = "config/friendsandfoes.json"
