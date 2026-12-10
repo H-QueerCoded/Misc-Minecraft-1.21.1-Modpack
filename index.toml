@@ -14,7 +14,7 @@ hash = "7ddb79a2c30485cf2f8ae3c641b6cc48d4a75c7752010ec16f8b0a22b4ea9ae6"
 
 [[files]]
 file = "config/advancementdisable.toml"
-hash = "70ae0d9121441352e948999670f95eb450d6a9dc7d8154f73c7bb8323a9cc063"
+hash = "62864a340c0b7a0dd97dab338c8cacc2b6b4bcbb2bf9dfd5a298ff08fab5fbb5"
 
 [[files]]
 file = "config/ae2-common.toml"
@@ -1817,11 +1817,6 @@ metafile = true
 [[files]]
 file = "mods/companion.pw.toml"
 hash = "62960c4bdf7d3fc4a60b4959360342b7a3af5b7ac054091121b336b8716887ba"
-metafile = true
-
-[[files]]
-file = "mods/complementary-nautilus.pw.toml"
-hash = "8c5b3807608ff5fed67eb117787e2d291b65cac4cb1c889d1cbb4e26fab0fbdd"
 metafile = true
 
 [[files]]

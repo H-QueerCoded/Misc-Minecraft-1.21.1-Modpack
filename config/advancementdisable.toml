@@ -7,5 +7,6 @@ disabledMods = [
 	"corn_delight",
 	"alexsmobs",
 	"nova_structures",
-	"furniture"
+	"furniture",
+	"clutterbestiary"
 ]
