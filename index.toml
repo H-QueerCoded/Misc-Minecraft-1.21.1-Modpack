@@ -2130,11 +2130,6 @@ hash = "73360e397134d238ee8fd21d33fd7f9275e9441f74f8f1b6ed92278877c0b9f1"
 metafile = true
 
 [[files]]
-file = "mods/fragmentum.pw.toml"
-hash = "54eed6cea4cc28e8859b7b4ed926b88cbf1e156e54af6936379712e5ef3222f9"
-metafile = true
-
-[[files]]
 file = "mods/frame-changer.pw.toml"
 hash = "9a4208ccd7c3b192fcf70dc10d61ed4854f7dd169ab093fc18d9b51af0b91aeb"
 metafile = true
@@ -2392,11 +2387,6 @@ metafile = true
 [[files]]
 file = "mods/little-logistics.pw.toml"
 hash = "2b3be51fe78d9f8e160e890a738464db3b51653f13bc9efa0f0fe7afe76c2750"
-metafile = true
-
-[[files]]
-file = "mods/maestro-music.pw.toml"
-hash = "80d981dfe8dfe59fdf0a686dd6b81309cfd88bb13083d96acfe0ad5c62ba5596"
 metafile = true
 
 [[files]]
