@@ -30,7 +30,7 @@ hash = "15478fc0d78ee4a5c8664c42fa13b55f53abfc30250d165b13f3848eb8253342"
 
 [[files]]
 file = "config/alexsmobs.toml"
-hash = "ee274cdf55e197e242d26c6427a67a249dc1357ccf53707aba6fac99a85cc72e"
+hash = "cb4f0554c043c8eaed6ba3a3de00976b7d7d2e283ecf4a79dd711ea1cb9d11c8"
 
 [[files]]
 file = "config/alltheleaks.json"
@@ -158,7 +158,7 @@ hash = "892908fc9a7cb390cb7937574cb3ef31bdf405988f552bac75bbbcbdccbda7fe"
 
 [[files]]
 file = "config/clutterbestiary_config.json"
-hash = "b3fbff1581c86e33dbb7b6155491d3080f3ac35cc4a0f2d606d41dedd89bad5d"
+hash = "cf79831f4fe16bed9805b6ba3e90f588d9e447f9507e74e457f97f7b1c6af630"
 
 [[files]]
 file = "config/copperagebackport.json"

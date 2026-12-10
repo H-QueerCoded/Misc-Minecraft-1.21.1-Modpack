@@ -9,7 +9,7 @@
   },
   "kiwi_spawn_weight": {
     "comment": "Spawn weight for kiwi.",
-    "value": 30
+    "value": 0
   },
   "echofin_max_group_size": {
     "comment": "Maximum group size for echofin.",
