@@ -1,0 +1,13 @@
+name = "Into the Sun"
+filename = "Into the Sun RP V1 (1.21.1).zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/abb8kdPr/versions/LI5tWV4V/Into%20the%20Sun%20RP%20V1%20%281.21.1%29.zip"
+hash-format = "sha512"
+hash = "ebb47f25e01de9dd98be12fc230fc71cc4cdb331830e29c4d0291f8d1fc8a99564382b31a42f8306cab0d6a5319a2e7281ac01c783c8a87e7d9197a8ed1c5133"
+
+[update]
+[update.modrinth]
+mod-id = "abb8kdPr"
+version = "LI5tWV4V"

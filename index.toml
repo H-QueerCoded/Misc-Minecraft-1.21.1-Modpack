@@ -498,7 +498,7 @@ hash = "38ad6465608dd577493c081be47417a9d491be67cfd1e8cfeaa0ac4694d533bd"
 
 [[files]]
 file = "config/resourcepackoverrides.json"
-hash = "4214502928cd8213693522c5789a6e2c0b6cccbd2f0cc3b421f6403e94095562"
+hash = "093a1036dea8afecf3a0876bacbe9e3ee7e5cb5d6a96731b2375e8fe0d8dac3a"
 
 [[files]]
 file = "config/retrorama.json"
@@ -2654,6 +2654,11 @@ hash = "d935e4ce118d15c88b10809df85e801f0e9577855f870f3c28e5a0bd5e7fecf6"
 metafile = true
 
 [[files]]
+file = "mods/polytone.pw.toml"
+hash = "9d937a18c45d97e551c97677f5ed65c0a31837ba63e3767dbca7a498dadb9d58"
+metafile = true
+
+[[files]]
 file = "mods/presence-footsteps-forge.pw.toml"
 hash = "bc7b8fc32be0531ec1f3300b4720d97fcc266527def7476f4da1c8a5d91d1a36"
 metafile = true
@@ -3059,6 +3064,10 @@ hash = "4a7817ccda08202a8eeb61e696b4be8e6e9c5ea144c535940f78bade1032bb55"
 metafile = true
 
 [[files]]
+file = "polytone_options.json"
+hash = "356a023f64290ae87a05a841a122edb0e1a34b237821ee5c437938297b18b79b"
+
+[[files]]
 file = "resourcepacks/bare-bones-boss-bars.pw.toml"
 hash = "2b18fc542d23ef604a37a4822ed4a218a6abf800ca0a4485bec49d1900094e47"
 metafile = true
@@ -3074,8 +3083,18 @@ hash = "cc4c03200baa367d40720320336b692e6c4fe71edbea890e27210bb2cc42408c"
 metafile = true
 
 [[files]]
+file = "resourcepacks/into-the-sun.pw.toml"
+hash = "b7b99789b9e0a06ba2b6552beb9f818b531a3aa471c06185d74f5160fc720dbd"
+metafile = true
+
+[[files]]
 file = "resourcepacks/mod-descriptions.pw.toml"
 hash = "b53395f427a4b5f5719041db2d35cbd2052930e67801228b0c95ff69f70136f3"
+metafile = true
+
+[[files]]
+file = "resourcepacks/moonlitnights.pw.toml"
+hash = "a20709ad8fc4b81da979ddce072d8e515c4407f3be2adc8bcb6698c66342a219"
 metafile = true
 
 [[files]]
@@ -3086,6 +3105,11 @@ metafile = true
 [[files]]
 file = "resourcepacks/no-wooden-slots-for-immersive-engineering.pw.toml"
 hash = "3e5dda711668d17b90682ed97de17bb6b5dfd7039b360103199c38a1463ab184"
+metafile = true
+
+[[files]]
+file = "resourcepacks/polylight.pw.toml"
+hash = "ff0c78c7994a14981deb7caeb3d7d91527e6e77febe2267f3036727c25eb1260"
 metafile = true
 
 [[files]]

@@ -1,0 +1,20 @@
+{
+  "polytone:lenient_loading": false,
+  "polytone:legacy_parsing": true,
+  "polytone:particles_throttle": 1.0,
+  "polytone:auto_particle_rate_limit": false,
+  "polytone:custom_particles_async": true,
+  "polytone:show_config_button": true,
+  "polytone:post_shaders_occlude_held_items": true,
+  "polytone:colored_lights_backend": "built_in",
+  "polytone:voxel_volume_width": 128.0,
+  "polytone:voxel_volume_height": 128.0,
+  "polytone:far_light_range": 512.0,
+  "polytone:light_spread_steps": 3.0,
+  "polytone:texture_light_colors": true,
+  "polytone:smooth_entity_lighting": "local_player",
+  "colored_lights:torch_glow": false,
+  "colored_lights:particle_lights": true,
+  "colored_lights:item_lights": false,
+  "colored_lights:entity_lights": false
+}

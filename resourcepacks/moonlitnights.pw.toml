@@ -1,0 +1,13 @@
+name = "Moonlit Nights"
+filename = "moonlit_nights-v1.2.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/1j2QXL7O/versions/RCREFVQZ/moonlit_nights-v1.2.zip"
+hash-format = "sha512"
+hash = "26ab51182542cce0fbb0ddb1e50e31421aa8bbdc9b18b01d33ca0b718b4d9dd2b1240726c2acfaa870a42e0601aee22d8c12fd0d6db02232e82413f077089496"
+
+[update]
+[update.modrinth]
+mod-id = "1j2QXL7O"
+version = "RCREFVQZ"
