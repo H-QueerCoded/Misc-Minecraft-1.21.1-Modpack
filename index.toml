@@ -1710,11 +1710,6 @@ hash = "2cce5d795b35a8ec80ad81dbd74fbea024e1b7105bb3866847458605e5a9e9fd"
 metafile = true
 
 [[files]]
-file = "mods/battlemusic.pw.toml"
-hash = "673e9e605c61ca11045578bc749b9c81f06117db0951b21ca4feb4dc3b88e911"
-metafile = true
-
-[[files]]
 file = "mods/bedrockoid.pw.toml"
 hash = "afbf9d69ed730e4b891f1eb9e30ad1a68403f9c5ff1996c0cdd857250020811e"
 metafile = true
