@@ -2934,6 +2934,11 @@ hash = "5c0d5fcdbf386b63ca7be11e308c5329ff1f1ecb876b94ed267fb5b7bc7e7168"
 metafile = true
 
 [[files]]
+file = "mods/tips.pw.toml"
+hash = "bd655a806614985f8ad7a36ccde31ca70426fc207d4d4b046dd6a377e8814f18"
+metafile = true
+
+[[files]]
 file = "mods/tis3d.pw.toml"
 hash = "eef109ca77ccb4a0d3657b5a3510a9e3b43c95e6aff844c45befd5f0738964db"
 metafile = true
