@@ -1,8 +1,13 @@
 {
   "custom_tags": {},
-  "tag_substitutions": {},
+  "tag_substitutions": {
+    "c:dusts/quartz": ["c:dusts/nether_quartz"]
+  },
   "item_tag_inheritance_mode": "ALLOW",
-  "item_tag_inheritance": {},
+  "item_tag_inheritance": {
+    "ae2:all_quartz_dust": ["c:dusts/*"],
+    "minecraft:trim_materials": ["c:ingots/*", "c:gems/*"]
+  },
   "block_tag_inheritance_mode": "ALLOW",
   "block_tag_inheritance": {},
   "emi_strict_hiding": true

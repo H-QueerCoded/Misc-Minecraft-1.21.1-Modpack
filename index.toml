@@ -42,7 +42,7 @@ hash = "b70f57eadf6eec0ce43acd4c441f08feac1432826e04cb8e2736a73997c20c08"
 
 [[files]]
 file = "config/almostunified/placeholders.json"
-hash = "cd38fcc8eb9eee5a306d9acde35b35c123203b1f739c7365f5adc42de5d9fb4a"
+hash = "41892187e7613de1f2bb1b19f02757ed91ef121dc493ff416b189ed431a65f53"
 
 [[files]]
 file = "config/almostunified/startup.json"
@@ -50,11 +50,11 @@ hash = "2c732058a0f232ab661c21c6a460ed44149a2e8136a0d31c73eb0c855269baa0"
 
 [[files]]
 file = "config/almostunified/tags.json"
-hash = "2512b9c947342813ee667013941f07c3be8323ac4cb8d3d1686dd8530c7c66b1"
+hash = "1771dfdf13815c2161cfff10930b6f5c348635a67fde84e260a676ec13bf12cd"
 
 [[files]]
 file = "config/almostunified/unification/materials.json"
-hash = "3d36b6d878256ca0359321c75048fffda71550f540982e2e51d670b1847d8b6f"
+hash = "e1a408d74815810f1c17006f3cfcb7a9dc5ebfd87a052850e894b1944cfb50b9"
 
 [[files]]
 file = "config/alternatingflux-server.toml"
