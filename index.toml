@@ -2250,7 +2250,7 @@ metafile = true
 
 [[files]]
 file = "mods/improved-village-placement.pw.toml"
-hash = "d4643e7fd8fd1227500f19e6011b33b10ef09a543adccd790345f91f3d3fcff8"
+hash = "dd065ae60316b8d48d31d1a086b3bfd5ca4b858f33a70385782e87f4cd11cdeb"
 metafile = true
 
 [[files]]
