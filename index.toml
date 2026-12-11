@@ -313,6 +313,10 @@ file = "config/immersiveposts-server.toml"
 hash = "d6b136dcad61384652d24a8c0cd932976ba6453034e8e646a0da6b406849e3e5"
 
 [[files]]
+file = "config/improved_village_placement.json"
+hash = "4a6070fa72327597403593b8399bd874625395ccb58fc698ff7adf3a491b5860"
+
+[[files]]
 file = "config/incontrol/loot.json"
 hash = "88e146c9af71325ec6cf164771692e3ba570350706a6a8114e964120532878ce"
 
