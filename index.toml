@@ -401,6 +401,10 @@ file = "config/mysterious_mountain_lib-common.toml"
 hash = "ac7e6050eb8acfbb88c7f0d638bb071e75cc58e9a4b0143846a12b255c3267f9"
 
 [[files]]
+file = "config/natures_spirit-common.toml"
+hash = "aec9ec1a2168da2b9c7a8415fdb58270de0cdbd3b062ccc6ddac8cfd59617320"
+
+[[files]]
 file = "config/nautec-common.toml"
 hash = "02c658bba1493b06c7b0de63d46f4edbd90d4ce53758446bc03f83aa50ee7146"
 
@@ -2512,6 +2516,16 @@ metafile = true
 [[files]]
 file = "mods/myotus-lib.pw.toml"
 hash = "99d2c0db4de0b9558307c2452b7c775db2c63a5a61c0487b5298fac254d2ecd7"
+metafile = true
+
+[[files]]
+file = "mods/natures-delight.pw.toml"
+hash = "da7f4de25d9376a5ea8beac1b2b9a79c04b46e93e6754261acb1a8a1da69cd6f"
+metafile = true
+
+[[files]]
+file = "mods/natures-spirit.pw.toml"
+hash = "0a8f29f12290d91ad92eb2023c7b1497ee48fc21297281b32f39fceebdefa831"
 metafile = true
 
 [[files]]
