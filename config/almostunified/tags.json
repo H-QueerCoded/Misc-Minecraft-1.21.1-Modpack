@@ -5,8 +5,8 @@
   },
   "item_tag_inheritance_mode": "ALLOW",
   "item_tag_inheritance": {
-    "ae2:all_quartz_dust": ["c:dusts/*"],
-    "minecraft:trim_materials": ["c:ingots/*", "c:gems/*"]
+    "ae2:all_quartz_dust": ["c:dusts/.*"],
+    "minecraft:trim_materials": ["c:ingots/.*", "c:gems/.*"]
   },
   "block_tag_inheritance_mode": "ALLOW",
   "block_tag_inheritance": {},
