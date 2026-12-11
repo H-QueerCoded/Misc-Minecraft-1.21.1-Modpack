@@ -289,6 +289,10 @@ file = "config/hephaestusconfig.toml"
 hash = "eaaee8a3af49b1e3af4f05b7b6bc025865438c18fc7eca9f9343b6fd95932ffc"
 
 [[files]]
+file = "config/icys-better-horses.json"
+hash = "46ebd943313eee9020852c1284de4d5d293123022254070fbc947cd6731f982c"
+
+[[files]]
 file = "config/immediatelyfast.json"
 hash = "a6c9d147a51c9e432c5c74c00285cfc5ba8b6fa4a0c6686051a7168b158d0d7a"
 
@@ -395,10 +399,6 @@ hash = "6ba27cb06047e62b4feb4c626caf9867fee8a0101e3bb037fe0fb09f4c3cb0f2"
 [[files]]
 file = "config/morphtool-common.toml"
 hash = "f8f775511515550e355a65fcfe613471ee37fed9417471c85103baf221374269"
-
-[[files]]
-file = "config/mysterious_mountain_lib-common.toml"
-hash = "ac7e6050eb8acfbb88c7f0d638bb071e75cc58e9a4b0143846a12b255c3267f9"
 
 [[files]]
 file = "config/natures_spirit-common.toml"
