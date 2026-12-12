@@ -42,7 +42,7 @@ hash = "b70f57eadf6eec0ce43acd4c441f08feac1432826e04cb8e2736a73997c20c08"
 
 [[files]]
 file = "config/almostunified/placeholders.json"
-hash = "9f2ae24266d473138634d43ae44f6b47c192f460fbf03be35579b80864912041"
+hash = "4409e1dcded17de573b32dab4d93fc92830576dc0920e11367264c0ee248f634"
 
 [[files]]
 file = "config/almostunified/startup.json"
