@@ -493,6 +493,10 @@ file = "config/reliable_backpacks.json"
 hash = "e4c429c30f11555ab87a28043d0d3a42521301c57081aeb340fecc34392700ea"
 
 [[files]]
+file = "config/reliable_remover/mods.json"
+hash = "54b155c9785f658bbac4eecccd5b5ff14ca03dc53655a43fd8f0cd4aeca21bbc"
+
+[[files]]
 file = "config/relics.yaml"
 hash = "3a06e656323ddfd8221469c3aebf0849e65638aa886d71ceb4cbf9e023b9787d"
 
@@ -1512,7 +1516,7 @@ hash = "b0df238f09c99a0fb9226038af2af1bf933096623f266e3b5edd90261753f9b3"
 
 [[files]]
 file = "datapacks/recipe-edits/pack.mcmeta"
-hash = "8eeac0fd42a4a7a4e7e12248a5712ac33bba5d7b41e252a9e17dd7651c46b9dd"
+hash = "4eb029f49b8508b8af4275eb87f4c79d69c8651b0421aa6a6890b4e22fc34cfd"
 
 [[files]]
 file = "kubejs/server_scripts/theurgy.js"
@@ -2750,6 +2754,16 @@ metafile = true
 [[files]]
 file = "mods/reliable-emi.pw.toml"
 hash = "3ae821cd949cab36497f00228585116c9ed32d8d3d4ece76b1f01813414c1a74"
+metafile = true
+
+[[files]]
+file = "mods/reliable-recipes.pw.toml"
+hash = "c7fd0b4ce21df64a841482004924bba6dd2f854b0373f89484ecdb5d3cece9b3"
+metafile = true
+
+[[files]]
+file = "mods/reliable-remover.pw.toml"
+hash = "8b0e53246b0d0770bfcc26d7f0283309bf0b5d8b2e9470475ed005c8e6a118eb"
 metafile = true
 
 [[files]]
