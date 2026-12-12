@@ -1,0 +1,11 @@
+[
+    {
+        "action": "remove",
+        "items": ["culturaldelights:raw_sausage", "culturaldelights:cooked_sausage"]
+    },
+    {
+        "action": "remove",
+        "items": ["natures_spirit:cheese_bucket"],
+        "replace_with": "culturaldelights:cheese_wedge"
+    }
+]

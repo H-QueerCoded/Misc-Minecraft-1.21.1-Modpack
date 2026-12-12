@@ -14,6 +14,10 @@
       	"path": "recipe/(small_)?rose_quartz([a-z]|_)*stonecutting.json"
       },
       {
+      	"namespace": "natures_delight",
+      	"path": "recipe/cooking/cheese(_from_milk_bottles)?.json"
+      },
+      {
       	"namepsace": "electroenergetics",
       	"path": "recipe/crafting/(copper|iron|electrum)_wire.json"
       },

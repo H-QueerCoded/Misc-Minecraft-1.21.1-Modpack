@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "ratatouille:sausage"
+    },
+    {
+      "tag": "culturaldelights:cheese_wedges"
+    },
+    {
+      "item": "farmersdelight:tomato_sauce"
+    },
+    {
+      "tag": "c:foods/bread"
+    }
+  ],
+  "result": {
+    "id": "culturaldelights:hot_dog",
+    "count": 1
+  }
+}

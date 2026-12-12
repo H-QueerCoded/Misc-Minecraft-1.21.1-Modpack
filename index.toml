@@ -493,6 +493,10 @@ file = "config/reliable_backpacks.json"
 hash = "e4c429c30f11555ab87a28043d0d3a42521301c57081aeb340fecc34392700ea"
 
 [[files]]
+file = "config/reliable_remover/foods.json"
+hash = "6c4fb6d7aa460c269ef6fcaaf4c532ec9a656d0839b10dda7cf9735e8dec3727"
+
+[[files]]
 file = "config/reliable_remover/mods.json"
 hash = "54b155c9785f658bbac4eecccd5b5ff14ca03dc53655a43fd8f0cd4aeca21bbc"
 
@@ -699,6 +703,10 @@ file = "datapacks/recipe-edits/data/accessories/tags/item/face.json"
 hash = "4e56abebf0265f3040e28d8b9fce95951a536b6a7e6de7f21d1d5213cb02b434"
 
 [[files]]
+file = "datapacks/recipe-edits/data/alexsdelight/recipe/cooking/unusual_lobster_pasta.json"
+hash = "f826765e915393d04be46b2f0213d6dcae60291f020928bab90494ca255b3baa"
+
+[[files]]
 file = "datapacks/recipe-edits/data/alexsmobs/tags/entity_type/giant_squid_targets.json"
 hash = "fb945512a26091dc957c7502ff3f3c7eaecc43f0f98a900dd5ce8abc28af5950"
 
@@ -781,6 +789,22 @@ hash = "5e89b7bda8571abeeacb5beadbc8391ea191c00594efb27c608e936a77b711e0"
 [[files]]
 file = "datapacks/recipe-edits/data/create_train_physics/tags/block/train_motor.json"
 hash = "a25373dd03f64b3337e219c057a400a394549612bfbfbb1e1abccc9486574318"
+
+[[files]]
+file = "datapacks/recipe-edits/data/culturaldelights/recipe/baking/sausages_and_mash.json"
+hash = "bd961186dc1338ab27d2808e1b6ac997c707c6a736b4459a5ece82ad8a48c259"
+
+[[files]]
+file = "datapacks/recipe-edits/data/culturaldelights/recipe/cooking/corn_dog.json"
+hash = "de06a5378ccdb920ab0ab4be77098b6016501ddccb82b95281e533de06501260"
+
+[[files]]
+file = "datapacks/recipe-edits/data/culturaldelights/recipe/hot_dog.json"
+hash = "740bc5e63270abad4047f82cada484ed77c61a598d1f088b92bd6c2ea460b7ae"
+
+[[files]]
+file = "datapacks/recipe-edits/data/culturaldelights/recipe/snag.json"
+hash = "c9ccdfa9b27b85f4d5fc49727cb4aede91e7ac66c9564b0a5e0fca951791058e"
 
 [[files]]
 file = "datapacks/recipe-edits/data/curios/tags/item/charm.json"
@@ -1363,6 +1387,10 @@ file = "datapacks/recipe-edits/data/immersiveengineering/recipe/blastfurnace/cas
 hash = "9bf4b3a6e1ca1c4cf3f41ad59a5f0d6c340154eff1b0669583f3b838c167240f"
 
 [[files]]
+file = "datapacks/recipe-edits/data/immersiveengineering/recipe/bottling/cooking_oil.json"
+hash = "6f3334e6cd4691753525c89349bf800f486741d8c0dd826e6f2c4c52fa47e4cd"
+
+[[files]]
 file = "datapacks/recipe-edits/data/immersiveengineering/recipe/crusher/slush.json"
 hash = "646da885f9c90f138a1a0713d38ac687c0dcf08f1afa836ea8489c7b4c5b3d7a"
 
@@ -1512,11 +1540,11 @@ hash = "5e246cf999f7d8e13e9923d7608ad9823af4855a1489f87af9f5c33e30addb06"
 
 [[files]]
 file = "datapacks/recipe-edits/data/sol_valheim_reforged/tags/item/not_food.json"
-hash = "b0df238f09c99a0fb9226038af2af1bf933096623f266e3b5edd90261753f9b3"
+hash = "2224a8988275567682e331d5c94d2ed3fdafcedbd58d6955328b95e8d267a0dc"
 
 [[files]]
 file = "datapacks/recipe-edits/pack.mcmeta"
-hash = "4eb029f49b8508b8af4275eb87f4c79d69c8651b0421aa6a6890b4e22fc34cfd"
+hash = "9b966c8c6d77c7b31e50c7abdb63ba839b24646a84ca85b05d7bc199eb24198c"
 
 [[files]]
 file = "kubejs/server_scripts/theurgy.js"

@@ -1,0 +1,17 @@
+{
+  "type": "immersiveengineering:bottling_machine",
+  "fluid": {
+    "amount": 250,
+    "tag": "c:plantoil"
+  },
+  "inputs": [
+    {
+      "item": "minecraft:glass_bottle"
+    }
+  ],
+  "results": [
+    {
+      "id": "culturaldelights:cooking_oil"
+    }
+  ]
+}
