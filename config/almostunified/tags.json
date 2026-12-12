@@ -1,12 +1,15 @@
 {
-  "custom_tags": {},
+  "custom_tags": {
+    "c:dusts/salt": ["ratatouille:salt"]
+  },
   "tag_substitutions": {
     "c:dusts/quartz": ["c:dusts/nether_quartz"]
   },
   "item_tag_inheritance_mode": "ALLOW",
   "item_tag_inheritance": {
     "ae2:all_quartz_dust": ["c:dusts/.*"],
-    "minecraft:trim_materials": ["c:ingots/.*", "c:gems/.*"]
+    "minecraft:trim_materials": ["c:ingots/.*", "c:gems/.*"],
+    "crossroads:salt_reactor_coolant": ["c:dusts/salt"]
   },
   "block_tag_inheritance_mode": "ALLOW",
   "block_tag_inheritance": {},

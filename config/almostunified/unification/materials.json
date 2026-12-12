@@ -8,7 +8,9 @@
     "e2s2",
     "create"
   ],
-  "priority_overrides": {},
+  "priority_overrides": {
+    "c:dusts/salt": "nautec"
+  },
   "stone_variants": [
     "stone",
     "andesite",
@@ -32,7 +34,8 @@
     "c:storage_blocks/raw_{material}",
     "c:storage_blocks/{material}",
     "c:wires/{material}",
-    "c:dusts/salt"
+    "c:dusts/salt",
+    "c:silicon"
   ],
   "ignored_tags": [],
   "ignored_items": [
