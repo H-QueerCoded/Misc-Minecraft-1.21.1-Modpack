@@ -22,6 +22,10 @@
       	"path": "recipe/crafting/(copper|iron|electrum)_wire.json"
       },
       {
+      	"namespace": "e2s2",
+      	"path": "recipe/(mithril|tita)_pick.json"
+      },
+      {
       	"namespace": "goety",
       	"path": "worldgen/placed_feature/pine_tree.json"
       },

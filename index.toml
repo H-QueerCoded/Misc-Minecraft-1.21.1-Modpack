@@ -474,7 +474,7 @@ hash = "8bddb5b165a483b32ae500bf42501474fd0084115664221c5fb578540b1155ae"
 
 [[files]]
 file = "config/quark-common.toml"
-hash = "c235abb5191d8aa13a2ae581e6ef85ea82098e99649ce9825e008b32024442d1"
+hash = "a72daea620c8168910e6386dd7bbd4c73cda27be5dea85bf0e4751affcac9272"
 
 [[files]]
 file = "config/reachbehind-server.toml"
@@ -522,7 +522,7 @@ hash = "93d44f1f02c91e7ab1c9578cc7eb05a30f7cf26d8f0f97e14c8cc4590710176a"
 
 [[files]]
 file = "config/sawmill-common.toml"
-hash = "44f128e2055022e7a49e38c2496161fc34b2f6804738d5cccad2fd40a40c148e"
+hash = "560dbf117167784c858ddd44133b196c2617c49c2a1a5a6363d93d072d7166db"
 
 [[files]]
 file = "config/serilum/collective.json"
@@ -1568,7 +1568,7 @@ hash = "2224a8988275567682e331d5c94d2ed3fdafcedbd58d6955328b95e8d267a0dc"
 
 [[files]]
 file = "datapacks/recipe-edits/pack.mcmeta"
-hash = "9b966c8c6d77c7b31e50c7abdb63ba839b24646a84ca85b05d7bc199eb24198c"
+hash = "51b47191e9dab528aab65be3ba8112776f22cf07961fcb7d5555436974701b91"
 
 [[files]]
 file = "kubejs/server_scripts/theurgy.js"
@@ -2760,7 +2760,7 @@ metafile = true
 
 [[files]]
 file = "mods/quark.pw.toml"
-hash = "2b05d3abd5691664ab4c0914f420bcced2fb3097514810e709992a7b5b0f8738"
+hash = "d132ec4799c929466c439349bdbbefcda8fcd75cc2f67c430b87a604ccbcfa42"
 metafile = true
 
 [[files]]

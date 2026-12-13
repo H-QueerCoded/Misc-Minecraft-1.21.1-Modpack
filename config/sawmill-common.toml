@@ -12,9 +12,9 @@
 	#Allow crafting non-block items
 	allow_non_blocks = true
 	#Allows crafting non wood variant items (crafting table for example)
-	allow_non_variant = true
+	allow_non_variant = false
 	#List of Mod ids you want to completely exclude from sawmill recipes. All recipes from these mods will be ignored. Use to remove mods with many recipes as sawmill can display at most 255 at onceFor more fine control use the sawmill:blacklist item tag
-	mods_blacklist = ["framedblocks", "hephaestus_tools"]
+	mods_blacklist = ["framedblocks", "hephaestus_tools", "e2s2"]
 	#Makes so planks recipes can only craft items with 1 input plank. Disable to allow more recipes
 	limit_planks_input_to_one = true
 	#Makes Sawmill GUI slightly wider

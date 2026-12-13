@@ -1865,7 +1865,7 @@
 			#To exclude a block from being turned into other blocks, just include the block ID (e.g. minecraft:cobblestone).
 			#To exclude a block from having other blocks turned into it, suffix it with = (e.g. =minecraft:cobblestone_stairs)
 			#To exclude a specific block->variant combination, put = between the two (e.g. minecraft:cobblestone=minecraft:cobblestone_stairs)
-			Blacklist = ["minecraft:snow", "minecraft:bamboo", "minecraft:bamboo_block"]
+			Blacklist = ["minecraft:snow", "minecraft:bamboo", "minecraft:bamboo_block", "natures_spirit:coconut"]
 
 	[experimental.villager_rerolling_rework]
 		#If enabled, the first two trades a villager generates for a profession will always be the same for a given villager.
