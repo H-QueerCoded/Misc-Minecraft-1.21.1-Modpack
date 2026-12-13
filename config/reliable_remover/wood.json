@@ -1,0 +1,16 @@
+[
+    {
+        "action": "remove",
+        "items": ["goety:pine_slab"],
+        "replace_with": "windswept:pine_slab"
+    },
+    {
+        "action": "remove",
+        "items": ["goety:pine_fence"],
+        "replace_with": "windswept:pine_fence"
+    },
+    {
+        "action": "remove",
+        "items": ["goety:pine_boat", "goety:pine_chest_boat", "goety:pine_planks", "goety:pine_fence_gate", "goety:pine_leaves", "goety:pine_log", "goety:stripped_pine_log", "goety:pine_wood", "goety:stripped_pine_wood", "goety:pine_stairs", "goety:pine_pressure_plate", "goety:pine_trapdoor", "goety:pine_button", "goety:pine_door", "goety:pine_bookshelf", "goety:pine_hanging_sign", "goety:pine_chest", "goety:trapped_pine_chest", "goety:pine_sapling", "goety:pine_sign"]
+    }
+]

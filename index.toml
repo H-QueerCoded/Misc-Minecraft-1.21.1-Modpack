@@ -501,6 +501,10 @@ file = "config/reliable_remover/mods.json"
 hash = "54b155c9785f658bbac4eecccd5b5ff14ca03dc53655a43fd8f0cd4aeca21bbc"
 
 [[files]]
+file = "config/reliable_remover/wood.json"
+hash = "4f5b847583895026a7da7af28ec1287e3593ec51c6c649d4da0fae8712df3fa5"
+
+[[files]]
 file = "config/relics.yaml"
 hash = "3a06e656323ddfd8221469c3aebf0849e65638aa886d71ceb4cbf9e023b9787d"
 
@@ -833,6 +837,26 @@ hash = "0b3c8a2b19f472de82f13a2a9252caf01ca86bf2dbd07d3b1ebc3115f487cfea"
 [[files]]
 file = "datapacks/recipe-edits/data/farmersdelight/tags/item/pies.json"
 hash = "8fc628cdb713196a41a4cec866b6c0ce6750fad78d5f03c69ccad9154fddd963"
+
+[[files]]
+file = "datapacks/recipe-edits/data/goety/recipe/pine/pine_firewood.json"
+hash = "a18df8597fb4db4de64814904b909677803e06d77ed1def58f70c7076bc7d474"
+
+[[files]]
+file = "datapacks/recipe-edits/data/goety/recipe/pine/pine_lantern.json"
+hash = "e0945fef5414595547a65d27d47704f4f1497eee3047aea047abe0b1f08debe5"
+
+[[files]]
+file = "datapacks/recipe-edits/data/goety/recipe/pine/snowy_pine_pillar.json"
+hash = "0276e7b14cadc55ded3aab7763fa929ab74b6eebf2f91c838840587addecbacb"
+
+[[files]]
+file = "datapacks/recipe-edits/data/goety/tags/block/pine_wood_blocks.json"
+hash = "8c74da29dbf03dba533ccb1a77d20cc420793931841397f776e91a09c08b5b28"
+
+[[files]]
+file = "datapacks/recipe-edits/data/goety/tags/item/pine_wood_blocks.json"
+hash = "8c74da29dbf03dba533ccb1a77d20cc420793931841397f776e91a09c08b5b28"
 
 [[files]]
 file = "datapacks/recipe-edits/data/halcyon/recipe/mod_integration/oritech/synthesis/electrum.json"

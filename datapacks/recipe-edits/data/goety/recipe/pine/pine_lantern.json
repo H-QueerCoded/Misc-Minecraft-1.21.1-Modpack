@@ -1,0 +1,25 @@
+{
+  "key": {
+    "#": {
+      "item": "windswept:pine_log"
+    },
+    "S": {
+      "tag": "c:string"
+    },
+    "L": {
+      "item": "minecraft:lantern"
+    }
+  },
+  "pattern": [
+    "##",
+    " S",
+    " L"
+  ],
+  "result": {
+    "id": "goety:pine_lantern",
+    "count": 1
+  },
+  "group": "bark",
+  "category": "misc",
+  "type": "minecraft:crafting_shaped"
+}
