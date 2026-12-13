@@ -1680,7 +1680,7 @@ metafile = true
 
 [[files]]
 file = "mods/amendments.pw.toml"
-hash = "c2fb51dbf87b9d684fb3ce3a09bb15d210f8d65bd113e9de0e4d72ac36bf8a11"
+hash = "ccbb234dc2884ceec2d68f5b376b620fa6a761dba6371f0b64efb073bca9f94b"
 metafile = true
 
 [[files]]
@@ -2520,7 +2520,7 @@ metafile = true
 
 [[files]]
 file = "mods/moonlight.pw.toml"
-hash = "bb5f6ca342d78b5ca5a1c1fd0d31f0be6af40c0a9355fd5a75ee275c4b93e1c8"
+hash = "40ea8f866fbe03a1332a2afc05aab3a4ccbe9c818c18b7f563b23ad82b7b23ad"
 metafile = true
 
 [[files]]
