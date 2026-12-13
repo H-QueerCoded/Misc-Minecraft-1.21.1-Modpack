@@ -554,7 +554,7 @@ hash = "b453fb23591f1a99d35cc61cf85b33dd2bfd9f9d2d98c6447cf55a1a0c1ff32f"
 
 [[files]]
 file = "config/sol_valheim_reforged-common.toml"
-hash = "63e9ee5d8d0d139be78d2dabb140323d521562313d4d0ffdd16a6d97867b9e13"
+hash = "c0b7f3573059bd70f9bedca8cd869439cafc4fcfb4e87a6159fcbfe56ec0ab81"
 
 [[files]]
 file = "config/spyglass-improvements/settings.json"
