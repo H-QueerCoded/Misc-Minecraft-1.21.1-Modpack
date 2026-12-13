@@ -158,7 +158,7 @@ hash = "892908fc9a7cb390cb7937574cb3ef31bdf405988f552bac75bbbcbdccbda7fe"
 
 [[files]]
 file = "config/clutterbestiary_config.json"
-hash = "cf79831f4fe16bed9805b6ba3e90f588d9e447f9507e74e457f97f7b1c6af630"
+hash = "c347fd9a04c57b0c37066c8dec184615ede94ccda79d7fff5f4242e4e335f422"
 
 [[files]]
 file = "config/copperagebackport.json"
@@ -493,6 +493,10 @@ file = "config/reliable_backpacks.json"
 hash = "e4c429c30f11555ab87a28043d0d3a42521301c57081aeb340fecc34392700ea"
 
 [[files]]
+file = "config/reliable_remover/end.json"
+hash = "581e8f2efd8edcc970e8a3dbe84d9af4ebd94132ae4fe54e134d6ec0436893e1"
+
+[[files]]
 file = "config/reliable_remover/foods.json"
 hash = "6c4fb6d7aa460c269ef6fcaaf4c532ec9a656d0839b10dda7cf9735e8dec3727"
 
@@ -503,6 +507,10 @@ hash = "54b155c9785f658bbac4eecccd5b5ff14ca03dc53655a43fd8f0cd4aeca21bbc"
 [[files]]
 file = "config/reliable_remover/wood.json"
 hash = "4f5b847583895026a7da7af28ec1287e3593ec51c6c649d4da0fae8712df3fa5"
+
+[[files]]
+file = "config/reliable_replacer/end.json"
+hash = "9f92c3da38a5bf1b1e0639907c98f30a06c1fb8f8f7991db5ddd248a5de0f1d1"
 
 [[files]]
 file = "config/reliable_replacer/pine.json"
@@ -595,6 +603,10 @@ hash = "c6ede2c7db6d6e47591d8d6b10186adc74d65d212ead1a2b0ad7f00d7bd039c8"
 [[files]]
 file = "config/usefulspyglass-common.toml"
 hash = "159406be0151e15909b6d0b3b8a59cc13b25465b8001e6fba920f5d1f843b667"
+
+[[files]]
+file = "config/vanilladelight-common.toml"
+hash = "8cea99653020bb4cdd12b86b3eb2a7933a2d6377f69660bb5f797a1b304dbafb"
 
 [[files]]
 file = "config/variantsandventures.json"

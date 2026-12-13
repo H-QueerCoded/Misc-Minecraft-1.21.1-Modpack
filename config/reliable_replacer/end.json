@@ -1,0 +1,7 @@
+[
+    {
+        "inputs": ["goety:end_stone_slab"],
+        "output": "enderscape:end_stone_slab",
+        "structures": ["goety:*"]
+    }
+]

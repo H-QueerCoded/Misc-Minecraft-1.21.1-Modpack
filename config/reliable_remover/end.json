@@ -1,0 +1,7 @@
+[
+    {
+        "action": "remove",
+        "items": ["goety:end_stone_slab"],
+        "replace_with": "enderscape:end_stone_slab"
+    }
+]
