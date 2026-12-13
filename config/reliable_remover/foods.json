@@ -1,7 +1,7 @@
 [
     {
         "action": "remove",
-        "items": ["culturaldelights:raw_sausage", "culturaldelights:cooked_sausage"]
+        "items": ["culturaldelights:raw_sausage", "culturaldelights:cooked_sausage", "e2s2:spider_egg", "e2s2:fermented_spider_egg"]
     },
     {
         "action": "remove",

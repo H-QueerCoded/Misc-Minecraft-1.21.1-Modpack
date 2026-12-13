@@ -502,7 +502,7 @@ hash = "581e8f2efd8edcc970e8a3dbe84d9af4ebd94132ae4fe54e134d6ec0436893e1"
 
 [[files]]
 file = "config/reliable_remover/foods.json"
-hash = "6c4fb6d7aa460c269ef6fcaaf4c532ec9a656d0839b10dda7cf9735e8dec3727"
+hash = "929969b16f7b07c7ce1b85f46746de201da48b6372d9c1605c5d8b7eddc4f233"
 
 [[files]]
 file = "config/reliable_remover/mods.json"
