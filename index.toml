@@ -181,6 +181,10 @@ file = "config/create-client.toml"
 hash = "caaad8a139483c230413ccd76ae5fbe7a4c11eb4606d60c2a2d31fa3043206db"
 
 [[files]]
+file = "config/create-server.toml"
+hash = "09a8b850b3f93a5c476a33fcf6f38586eeab2443a6e96557b78fd5534e1412d4"
+
+[[files]]
 file = "config/create_train_physics-common.toml"
 hash = "d5746ff6ec285a085e477f9d6dd5dcc6bb91db91b9db02139f2f63a3a76c86dd"
 
