@@ -1,13 +1,13 @@
 name = "Vanilla Delights"
-filename = "vanilladelight-1.21.1-1.0.6.jar"
+filename = "vanilladelight-1.21.1-1.0.7.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/q5SZGtGt/versions/mAL8Jckh/vanilladelight-1.21.1-1.0.6.jar"
+url = "https://cdn.modrinth.com/data/q5SZGtGt/versions/uqVSrPOB/vanilladelight-1.21.1-1.0.7.jar"
 hash-format = "sha512"
-hash = "4eddd241694e98eb02be3ab5d0650bf539751d8bf546de7fd488989ccc7ebd8599900af30297db3ba3c84583c9b23368955c50ffe96ee231c32bab2ff74a4ac2"
+hash = "4d7465047230f7e5c20d6fdb8d7a25ce8bb0672eab0609e8a8e7644b671d89f83d9fc83d348be158405718e2d270261575d4e997640d502b4cc6b42fb0609762"
 
 [update]
 [update.modrinth]
 mod-id = "q5SZGtGt"
-version = "mAL8Jckh"
+version = "uqVSrPOB"
