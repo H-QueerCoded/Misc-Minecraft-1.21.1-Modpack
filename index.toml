@@ -505,6 +505,10 @@ file = "config/reliable_remover/wood.json"
 hash = "4f5b847583895026a7da7af28ec1287e3593ec51c6c649d4da0fae8712df3fa5"
 
 [[files]]
+file = "config/reliable_replacer/pine.json"
+hash = "f802c762f254f1ab590aef0c3a1ebc0810c7c856eba62c95c8697e320c555e39"
+
+[[files]]
 file = "config/relics.yaml"
 hash = "3a06e656323ddfd8221469c3aebf0849e65638aa886d71ceb4cbf9e023b9787d"
 
@@ -2816,6 +2820,11 @@ metafile = true
 [[files]]
 file = "mods/reliable-remover.pw.toml"
 hash = "8b0e53246b0d0770bfcc26d7f0283309bf0b5d8b2e9470475ed005c8e6a118eb"
+metafile = true
+
+[[files]]
+file = "mods/reliable-replacer.pw.toml"
+hash = "356b7603fd22db2520233ab921cee7021b8c09cc67c7edbc75238cd79d4d0575"
 metafile = true
 
 [[files]]

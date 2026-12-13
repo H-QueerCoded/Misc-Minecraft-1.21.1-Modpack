@@ -1,0 +1,62 @@
+[
+    {
+        "inputs": ["goety:pine_slab"],
+        "output": "windswept:pine_slab",
+        "structures": ["goety:*"]
+    },
+    {
+        "inputs": ["goety:pine_fence"],
+        "output": "windswept:pine_fence",
+        "structures": ["goety:*"]
+    },
+    {
+        "inputs": ["goety:pine_fence_gate"],
+        "output": "windswept:pine_fence_gate",
+        "structures": ["goety:*"]
+    },
+    {
+        "inputs": ["goety:pine_planks"],
+        "output": "windswept:pine_planks",
+        "structures": ["goety:*"]
+    },
+    {
+        "inputs": ["goety:pine_stairs"],
+        "output": "windswept:pine_stairs",
+        "structures": ["goety:*"]
+    },
+    {
+        "inputs": ["goety:pine_log"],
+        "output": "windswept:pine_log",
+        "structures": ["goety:*"]
+    },
+    {
+        "inputs": ["goety:stripped_pine_log"],
+        "output": "windswept:stripped_pine_log",
+        "structures": ["goety:*"]
+    },
+    {
+        "inputs": ["goety:pine_wood"],
+        "output": "windswept:pine_wood",
+        "structures": ["goety:*"]
+    },
+    {
+        "inputs": ["goety:stripped_pine_wood"],
+        "output": "windswept:stripped_pine_wood",
+        "structures": ["goety:*"]
+    },
+    {
+        "inputs": ["goety:pine_leaves"],
+        "output": "windswept:pine_leaves",
+        "structures": ["goety:*"]
+    },
+    {
+        "inputs": ["goety:pine_trapdoor"],
+        "output": "windswept:pine_trapdoor",
+        "structures": ["goety:*"]
+    },
+    {
+        "inputs": ["goety:pine_bookshelf"],
+        "output": "windswept:pine_bookshelf",
+        "structures": ["goety:*"]
+    }
+]
