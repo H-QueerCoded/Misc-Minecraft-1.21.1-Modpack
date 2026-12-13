@@ -322,7 +322,7 @@ hash = "4a6070fa72327597403593b8399bd874625395ccb58fc698ff7adf3a491b5860"
 
 [[files]]
 file = "config/incontrol/loot.json"
-hash = "88e146c9af71325ec6cf164771692e3ba570350706a6a8114e964120532878ce"
+hash = "2ddbc43cfc701bb8194f5a14f084bd9b0e42aab0a2b3a228b7be6ddc7c37282d"
 
 [[files]]
 file = "config/incontrol/spawn.json"

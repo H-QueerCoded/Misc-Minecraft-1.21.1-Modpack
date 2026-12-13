@@ -1,9 +1,8 @@
 [
   {
-    "mob": [
-      "minecraft:spider",
-      "minecraft:cave_spider"
-    ],
-    "remove": "e2s2:spider_egg"
+    "mob": "goety:wraith",
+    "biome": "minecraft:soul_sand_valley",
+    "player": true,
+    "item": "quark:soul_bead"
   }
 ]
