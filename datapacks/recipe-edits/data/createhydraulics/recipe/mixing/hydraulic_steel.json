@@ -1,0 +1,11 @@
+{
+	"type": "create:mixing",
+	"heat_requirement": "heated",
+	"ingredients": [
+		{ "item": "nautec:cast_iron_ingot" },
+		{ "tag": "c:ingots/zinc" }
+	],
+	"results": [
+		{ "count": 2, "id": "createhydraulics:hydraulic_steel" }
+	]
+}

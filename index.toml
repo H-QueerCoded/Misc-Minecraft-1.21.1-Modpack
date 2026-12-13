@@ -811,6 +811,14 @@ file = "datapacks/recipe-edits/data/create_train_physics/tags/block/train_motor.
 hash = "a25373dd03f64b3337e219c057a400a394549612bfbfbb1e1abccc9486574318"
 
 [[files]]
+file = "datapacks/recipe-edits/data/createhydraulics/recipe/mixing/hydraulic_fluid.json"
+hash = "ec8594c661f025de3c8d8faa84101a648f427df9e4fb9f191bb16b90cf522d29"
+
+[[files]]
+file = "datapacks/recipe-edits/data/createhydraulics/recipe/mixing/hydraulic_steel.json"
+hash = "1f77494999a7b52242fc48e0d7795d23bccc1afb03b8f49b259be117943ebd65"
+
+[[files]]
 file = "datapacks/recipe-edits/data/culturaldelights/recipe/baking/sausages_and_mash.json"
 hash = "bd961186dc1338ab27d2808e1b6ac997c707c6a736b4459a5ece82ad8a48c259"
 
@@ -1584,7 +1592,7 @@ hash = "2224a8988275567682e331d5c94d2ed3fdafcedbd58d6955328b95e8d267a0dc"
 
 [[files]]
 file = "datapacks/recipe-edits/pack.mcmeta"
-hash = "51b47191e9dab528aab65be3ba8112776f22cf07961fcb7d5555436974701b91"
+hash = "7bf28a6cde7cbdab81695637c899c9a406ce4a83ffb5985085649a52fb745668"
 
 [[files]]
 file = "kubejs/server_scripts/theurgy.js"

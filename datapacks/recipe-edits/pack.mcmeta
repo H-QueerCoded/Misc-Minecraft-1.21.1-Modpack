@@ -14,6 +14,10 @@
       	"path": "recipe/(small_)?rose_quartz([a-z]|_)*stonecutting.json"
       },
       {
+      	"namespace": "createhydraulics",
+      	"path": "recipe/hydro_fluid_bucket.json"
+      },
+      {
       	"namespace": "natures_delight",
       	"path": "recipe/cooking/cheese(_from_milk_bottles)?.json"
       },

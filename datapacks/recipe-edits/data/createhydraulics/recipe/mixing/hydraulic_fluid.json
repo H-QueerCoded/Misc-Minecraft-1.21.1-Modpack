@@ -1,0 +1,17 @@
+{
+	"type": "create:mixing",
+	"ingredients": [
+		{
+			"type": "neoforge:single",
+			"amount": 250,
+			"fluid": "minecraft:water"
+		},
+		{ "tag": "c:dusts/coal" }
+	],
+	"results": [
+		{
+			"amount": 250,
+			"id": "createhydraulics:hydro_fluid"
+		}
+	]
+}
