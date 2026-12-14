@@ -1,0 +1,14 @@
+{
+  "type": "immersiveengineering:metal_press",
+  "energy": 9600,
+  "input": {
+    "basePredicate": {
+      "item": "e2s2:white_blend"
+    },
+    "count": 3
+  },
+  "mold": "e2s2:godsoul_block",
+  "result": {
+      "item": "e2s2:tungsten_carbide_ingot"
+  }
+}

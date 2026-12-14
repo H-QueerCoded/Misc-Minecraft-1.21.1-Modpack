@@ -1459,6 +1459,10 @@ file = "datapacks/recipe-edits/data/immersiveengineering/recipe/metalpress/rod_c
 hash = "c4c6f02d3ad485cbaa99b8f7e9f73e78e43d94d1209f7b428f5b956ceb716fbe"
 
 [[files]]
+file = "datapacks/recipe-edits/data/immersiveengineering/recipe/metalpress/tungsten_blend_nugget.json"
+hash = "3e857ab8fdd5e3689ed8a7f0e89450f78432873d814920f9ce8ddff947a097f3"
+
+[[files]]
 file = "datapacks/recipe-edits/data/natures_delight/recipe/cooking/cocada.json"
 hash = "28fff57a892111ee162ba9b523492cbae76cfeca49743899bb942c34a46fd8e4"
 
