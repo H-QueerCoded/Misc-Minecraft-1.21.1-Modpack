@@ -1,0 +1,30 @@
+{
+  "type": "immersiveengineering:arc_furnace",
+  "additives": [
+    {
+      "basePredicate": {
+        "item": "e2s2:netherite_salts"
+      },
+      "count": 2
+    },
+    {
+      "basePredicate": {
+        "tag": "c:dusts/coal"
+      },
+      "count": 3
+    }
+  ],
+  "energy": 409600,
+  "input": {
+    "tag": "c:ingots/tungsten"
+  },
+  "results": [
+    {
+      "item": "e2s2:white_blend"
+    }
+  ],
+  "slag": {
+    "tag": "c:slag"
+  },
+  "time": 800
+}

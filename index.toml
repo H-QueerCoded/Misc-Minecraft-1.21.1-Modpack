@@ -1435,6 +1435,10 @@ file = "datapacks/recipe-edits/data/immersiveengineering/recipe/arcfurnace/alloy
 hash = "d7e428844e128ea1856f2886d65c69f522ec10a66e9e018525ecf0c29c426113"
 
 [[files]]
+file = "datapacks/recipe-edits/data/immersiveengineering/recipe/arcfurnace/alloy_tungsten_blend.json"
+hash = "222c7148bd9a096b316171570fe2f6f2a85615123aff40e58be76af00d555b78"
+
+[[files]]
 file = "datapacks/recipe-edits/data/immersiveengineering/recipe/blastfurnace/cast_iron.json"
 hash = "9bf4b3a6e1ca1c4cf3f41ad59a5f0d6c340154eff1b0669583f3b838c167240f"
 
@@ -1453,6 +1457,22 @@ hash = "6aae01411943751a8822fa541a9be1e0e227cd68b011d8a2ea8a24248bb94b45"
 [[files]]
 file = "datapacks/recipe-edits/data/immersiveengineering/recipe/metalpress/rod_cast_iron.json"
 hash = "c4c6f02d3ad485cbaa99b8f7e9f73e78e43d94d1209f7b428f5b956ceb716fbe"
+
+[[files]]
+file = "datapacks/recipe-edits/data/natures_delight/recipe/cooking/cocada.json"
+hash = "28fff57a892111ee162ba9b523492cbae76cfeca49743899bb942c34a46fd8e4"
+
+[[files]]
+file = "datapacks/recipe-edits/data/natures_delight/recipe/cooking/coconut_bread.json"
+hash = "522b5537859d18c51dcbe05ef8adc920a3f5e2093e30d55e2a6abf2bb422c259"
+
+[[files]]
+file = "datapacks/recipe-edits/data/natures_delight/recipe/cooking/coconut_pancakes.json"
+hash = "517b4c804abcf0ccf2813d5385c6b66991c762f2cbb3079d4ae2ecab9a145a53"
+
+[[files]]
+file = "datapacks/recipe-edits/data/natures_delight/recipe/cooking/manakish.json"
+hash = "ba47f374a5686ef839bdf8cf43f7a8552b597fb97e6873181b721502bef3f50c"
 
 [[files]]
 file = "datapacks/recipe-edits/data/oritech/recipe/foundry/alloy/electrum.json"
