@@ -2141,11 +2141,6 @@ hash = "67bb77eae0b644960be3b1074178ceb5d54facbb42f326981b9d94625238a54a"
 metafile = true
 
 [[files]]
-file = "mods/enchantlib.pw.toml"
-hash = "a7acbc644662bbb04f51169006855dc42c802b3d28d15b5f6a433efc1df4ac76"
-metafile = true
-
-[[files]]
 file = "mods/enchantment-library-standalone.pw.toml"
 hash = "dba50a64df0a868a2795df0a0617daf0b2c5fe1204e681cee8d85ff9d8052dd2"
 metafile = true
@@ -2528,11 +2523,6 @@ metafile = true
 [[files]]
 file = "mods/mezzconfig.pw.toml"
 hash = "f1fecbcbee6806a14efb3bd38ccf10166b48004967fbe72b6c31224e5e9fc5ea"
-metafile = true
-
-[[files]]
-file = "mods/midnightlib.pw.toml"
-hash = "f7198ef16f4eefbe80ffd1d8ac7c2d323da4e68faf916a8b4b9c3e40f0913b80"
 metafile = true
 
 [[files]]
@@ -2963,11 +2953,6 @@ metafile = true
 [[files]]
 file = "mods/smarter-farmers-farmers-replant.pw.toml"
 hash = "2a1c96733de8dbafbb978e396d971b71d3a4d1068e2467b16275b6a91cf265a1"
-metafile = true
-
-[[files]]
-file = "mods/smithing-template-viewer.pw.toml"
-hash = "95a454ef64b7bf3f1e00bd346012389359b14f0ad11521cf76c869b586537495"
 metafile = true
 
 [[files]]
