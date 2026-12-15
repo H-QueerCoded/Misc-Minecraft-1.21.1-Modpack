@@ -2247,7 +2247,7 @@ metafile = true
 
 [[files]]
 file = "mods/friends-and-foes-forge.pw.toml"
-hash = "c9cc02fd0b4808964c9b04f5888bd18da03e8ea2523ac0b0eb30124c0075fdde"
+hash = "56dc5a470c378e906e126568494edc9e8f37174404af0714be0264c825dce330"
 metafile = true
 
 [[files]]
@@ -2901,11 +2901,6 @@ hash = "27721caca5a03b743bf25888e1d984142948069dace31453f103f94f7f24d2ce"
 metafile = true
 
 [[files]]
-file = "mods/resourceful-lib.pw.toml"
-hash = "c0b066684294c33972d562e0cb08ea17b2d31bcf86cd1d6c63b8e968f0eac7a2"
-metafile = true
-
-[[files]]
 file = "mods/respawning-animals.pw.toml"
 hash = "3e88d197a1ef48696cee4a7691155b50c27b8dd3bf14a1872780918e2362a4be"
 metafile = true
@@ -3122,7 +3117,7 @@ metafile = true
 
 [[files]]
 file = "mods/variants-and-ventures.pw.toml"
-hash = "43617b75841f752c123f45701c7f3d6f99275815f13e821c4fe14dd62ce8154e"
+hash = "71e5eebb04bd256a641e1100a76a4fb10e36b44083878ab9414e238d507569a7"
 metafile = true
 
 [[files]]
