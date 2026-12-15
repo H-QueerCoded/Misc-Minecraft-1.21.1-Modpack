@@ -2367,7 +2367,7 @@ metafile = true
 
 [[files]]
 file = "mods/in-control.pw.toml"
-hash = "1d29132b5ab008c93c8ede5a5b5fb84a5eace32c8f356ed16a66a23cb00d7f28"
+hash = "a2280a86172b1490bcf04d94cbf6c4dca4ee1a6eae384993bd62bec3baa70492"
 metafile = true
 
 [[files]]
