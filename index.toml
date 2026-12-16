@@ -545,6 +545,10 @@ file = "config/serilum/collective.json"
 hash = "132c89a87a55670d33e4d60dd5c22a7ab0d15a3470ebc717a2a816d5f25fd0e3"
 
 [[files]]
+file = "config/serilum/wanderingtradermayleave.json"
+hash = "db3baa68b826c7f5b094aa00df8530c327d911460e5656447e1b39c3bdb0a93d"
+
+[[files]]
 file = "config/simple_snowy_fix_common.json"
 hash = "df2f5f82cd136174167bf1febeaddfd2bf86ccf60c61d90afa56f81abe04d2cc"
 
