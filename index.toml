@@ -117,6 +117,10 @@ file = "config/bettermineshafts-neoforge-1_21.toml"
 hash = "ee344cb26d156e67baa987f193fb44947fa6b3869b80aa16ef2b257370dc1ff1"
 
 [[files]]
+file = "config/bettermodsbutton-client.toml"
+hash = "fe67afdf6e74ac5bb474a5109307c000a93ebcf94bd61358548e413deddc3afa"
+
+[[files]]
 file = "config/betterstrongholds-neoforge-1_21.toml"
 hash = "63cade80c76b9162a27950027c3728e3ce3d1fddb18512a6937821ce308d37c7"
 
@@ -1847,6 +1851,11 @@ metafile = true
 [[files]]
 file = "mods/better-biome-blend.pw.toml"
 hash = "a4c595c147f06581211b021f46fa1eb6c6388ddca2647c824036eacc8fd6367a"
+metafile = true
+
+[[files]]
+file = "mods/better-mods-button.pw.toml"
+hash = "113f03c762e0df73dff7ab727acef68a5d95dd491c179a55a76df4d91577928b"
 metafile = true
 
 [[files]]
