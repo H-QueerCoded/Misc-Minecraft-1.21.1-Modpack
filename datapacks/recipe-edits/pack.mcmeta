@@ -35,7 +35,7 @@
       },
       {
       	"namespace": "goety",
-      	"path": "neoforge/biome_modifier/add_pine_tree.json"
+      	"path": "neoforge/biome_modifier/add_(pine|windswept)_tree.json"
       },
       {
         "namespace": "oritech",

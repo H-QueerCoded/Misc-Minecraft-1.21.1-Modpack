@@ -1624,7 +1624,7 @@ hash = "2224a8988275567682e331d5c94d2ed3fdafcedbd58d6955328b95e8d267a0dc"
 
 [[files]]
 file = "datapacks/recipe-edits/pack.mcmeta"
-hash = "7bf28a6cde7cbdab81695637c899c9a406ce4a83ffb5985085649a52fb745668"
+hash = "2f5c227491e2e4ea8fac402714e60a4b9fcd3e66fbd7cd527ee972e9c3780daa"
 
 [[files]]
 file = "kubejs/server_scripts/theurgy.js"
