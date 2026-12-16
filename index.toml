@@ -538,11 +538,11 @@ hash = "38ad6465608dd577493c081be47417a9d491be67cfd1e8cfeaa0ac4694d533bd"
 
 [[files]]
 file = "config/resourcepackoverrides.json"
-hash = "093a1036dea8afecf3a0876bacbe9e3ee7e5cb5d6a96731b2375e8fe0d8dac3a"
+hash = "4b3d97eb99de50d48ae1e01eb49b87072289a8e91c441f6ee3658c112cd007b2"
 
 [[files]]
 file = "config/retrorama.json"
-hash = "93d44f1f02c91e7ab1c9578cc7eb05a30f7cf26d8f0f97e14c8cc4590710176a"
+hash = "86481a8f53de0971ec04b416b33ba0064952339f3d931452865cf07acdb0e869"
 
 [[files]]
 file = "config/sawmill-common.toml"
@@ -659,10 +659,6 @@ hash = "7a7d8a05baff160c978e50e235b5a2d634ed16ee837d859834364b8ec775ebdb"
 [[files]]
 file = "config/zeta-common.toml"
 hash = "ea1fa91de03d8f6f3c36b0c6cef77375a8365790ac0acb63fd558643d54d677f"
-
-[[files]]
-file = "config/zfastnoise.mixin.properties"
-hash = "3897b6dfd4c32c63d597ec8631a71db69278f4d474b496e5610a452b9f3357b5"
 
 [[files]]
 file = "datapacks/dungeons-and-taverns-end-castle-standalone.pw.toml"

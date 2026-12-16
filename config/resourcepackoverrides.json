@@ -31,6 +31,9 @@
     "file/mod-descriptions-v12.0.zip": {
       "required": true
     },
+    "file/DerpWood.zip": {
+      "required": true
+    },
     "mod_resources": {
       "hidden": true
     },
