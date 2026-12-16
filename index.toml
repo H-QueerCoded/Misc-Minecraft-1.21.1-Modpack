@@ -1871,6 +1871,11 @@ hash = "e3f767a62b5b4985d712d682917aad466b2dc5eacfbd9e4151194eb68be304f9"
 metafile = true
 
 [[files]]
+file = "mods/bns-chiseled-enchanting.pw.toml"
+hash = "6a0f58a08c3784cc67a375dff0446aa83a1e2a75bde0a342aa3cd62547f27263"
+metafile = true
+
+[[files]]
 file = "mods/bookshelf-lib.pw.toml"
 hash = "68d6016fa3707c434b3aca5db041c7518c70feb53d0183faa2502cc6efd4c827"
 metafile = true
@@ -2292,7 +2297,7 @@ metafile = true
 
 [[files]]
 file = "mods/guide-shelf.pw.toml"
-hash = "bb06f69fb4e24f6bedba8ff7fae335f3b381809564073af4ec89a6e042f13b4b"
+hash = "5bc3c73fedd3fa50055626bec3c725ef6ac137218e78076b1211c086f58d26b1"
 metafile = true
 
 [[files]]

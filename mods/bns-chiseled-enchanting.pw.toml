@@ -1,0 +1,13 @@
+name = "BN's Chiseled Enchanting"
+filename = "bnchiseledenchanting-1.1.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/SN90cu0D/versions/uv4ynBco/bnchiseledenchanting-1.1.0.jar"
+hash-format = "sha512"
+hash = "349721c41e71a5a0c9a8c378b65249a5f9c5ec51de9262ba314e74d865aeb61995359a87abcaf3e2a9588258ed94a632a94e1d4656969b2b5bbbe8b24b27c95b"
+
+[update]
+[update.modrinth]
+mod-id = "SN90cu0D"
+version = "uv4ynBco"
