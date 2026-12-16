@@ -1,13 +1,13 @@
 name = "Applied Enhancements"
-filename = "appliedenhancements-1.2.1.jar"
+filename = "appliedenhancements-1.2.2.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "d1044a8922502a9257aeb11a11fb65ae20710373"
+hash = "492d3fc44f4b74317809b0b206162f8db46cfea7"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 10137262
+file-id = 10318925
 project-id = 1665696
