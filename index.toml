@@ -74,7 +74,7 @@ hash = "962c18273bbb7b91b38a1c7f6620b533ebd30c5add5e0f0d737eeef108f6f5c3"
 
 [[files]]
 file = "config/armored dungeons/armor_kit_mobs-common.toml"
-hash = "6403febad709e84e941bc20fcac10112e4bfb376b8dd8da88dbaee31723c775e"
+hash = "00bc82406250d9c43df57447ee80c1bd1e38af67da9fea34c0fd74ccb2deba84"
 
 [[files]]
 file = "config/armored dungeons/armored_illagers-common.toml"

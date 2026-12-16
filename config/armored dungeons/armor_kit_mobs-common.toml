@@ -24,7 +24,7 @@
 		kit1 = 0.06
 		# Default: 0.02
 		# Range: 0.0 ~ 1.0
-		kit2 = 0.02
+		kit2 = 0.0
 
 	[probabilities.skeleton]
 		# Default: 0.06
@@ -32,7 +32,7 @@
 		kit1 = 0.06
 		# Default: 0.02
 		# Range: 0.0 ~ 1.0
-		kit2 = 0.02
+		kit2 = 0.0
 
 [exceptions]
 	#Entity IDs excluded from kit 1.
