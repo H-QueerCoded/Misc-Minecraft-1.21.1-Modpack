@@ -182,7 +182,7 @@ hash = "19f314d04fe55f3b70762ea616f0b19e484ae5fe27c8e0152932008ab57f3dfe"
 
 [[files]]
 file = "config/create-client.toml"
-hash = "caaad8a139483c230413ccd76ae5fbe7a4c11eb4606d60c2a2d31fa3043206db"
+hash = "54cd5a6bab217376beed66ab2ed161fb39b9d3a463253b5717f7ecd92d18871f"
 
 [[files]]
 file = "config/create-server.toml"
@@ -567,6 +567,10 @@ hash = "b453fb23591f1a99d35cc61cf85b33dd2bfd9f9d2d98c6447cf55a1a0c1ff32f"
 [[files]]
 file = "config/sol_valheim_reforged-common.toml"
 hash = "c0b7f3573059bd70f9bedca8cd869439cafc4fcfb4e87a6159fcbfe56ec0ab81"
+
+[[files]]
+file = "config/sparsestructures.json5"
+hash = "4d5882f6b89e15344a3d4b53bacf4d5ebe2c710de936ef0523c62424b0b752fd"
 
 [[files]]
 file = "config/spyglass-improvements/settings.json"
