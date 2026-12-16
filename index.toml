@@ -590,7 +590,7 @@ hash = "0601a34ae33546d6417e0ab6a6e52be00138e0a5596dcef8d8e8d09fb4cd24e4"
 
 [[files]]
 file = "config/toastcontrol-client.toml"
-hash = "85505fdddef41eb860a7382c8f4e7d7a89463ac71563246bc8d1605011d1d912"
+hash = "3a46e561f00240d1dd7c74f4efcea3c4f6dad0b81d863d6fef9b329c0f9d3fd1"
 
 [[files]]
 file = "config/transition.json"
@@ -1893,6 +1893,11 @@ metafile = true
 [[files]]
 file = "mods/capybara-uam.pw.toml"
 hash = "9055c43562b43f3ef88ec4f2cfed533ff6253b8695e77a65a30de9f680e8f155"
+metafile = true
+
+[[files]]
+file = "mods/cerulean-advancements.pw.toml"
+hash = "38fd158a6edc5fa536323c44ff587a1e34b0ad51a880b8459ac8c96155f6fb9b"
 metafile = true
 
 [[files]]
