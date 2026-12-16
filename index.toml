@@ -189,6 +189,10 @@ file = "config/create-server.toml"
 hash = "09a8b850b3f93a5c476a33fcf6f38586eeab2443a6e96557b78fd5534e1412d4"
 
 [[files]]
+file = "config/create_connected-common.toml"
+hash = "ac1588b46eb2cf763c513ff8590865556951543c09500575514a772ca604e8e4"
+
+[[files]]
 file = "config/create_train_physics-common.toml"
 hash = "d5746ff6ec285a085e477f9d6dd5dcc6bb91db91b9db02139f2f63a3a76c86dd"
 
@@ -2004,6 +2008,11 @@ hash = "f590495e4172232ee17436ca97e530fb6fe9c62a2fc3abad91eda799edefcb07"
 metafile = true
 
 [[files]]
+file = "mods/create-connected.pw.toml"
+hash = "9a8d8543f796a15a67f2e03acb9395cda6eadfe6d6a69a0e5cf479c60b3245ff"
+metafile = true
+
+[[files]]
 file = "mods/create-electro-energetics.pw.toml"
 hash = "d9da6eb607351b0667e98eca68ff3fe3e5106cded14cb9c089147528d2fc35bb"
 metafile = true
@@ -2041,6 +2050,11 @@ metafile = true
 [[files]]
 file = "mods/create-trimmed.pw.toml"
 hash = "2e0e167422dc70f6d92da6669020e1cfd4417e47118ea66bd8f566a3295c8040"
+metafile = true
+
+[[files]]
+file = "mods/create-vibrant-vaults.pw.toml"
+hash = "960645d7f385081b108208e58bbbdfc6b93288b7bd7da90e6f229a57b237234a"
 metafile = true
 
 [[files]]
