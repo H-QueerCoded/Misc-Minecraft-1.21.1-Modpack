@@ -2282,7 +2282,7 @@ metafile = true
 
 [[files]]
 file = "mods/goety.pw.toml"
-hash = "e41fde783f2f9c53e3b4f887cd05f5063c758810a07e97f1710aa679874a9cc6"
+hash = "72eadea7f9d3ef283bc54aea6292c59fb6975971cb1c3df6b5731b3ae830fc43"
 metafile = true
 
 [[files]]
