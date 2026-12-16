@@ -3241,6 +3241,11 @@ hash = "2b18fc542d23ef604a37a4822ed4a218a6abf800ca0a4485bec49d1900094e47"
 metafile = true
 
 [[files]]
+file = "resourcepacks/derps-every-compat-texture-changes-that-are-yummy-yum-yum.pw.toml"
+hash = "ce26f0fa591cb847ace5f2cc5c8cc8e86bf25eb96142ac967a549caa4fc24f4f"
+metafile = true
+
+[[files]]
 file = "resourcepacks/fusion-block-transitions.pw.toml"
 hash = "e5f49f7a3b49f7a03f667c5c5ca43826e7abbfcc0a9fe2499af89b461fac0819"
 metafile = true

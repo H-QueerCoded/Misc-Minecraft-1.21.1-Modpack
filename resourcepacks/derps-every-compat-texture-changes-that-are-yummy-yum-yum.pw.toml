@@ -1,0 +1,13 @@
+name = "Derp's Compat for Every Compat"
+filename = "DerpWood.zip"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/bht1LWst/versions/iOAC6xgz/DerpWood.zip"
+hash-format = "sha512"
+hash = "c53ae428155f191ce32a30d9219a730d8547d5334d57d9a7de8a26fe1fbde7a85aa95a5332ecb47d291e9550f51c445ab094e8ae334920739dd76fc706290c63"
+
+[update]
+[update.modrinth]
+mod-id = "bht1LWst"
+version = "iOAC6xgz"
