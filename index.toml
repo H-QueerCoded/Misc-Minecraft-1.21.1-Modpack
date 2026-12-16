@@ -2555,6 +2555,11 @@ hash = "6f0dcbcffd4400c6cef07f1eeb48cdc25bac0fa01270936feab4c549aff4738e"
 metafile = true
 
 [[files]]
+file = "mods/modernfix.pw.toml"
+hash = "8eab9f6fec8c18bea930589bb4f2c65406092f503bed2f96c5c1ad7885dfdebc"
+metafile = true
+
+[[files]]
 file = "mods/modest-masonry.pw.toml"
 hash = "dbb8afd8e221a7b4398416b5c3fb556fe0d6d4cc485538d75a26750586af5592"
 metafile = true
