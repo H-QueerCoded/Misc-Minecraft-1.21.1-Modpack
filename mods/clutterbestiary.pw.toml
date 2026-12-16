@@ -1,13 +1,13 @@
 name = "Clutter: Bestiary"
-filename = "clutterbestiary-1.2.1-neoforge-1.21.1.jar"
+filename = "clutterbestiary-1.2.3-neoforge-1.21.1.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/FkbDiLgR/versions/392i3lPJ/clutterbestiary-1.2.1-neoforge-1.21.1.jar"
+url = "https://cdn.modrinth.com/data/FkbDiLgR/versions/Tpu3xRR3/clutterbestiary-1.2.3-neoforge-1.21.1.jar"
 hash-format = "sha512"
-hash = "ff4b31639c8a1c3c71ccdffb534c4f6f0a49fbd96d11aa259df602f72c74c806bb2a9f155c50bfcbcb1096a4fd135e2f38c89ff745e14b3b92fb5f81ad603c63"
+hash = "e096ed15531d6e80233bca32366d3e7f16c0636a26e2a1fa1fd3fcde4f9a47585a0b75153eb7bfcf7db00296e925d3000093c8ab1544ec2c9989818d053bc84c"
 
 [update]
 [update.modrinth]
 mod-id = "FkbDiLgR"
-version = "392i3lPJ"
+version = "Tpu3xRR3"
