@@ -486,7 +486,7 @@ hash = "8bddb5b165a483b32ae500bf42501474fd0084115664221c5fb578540b1155ae"
 
 [[files]]
 file = "config/quark-common.toml"
-hash = "98257740c974dec7638d474cb21668eb8ea2062272bac9dafbbffb8cee0dc503"
+hash = "fb6ba27356d0c3230aa1552494852c4fb9366b422e37fee87ce7e52ae6a613d2"
 
 [[files]]
 file = "config/reachbehind-server.toml"
@@ -522,7 +522,7 @@ hash = "4f5b847583895026a7da7af28ec1287e3593ec51c6c649d4da0fae8712df3fa5"
 
 [[files]]
 file = "config/reliable_replacer/end.json"
-hash = "9f92c3da38a5bf1b1e0639907c98f30a06c1fb8f8f7991db5ddd248a5de0f1d1"
+hash = "802b120ae0e7ddc4116b846eccd4043acb30b1a757c7fb41ed7647a7f4065483"
 
 [[files]]
 file = "config/reliable_replacer/pine.json"

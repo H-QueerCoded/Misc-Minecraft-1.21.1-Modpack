@@ -2,6 +2,11 @@
     {
         "inputs": ["goety:end_stone_slab"],
         "output": "enderscape:end_stone_slab",
-        "structures": ["goety:*"]
+        "structures": ["goety:final_terminal"]
+    },
+    {
+        "inputs": ["goety:end_rod_block"],
+        "output": "enderscape:end_lamp",
+        "structures": ["goety:final_terminal"]
     }
 ]
