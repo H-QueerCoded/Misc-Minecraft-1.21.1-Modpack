@@ -385,6 +385,10 @@ file = "config/littlelogistics-server.toml"
 hash = "e82ad307865300f603cf8c7bcb04cf251ad3cb00bb148a9b18412fd4a365238c"
 
 [[files]]
+file = "config/luckyswardrobe-common.toml"
+hash = "a119c6dc4261a230958f244a177a0b02814fe405e92b937f35df3f52e2057df2"
+
+[[files]]
 file = "config/map_atlases-common.toml"
 hash = "41ef27a0466bdd2adef4d09e3e6c0f9986285e441b46239784a962d3ab7cb319"
 
@@ -2555,6 +2559,11 @@ metafile = true
 [[files]]
 file = "mods/little-logistics.pw.toml"
 hash = "2b3be51fe78d9f8e160e890a738464db3b51653f13bc9efa0f0fe7afe76c2750"
+metafile = true
+
+[[files]]
+file = "mods/luckyowls-wardrobe.pw.toml"
+hash = "29df77bca784d60746347ada9cfb891a61fbdbf77c58867e3277057cbe5c218b"
 metafile = true
 
 [[files]]
