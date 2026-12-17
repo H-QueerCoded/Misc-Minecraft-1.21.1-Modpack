@@ -334,7 +334,7 @@ hash = "2ddbc43cfc701bb8194f5a14f084bd9b0e42aab0a2b3a228b7be6ddc7c37282d"
 
 [[files]]
 file = "config/incontrol/spawn.json"
-hash = "7a23ac4cd5ca0211f9010cb265caedeae971000833d8d80342c9fa2443f18f25"
+hash = "73e4d74cd5f748460efbd7a7a3b1ee375ba2fc868d7ffcba62a9701edda7f090"
 
 [[files]]
 file = "config/item_descriptions.toml"
