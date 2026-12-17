@@ -3217,6 +3217,11 @@ hash = "f58409d76576ee13785d92383525d719a3cf5ecc424c7845035f9a0706734590"
 metafile = true
 
 [[files]]
+file = "mods/void-water.pw.toml"
+hash = "ca0b605b650a6c7fc1dcdb5ec28b4351c34de63f07ca0f83fba047d682e58183"
+metafile = true
+
+[[files]]
 file = "mods/wakes-reforged.pw.toml"
 hash = "8e464c45945b7311b01d0be50a714e8a64d389dc27331f4a27d7981fd29131b9"
 metafile = true
