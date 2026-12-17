@@ -1,12 +1,10 @@
 disabledMods = [
-	"betterdungeons",
 	"betterdeserttemples",
-	"betterjungletemples",
-	"betteroceanmonuments",
-	"expandeddelight",
-	"corn_delight",
 	"alexsmobs",
 	"nova_structures",
 	"furniture",
-	"clutterbestiary"
+	"clutterbestiary",
+	"create_connected",
+	"neoecoae",
+	"ends_delight"
 ]
