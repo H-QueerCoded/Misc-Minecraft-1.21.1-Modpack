@@ -1,0 +1,13 @@
+name = "Random Enchant Fix"
+filename = "randomenchantfix-2.0.0+1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/70vOH2S4/versions/cI00biks/randomenchantfix-2.0.0%2B1.21.1-neoforge.jar"
+hash-format = "sha512"
+hash = "b1855c0d557ddc49755c3b502c5c48539cf0f614c476d7ab563fd8aa3a46ffb79aa3e3975b79bece4d5ab42d511781b8340f9fbb653be0abfdb620374b7fd82d"
+
+[update]
+[update.modrinth]
+mod-id = "70vOH2S4"
+version = "cI00biks"
