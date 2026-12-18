@@ -278,7 +278,7 @@ hash = "bbcd418cf591562157076eecda5aa45882a9700ea6255de2fbb7f6ff733d4884"
 
 [[files]]
 file = "config/friendsandfoes.json"
-hash = "5f49f9e4db153a302b71cb0eab13681e7c761b20bf33f9732e42078462330295"
+hash = "70da4df4a4db21a8e3d796a08c6b30fdb2573ec4cd9ee8bf02e96ee32e4b0e08"
 
 [[files]]
 file = "config/fungidelight-common.toml"

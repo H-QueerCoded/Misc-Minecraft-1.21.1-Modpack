@@ -2,7 +2,7 @@
   "enableBeekeeperVillagerProfession": false,
   "generateBeekeeperAreaStructureInVillages": true,
   "beekeeperAreaStructureWeight": 2,
-  "enableBarnacle": false,
+  "enableBarnacle": true,
   "enableBarnacleSpawn": true,
   "barnacleSpawnWeight": 4,
   "barnacleSpawnMinGroupSize": 1,
