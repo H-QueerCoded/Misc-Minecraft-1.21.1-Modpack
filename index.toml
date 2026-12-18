@@ -763,6 +763,10 @@ file = "datapacks/recipe-edits/data/c/tags/item/mushrooms.json"
 hash = "1c3cffe2aebf23d6034625c683c5bda6edacde42a6a04d4c363fb4ad7e7b2484"
 
 [[files]]
+file = "datapacks/recipe-edits/data/c/tags/item/music_discs.json"
+hash = "2bd272b657f1ae9c2ead99b812007d231478ffc1f20eb4881a4ff2915c5d79ac"
+
+[[files]]
 file = "datapacks/recipe-edits/data/create/recipe/andesite_casing.json"
 hash = "b029e8e3c42dfea5f911fb3c1df8a6f41e8f1e99147e62bb87f3f6d17271fe5c"
 
@@ -1481,6 +1485,10 @@ hash = "c4c6f02d3ad485cbaa99b8f7e9f73e78e43d94d1209f7b428f5b956ceb716fbe"
 [[files]]
 file = "datapacks/recipe-edits/data/immersiveengineering/recipe/metalpress/tungsten_blend_nugget.json"
 hash = "3e857ab8fdd5e3689ed8a7f0e89450f78432873d814920f9ce8ddff947a097f3"
+
+[[files]]
+file = "datapacks/recipe-edits/data/muft/recipe/blank_disc.json"
+hash = "2435764b925e26a55c61d277308108d8b4d8ed4d93d75a80fee8ced4bc3257bc"
 
 [[files]]
 file = "datapacks/recipe-edits/data/natures_delight/recipe/cooking/cocada.json"

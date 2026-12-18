@@ -1,0 +1,7 @@
+{
+  "replace": false,
+  "values": [
+    "#minecraft:music_discs",
+    "unusualfishmod:music_disc_seafoam"
+  ]
+}
