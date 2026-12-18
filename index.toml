@@ -1822,6 +1822,11 @@ hash = "654a1d71b0c4fab1b60733516939772bd1627c88bb70c2405841cf62a959aedb"
 metafile = true
 
 [[files]]
+file = "mods/azimuth-api.pw.toml"
+hash = "a14aa30b199bcc4fb3b382327be7cabb22ce03d8e780f68c3b8307136f0589d7"
+metafile = true
+
+[[files]]
 file = "mods/backport-copper-age.pw.toml"
 hash = "af9a5e8ab68afb107f5fd808b25171ce09096c98b6f5865d8b688ca3148cd516"
 metafile = true
@@ -2009,6 +2014,11 @@ metafile = true
 [[files]]
 file = "mods/create-accessories-compat.pw.toml"
 hash = "f590495e4172232ee17436ca97e530fb6fe9c62a2fc3abad91eda799edefcb07"
+metafile = true
+
+[[files]]
+file = "mods/create-bits-n-bobs.pw.toml"
+hash = "2aa588c0760e81c40fae4df29e14643ddb19d40474bf177206a8f687e70b953e"
 metafile = true
 
 [[files]]
@@ -2434,11 +2444,6 @@ metafile = true
 [[files]]
 file = "mods/in-control.pw.toml"
 hash = "a2280a86172b1490bcf04d94cbf6c4dca4ee1a6eae384993bd62bec3baa70492"
-metafile = true
-
-[[files]]
-file = "mods/interiors.pw.toml"
-hash = "e7e6b3effe3022cf1fdb900c857111fdcbfd6b385c2d5bd28c914efaed436ecb"
 metafile = true
 
 [[files]]
@@ -3104,6 +3109,11 @@ metafile = true
 [[files]]
 file = "mods/structure-layout-optimizer.pw.toml"
 hash = "a84f7b320926970b11a158f1eb734d9b4127188883d20945ed4d33ffe13da7a1"
+metafile = true
+
+[[files]]
+file = "mods/strut-your-stuff.pw.toml"
+hash = "aa89e067824ca42d818a81a6d02ce5296ce662d834c35dd2ff0d81189d3bc3f9"
 metafile = true
 
 [[files]]
