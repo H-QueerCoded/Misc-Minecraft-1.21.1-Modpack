@@ -1,0 +1,13 @@
+name = "Musical Feature"
+filename = "muft-neoforge-1.21.1-1.0.1-r1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/NnoYukSy/versions/Tx0xd4A2/muft-neoforge-1.21.1-1.0.1-r1.jar"
+hash-format = "sha512"
+hash = "964054d256a46778c1fc0572f2d18b69909d53151bde1c8e99321b5b0b3677e72ad8b2ef9d02c76377ed07409cd96ab71bf6fe32484ece1f2235b16011c500ba"
+
+[update]
+[update.modrinth]
+mod-id = "NnoYukSy"
+version = "Tx0xd4A2"

@@ -2692,6 +2692,11 @@ hash = "e5e98cd5b63adeec29a60e22ea5699c28118daef8e69fce99dd7dbe150c48f3b"
 metafile = true
 
 [[files]]
+file = "mods/musical-feature.pw.toml"
+hash = "f669c71b646a2f22b7c41d882bbdcce6c7349cfdd3a909ca5b8b32584b9d9d04"
+metafile = true
+
+[[files]]
 file = "mods/mutant-monsters-x-not-enough-trials.pw.toml"
 hash = "8e72ea32e094b47efd7fad8d42b944db0f6b9213cc320fdfbdbee02bd39185d2"
 metafile = true
