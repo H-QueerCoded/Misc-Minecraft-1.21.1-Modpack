@@ -1,0 +1,13 @@
+name = "Create: Waxed Up"
+filename = "create-waxed-up-1.21.1-neoforge-1.0.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/6a7EdMt1/versions/zrcnvXo1/create-waxed-up-1.21.1-neoforge-1.0.0.jar"
+hash-format = "sha512"
+hash = "a6b16cb2154cd0888e8be7710846bae7b3578dcbe9969b1f1fe2f601210020c635bafcdb3538f8d7cc497f2a7506d5c7be3f44c9e93c7297c5522adf94134409"
+
+[update]
+[update.modrinth]
+mod-id = "6a7EdMt1"
+version = "zrcnvXo1"

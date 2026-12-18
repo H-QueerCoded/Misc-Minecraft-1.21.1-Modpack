@@ -2027,6 +2027,11 @@ hash = "2208707e4fe24cda8571cfccfcda84a59193c4ea246a038ed341c66f208be622"
 metafile = true
 
 [[files]]
+file = "mods/create-oxidation.pw.toml"
+hash = "64ef59933d5a1f64cb65fbfa1e30212b1db87436d9f9309521e8002c6f1b6626"
+metafile = true
+
+[[files]]
 file = "mods/create-ratatouille.pw.toml"
 hash = "a8ee3f904904738b7b87b032e17739fb76752e6a0080b8f7d435b91f236aaaf3"
 metafile = true
@@ -2059,6 +2064,11 @@ metafile = true
 [[files]]
 file = "mods/create-vibrant-vaults.pw.toml"
 hash = "960645d7f385081b108208e58bbbdfc6b93288b7bd7da90e6f229a57b237234a"
+metafile = true
+
+[[files]]
+file = "mods/create-waxed-up.pw.toml"
+hash = "23a4c5642404750673c48dd2683ea2b8e89eec30e4580a6632734a25a0ab7d91"
 metafile = true
 
 [[files]]
