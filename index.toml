@@ -3007,11 +3007,6 @@ hash = "73d08f8ff9736353b8dda9d80dd140273f5232768ac70e28115505033c2d0a36"
 metafile = true
 
 [[files]]
-file = "mods/rusted.pw.toml"
-hash = "bb88ef1672f6b185171824692e2969dbabc06f579e3d4ca76028ab0beba5a2f0"
-metafile = true
-
-[[files]]
 file = "mods/sage-brush.pw.toml"
 hash = "5ed4d703adcc9880828e9e202454f79d63de5418c2c08c2411be8207fae05c6d"
 metafile = true
