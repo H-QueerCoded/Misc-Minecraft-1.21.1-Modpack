@@ -1471,6 +1471,10 @@ file = "datapacks/recipe-edits/data/immersiveengineering/recipe/crusher/wheat.js
 hash = "6aae01411943751a8822fa541a9be1e0e227cd68b011d8a2ea8a24248bb94b45"
 
 [[files]]
+file = "datapacks/recipe-edits/data/immersiveengineering/recipe/metalpress/bullet_casing_brass.json"
+hash = "405a6b4fe60b3821f097e57c22c8763062492f97a2005b131fc4ed52c8820e97"
+
+[[files]]
 file = "datapacks/recipe-edits/data/immersiveengineering/recipe/metalpress/rod_cast_iron.json"
 hash = "c4c6f02d3ad485cbaa99b8f7e9f73e78e43d94d1209f7b428f5b956ceb716fbe"
 
