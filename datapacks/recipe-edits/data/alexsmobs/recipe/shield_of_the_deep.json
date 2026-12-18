@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "TTT",
+    "PHP",
+    "TPT"
+  ],
+  "key": {
+    "T": {
+      "item": "friendsandfoes:barnacle_tooth"
+    },
+    "P": {
+      "item": "minecraft:prismarine_bricks"
+    },
+    "H": {
+      "item": "minecraft:heart_of_the_sea"
+    }
+  },
+  "result": {
+    "id": "alexsmobs:shield_of_the_deep",
+    "count": 1
+  }
+}

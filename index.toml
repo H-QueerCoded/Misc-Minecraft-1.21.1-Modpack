@@ -747,12 +747,20 @@ file = "datapacks/recipe-edits/data/alexsdelight/recipe/cooking/unusual_lobster_
 hash = "f826765e915393d04be46b2f0213d6dcae60291f020928bab90494ca255b3baa"
 
 [[files]]
+file = "datapacks/recipe-edits/data/alexsmobs/recipe/emu_leggings.json"
+hash = "37435fbc516f3c875f675b01073631cae07a8a15520783bf192c94f27180c1d7"
+
+[[files]]
+file = "datapacks/recipe-edits/data/alexsmobs/recipe/shield_of_the_deep.json"
+hash = "a862850e488cbefc69dc4a1b9b23fcde372b0ca9b85f50d9d8b6043a650d8d07"
+
+[[files]]
 file = "datapacks/recipe-edits/data/alexsmobs/tags/entity_type/giant_squid_targets.json"
-hash = "fb945512a26091dc957c7502ff3f3c7eaecc43f0f98a900dd5ce8abc28af5950"
+hash = "15ad2f61ecb5da4ae18ad99f68fe278ebae16a07844bbca440ef5fe15f6cc54d"
 
 [[files]]
 file = "datapacks/recipe-edits/data/alexsmobs/tags/entity_type/mimic_octopus_fears.json"
-hash = "b1201752a437a7e4eb84717b664abb74693f8ae85d0a3ab5cd45f70d20e61b93"
+hash = "f7d1094f8a1c5586eafdf149dcce107bc5a7a3c312ac49b855221de3d8b3b087"
 
 [[files]]
 file = "datapacks/recipe-edits/data/c/tags/item/foods/edible_when_placed.json"
@@ -1467,6 +1475,10 @@ file = "datapacks/recipe-edits/data/immersiveengineering/recipe/bottling/cooking
 hash = "6f3334e6cd4691753525c89349bf800f486741d8c0dd826e6f2c4c52fa47e4cd"
 
 [[files]]
+file = "datapacks/recipe-edits/data/immersiveengineering/recipe/bottling/empty_shell_brass.json"
+hash = "e898de884e998c38a58a72d7b35ca7b436d0f2b3a97857a776add0761053ad92"
+
+[[files]]
 file = "datapacks/recipe-edits/data/immersiveengineering/recipe/crusher/slush.json"
 hash = "646da885f9c90f138a1a0713d38ac687c0dcf08f1afa836ea8489c7b4c5b3d7a"
 
@@ -1505,6 +1517,10 @@ hash = "517b4c804abcf0ccf2813d5385c6b66991c762f2cbb3079d4ae2ecab9a145a53"
 [[files]]
 file = "datapacks/recipe-edits/data/natures_delight/recipe/cooking/manakish.json"
 hash = "ba47f374a5686ef839bdf8cf43f7a8552b597fb97e6873181b721502bef3f50c"
+
+[[files]]
+file = "datapacks/recipe-edits/data/oreganized/recipe/lead_bolt.json"
+hash = "3234e54b3221c50938be1d60a0f08cc52a18295817a033380c51a633c7a0ef5f"
 
 [[files]]
 file = "datapacks/recipe-edits/data/oritech/recipe/foundry/alloy/electrum.json"
