@@ -1,0 +1,13 @@
+name = "Create: Repackaged"
+filename = "repackaged-0.3.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/D6daOdv9/versions/lJfe97fA/repackaged-0.3.0.jar"
+hash-format = "sha512"
+hash = "acdf32ff4036d59925eca6c7f44e0928b8bf90bbc6f30c05f99f0bcf4c634f188f1ad8a52dec2bdb59155373ee3c96094d3e40fa75d1782189f07de7f6a96645"
+
+[update]
+[update.modrinth]
+mod-id = "D6daOdv9"
+version = "lJfe97fA"
