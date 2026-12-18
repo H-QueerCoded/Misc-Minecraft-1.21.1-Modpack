@@ -1,0 +1,13 @@
+name = "Create: Patina"
+filename = "createpatina-1.21.1-1.1.2-neoforge.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/DAK87IDj/versions/wcD8ctMW/createpatina-1.21.1-1.1.2-neoforge.jar"
+hash-format = "sha512"
+hash = "ee60c45079ed2afb7b93e85abfc8621076e6b46dbb8f988ea87c1c76e8a0513cffe4003d7430b1a9b58c4d8654f59bbb6776d642674fdff26704f75f9bd0c009"
+
+[update]
+[update.modrinth]
+mod-id = "DAK87IDj"
+version = "wcD8ctMW"

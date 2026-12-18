@@ -2027,8 +2027,8 @@ hash = "2208707e4fe24cda8571cfccfcda84a59193c4ea246a038ed341c66f208be622"
 metafile = true
 
 [[files]]
-file = "mods/create-oxidation.pw.toml"
-hash = "64ef59933d5a1f64cb65fbfa1e30212b1db87436d9f9309521e8002c6f1b6626"
+file = "mods/create-patina.pw.toml"
+hash = "bfed58cbe5fbd1715e3003be5611f893d1964d464db7be144d9ebc1a8a7004ce"
 metafile = true
 
 [[files]]
