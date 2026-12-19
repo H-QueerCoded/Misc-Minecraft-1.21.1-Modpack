@@ -3236,6 +3236,11 @@ hash = "1d04de3bad423d937c675b71f06ebf18084681f02aea33fbc14585f5c59a877a"
 metafile = true
 
 [[files]]
+file = "mods/through-the-lily-pads-gently.pw.toml"
+hash = "52e1b21cf478284bffdfca33db1e09eb7c9088b407cc619f13e30f21725c60aa"
+metafile = true
+
+[[files]]
 file = "mods/tip-of-the-loom.pw.toml"
 hash = "5c0d5fcdbf386b63ca7be11e308c5329ff1f1ecb876b94ed267fb5b7bc7e7168"
 metafile = true
