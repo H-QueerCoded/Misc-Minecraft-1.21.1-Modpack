@@ -1,0 +1,26 @@
+{
+  "key": {
+    "b": {
+      "item": "immersiveengineering:gunpart_barrel"
+    },
+    "h": {
+      "item": "immersiveengineering:gunpart_hammer"
+    },
+    "T": {
+      "item": "minecraft:tripwire_hook"
+    },
+    "w": {
+      "tag": "minecraft:planks"
+    }
+  },
+  "pattern": [
+    "bbh",
+    "wTw"
+  ],
+  "result": {
+    "id": "vag:musket",
+    "count": 1
+  },
+  "category": "equipment",
+  "type": "minecraft:crafting_shaped"
+}

@@ -1,0 +1,29 @@
+{
+  "key": {
+    "b": {
+      "item": "immersiveengineering:gunpart_barrel"
+    },
+    "d": {
+      "item": "immersiveengineering:light_engineering"
+    },
+    "h": {
+      "item": "immersiveengineering:gunpart_hammer"
+    },
+    "w": {
+      "tag": "minecraft:planks"
+    },
+    "r": {
+      "tag": "c:rods/iron"
+    }
+  },
+  "pattern": [
+    "bdh",
+    "wrr"
+  ],
+  "result": {
+    "id": "vag:sidehammer",
+    "count": 1
+  },
+  "category": "equipment",
+  "type": "minecraft:crafting_shaped"
+}

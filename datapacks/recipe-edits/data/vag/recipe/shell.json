@@ -1,0 +1,27 @@
+{
+  "key": {
+    "b": {
+      "tag": "c:dusts/iron"
+    },
+    "c": {
+      "tag": "c:plates/brass"
+    },
+    "G": {
+      "item": "minecraft:gunpowder"
+    },
+    "p": {
+      "tag": "c:paper"
+    }
+  },
+  "pattern": [
+    "pbp",
+    "pGp",
+    " c "
+  ],
+  "result": {
+    "id": "vag:shell",
+    "count": 4
+  },
+  "category": "equipment",
+  "type": "minecraft:crafting_shaped"
+}

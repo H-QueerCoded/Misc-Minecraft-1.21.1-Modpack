@@ -1,0 +1,29 @@
+{
+  "key": {
+    "b": {
+      "item": "immersiveengineering:fluid_pipe"
+    },
+    "d": {
+      "item": "minecraft:heavy_core"
+    },
+    "h": {
+      "item": "immersiveengineering:gunpart_hammer"
+    },
+    "T": {
+      "item": "minecraft:tripwire_hook"
+    },
+    "w": {
+      "tag": "minecraft:planks"
+    }
+  },
+  "pattern": [
+    "bdh",
+    "wTw"
+  ],
+  "result": {
+    "id": "vag:dynamite_launcher",
+    "count": 1
+  },
+  "category": "equipment",
+  "type": "minecraft:crafting_shaped"
+}

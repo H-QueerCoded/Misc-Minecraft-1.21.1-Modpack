@@ -1,0 +1,29 @@
+{
+  "key": {
+    "b": {
+      "item": "immersiveengineering:gunpart_barrel"
+    },
+    "d": {
+      "item": "immersiveengineering:heavy_engineering"
+    },
+    "T": {
+      "item": "immersiveengineering:toolupgrade_revolver_magazine"
+    },
+    "w": {
+      "tag": "minecraft:planks"
+    },
+    "r": {
+      "tag": "c:rods/iron"
+    }
+  },
+  "pattern": [
+    "bdr",
+    "wTr"
+  ],
+  "result": {
+    "id": "vag:boltcaster",
+    "count": 1
+  },
+  "category": "equipment",
+  "type": "minecraft:crafting_shaped"
+}

@@ -1,0 +1,13 @@
+name = "Vanilla Animated Guns"
+filename = "vag-1.1.1-1.21.1-NeoForge.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/hlrsvS5J/versions/tnMkdZ73/vag-1.1.1-1.21.1-NeoForge.jar"
+hash-format = "sha512"
+hash = "50e62651364d45604699f9b3477045d25e1ef589cf72110132139fbb0fa58d68d80460fdccc78167be4072d747318e8f23cb3eb3b86e57be056554b0232f16c5"
+
+[update]
+[update.modrinth]
+mod-id = "hlrsvS5J"
+version = "tnMkdZ73"

@@ -274,7 +274,7 @@ hash = "b6c85cb392f799ed932ffe8d6051f48a283a0df3f8674acf4f8d89341836e686"
 
 [[files]]
 file = "config/fml.toml"
-hash = "bbcd418cf591562157076eecda5aa45882a9700ea6255de2fbb7f6ff733d4884"
+hash = "5d5065f9b4c35fec3d857422c8dd9edc3651800df10bdca5662087ee86b13ac7"
 
 [[files]]
 file = "config/friendsandfoes.json"
@@ -1663,6 +1663,42 @@ file = "datapacks/recipe-edits/data/sol_valheim_reforged/tags/item/not_food.json
 hash = "2224a8988275567682e331d5c94d2ed3fdafcedbd58d6955328b95e8d267a0dc"
 
 [[files]]
+file = "datapacks/recipe-edits/data/vag/recipe/bolt.json"
+hash = "17bd23f0c28f716a1371d8b70a5cff7a25d16e5c74eb6c95f56cc50a318035fe"
+
+[[files]]
+file = "datapacks/recipe-edits/data/vag/recipe/boltcaster.json"
+hash = "ad90de083f9ff30275e75a08a015365f6a16fdd353b14d6442fb9cec5f6b99b9"
+
+[[files]]
+file = "datapacks/recipe-edits/data/vag/recipe/boomstick.json"
+hash = "5b609f3c8c59fcb65977863b7bcae73744c2274e2792335202f4c734a61df98a"
+
+[[files]]
+file = "datapacks/recipe-edits/data/vag/recipe/dynamite_launcher.json"
+hash = "059ca565d0907ccf2e8557e547c8fb31abf04a6bdc40c71433620f17e1c66cc0"
+
+[[files]]
+file = "datapacks/recipe-edits/data/vag/recipe/handcannon.json"
+hash = "017a79732ee87ae90fcd9adcb447169717f4c4857d6f73bd9001f950940318c7"
+
+[[files]]
+file = "datapacks/recipe-edits/data/vag/recipe/minimach.json"
+hash = "dd477be592fceab37e0644e954059ebdb30d67024b333b2aad2e210bfd48e5f0"
+
+[[files]]
+file = "datapacks/recipe-edits/data/vag/recipe/musket.json"
+hash = "644fd489f1f5c7bf024415857d6f2e3250e544bc7ad87eaa6c15cf008acc49c1"
+
+[[files]]
+file = "datapacks/recipe-edits/data/vag/recipe/shell.json"
+hash = "16e6d51515902ff6a6e35123e3c472268d298cda274920fa39cb338fa111ca27"
+
+[[files]]
+file = "datapacks/recipe-edits/data/vag/recipe/sidehammer.json"
+hash = "74af4096272deb83b3abe82a97d9d70e41a33c9f9671979725b920c72a2851c9"
+
+[[files]]
 file = "datapacks/recipe-edits/pack.mcmeta"
 hash = "2f5c227491e2e4ea8fac402714e60a4b9fcd3e66fbd7cd527ee972e9c3780daa"
 
@@ -2342,6 +2378,11 @@ metafile = true
 [[files]]
 file = "mods/frame-changer.pw.toml"
 hash = "9a4208ccd7c3b192fcf70dc10d61ed4854f7dd169ab093fc18d9b51af0b91aeb"
+metafile = true
+
+[[files]]
+file = "mods/framework.pw.toml"
+hash = "dd0153bc05a3ffc8592dfaf35b4e8014127e6e1b352d7c18462d49a1ed7a5035"
 metafile = true
 
 [[files]]
@@ -3257,6 +3298,11 @@ metafile = true
 [[files]]
 file = "mods/useful-spyglass.pw.toml"
 hash = "b288f8bf3f0db0254efb9f2ec8f5a56d090954eceddfec388588919218adf9a4"
+metafile = true
+
+[[files]]
+file = "mods/vanilla-animated-guns.pw.toml"
+hash = "00ca9b86228bd22f77bef344232e97aa8cfbc8d349e25a7b26e8c6388a46ba27"
 metafile = true
 
 [[files]]

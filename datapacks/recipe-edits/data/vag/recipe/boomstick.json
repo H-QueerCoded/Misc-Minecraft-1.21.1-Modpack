@@ -1,0 +1,32 @@
+{
+  "key": {
+    "b": {
+      "item": "immersiveengineering:gunpart_barrel"
+    },
+    "d": {
+      "item": "minecraft:diamond_block"
+    },
+    "h": {
+      "item": "immersiveengineering:gunpart_hammer"
+    },
+    "T": {
+      "item": "minecraft:tripwire_hook"
+    },
+    "w": {
+      "tag": "minecraft:planks"
+    },
+    "n": {
+      "item": "immersiveengineering:stick_netherite"
+    }
+  },
+  "pattern": [
+    "bdh",
+    "nTw"
+  ],
+  "result": {
+    "id": "vag:boomstick",
+    "count": 1
+  },
+  "category": "equipment",
+  "type": "minecraft:crafting_shaped"
+}

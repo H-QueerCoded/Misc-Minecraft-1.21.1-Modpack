@@ -1,0 +1,29 @@
+{
+  "key": {
+    "b": {
+      "item": "immersiveengineering:gunpart_barrel"
+    },
+    "d": {
+      "item": "immersiveengineering:gunpart_drum"
+    },
+    "h": {
+      "item": "immersiveengineering:gunpart_hammer"
+    },
+    "T": {
+      "item": "minecraft:tripwire_hook"
+    },
+    "w": {
+      "tag": "minecraft:planks"
+    }
+  },
+  "pattern": [
+    "bdh",
+    " Tw"
+  ],
+  "result": {
+    "id": "vag:handcannon",
+    "count": 1
+  },
+  "category": "equipment",
+  "type": "minecraft:crafting_shaped"
+}

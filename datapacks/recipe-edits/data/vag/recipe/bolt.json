@@ -1,0 +1,24 @@
+{
+  "key": {
+    "#": {
+      "tag": "c:nuggets/lead"
+    },
+    "c": {
+      "item": "immersiveengineering:empty_casing"
+    },
+    "G": {
+      "item": "minecraft:gunpowder"
+    }
+  },
+  "pattern": [
+    " # ",
+    "cGc",
+    "c c"
+  ],
+  "result": {
+    "id": "vag:bolt",
+    "count": 4
+  },
+  "category": "equipment",
+  "type": "minecraft:crafting_shaped"
+}

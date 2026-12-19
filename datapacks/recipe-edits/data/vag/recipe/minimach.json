@@ -1,0 +1,29 @@
+{
+  "key": {
+    "b": {
+      "item": "immersiveengineering:gunpart_barrel"
+    },
+    "d": {
+      "item": "immersiveengineering:light_engineering"
+    },
+    "h": {
+      "item": "minecraft:tripwire_hook"
+    },
+    "T": {
+      "item": "immersiveengineering:toolupgrade_revolver_magazine"
+    },
+    "w": {
+      "tag": "minecraft:planks"
+    }
+  },
+  "pattern": [
+    "bdw",
+    " Th"
+  ],
+  "result": {
+    "id": "vag:minimach",
+    "count": 1
+  },
+  "category": "equipment",
+  "type": "minecraft:crafting_shaped"
+}
