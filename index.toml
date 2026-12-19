@@ -2036,6 +2036,11 @@ hash = "62960c4bdf7d3fc4a60b4959360342b7a3af5b7ac054091121b336b8716887ba"
 metafile = true
 
 [[files]]
+file = "mods/considerate-endermen.pw.toml"
+hash = "4d3e068a0b2ce8fce6c7219e6430b10d7be1281d75ed89b9caaf0ede5da1dd3c"
+metafile = true
+
+[[files]]
 file = "mods/contraption-lights-compat.pw.toml"
 hash = "23a786fbdd15b66cc8eb1c9f482c825dddc85d504b3008ff7ce916c9c00785f1"
 metafile = true

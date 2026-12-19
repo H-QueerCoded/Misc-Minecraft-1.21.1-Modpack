@@ -1,0 +1,13 @@
+name = "Considerate endermen"
+filename = "considerate_endermen--nf1.21.1--1.01.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/kR2jELXz/versions/bfIukGWw/considerate_endermen--nf1.21.1--1.01.jar"
+hash-format = "sha512"
+hash = "1c4b34649323a02c9d9dd6308f8158b9d77f4e0730f8256359f283d71c104736755c3ca9917a82fc154c8568bd70afc0c5c5f19b0db2b4de13df9524db962acf"
+
+[update]
+[update.modrinth]
+mod-id = "kR2jELXz"
+version = "bfIukGWw"
