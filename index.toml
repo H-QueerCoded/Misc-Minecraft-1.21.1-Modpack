@@ -2528,6 +2528,11 @@ hash = "15315946f77f959d5e0162eb850d6109e3e0c7fee7f4d0b93c198ea22e6596a1"
 metafile = true
 
 [[files]]
+file = "mods/engineered-computation.pw.toml"
+hash = "8e4a6358a42f39d1173c82122d263ed260747e665a4e670fc6cf7c08e4f74a96"
+metafile = true
+
+[[files]]
 file = "mods/entity-model-features.pw.toml"
 hash = "adcd983ec0c4db18922364042bc96ba9db4d2b69abdf2f46b069be775a09ee22"
 metafile = true
