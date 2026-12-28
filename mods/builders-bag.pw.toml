@@ -1,0 +1,13 @@
+name = "Builder's Bag"
+filename = "buildersbag-neoforge-1.21.1-2.0.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/fuBSgNjt/versions/VKZ2gaHA/buildersbag-neoforge-1.21.1-2.0.0.jar"
+hash-format = "sha512"
+hash = "6c19c4c54e538067b9fe62a11eae13440a190d9138bff2a6ad820539f4bb9f2454bf037ab5c1eb46c9444254d9fd3ce935072751b2f63077e1f8c3684b3a7e26"
+
+[update]
+[update.modrinth]
+mod-id = "fuBSgNjt"
+version = "VKZ2gaHA"
