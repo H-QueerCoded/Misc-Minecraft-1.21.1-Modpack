@@ -1,10 +1,6 @@
 hash-format = "sha256"
 
 [[files]]
-file = "config/MouseTweaks.cfg"
-hash = "4069ce1a439d8c37453c1b1e9f2037e0942674c7e48723a39b37eab245792ad4"
-
-[[files]]
 file = "config/accessories.json5"
 hash = "79cf562748d43fe12a0c398282d205be42f075fb8c7ed8c83e3f5654c71a5c47"
 
@@ -89,10 +85,6 @@ file = "config/armored dungeons/piglin_warrior_castes-common.toml"
 hash = "6985c3843176e0cf78707bf3357581d93febffe2abf8bc9d94af0fb4162ed36e"
 
 [[files]]
-file = "config/bathymetry.json5"
-hash = "dbc79d95f1237de95b0eb1c0d32c993bd6d766d20e967a0992d1f3c7de6427ea"
-
-[[files]]
 file = "config/bedrockoid-config.toml"
 hash = "6cf4617296b254a76e84d533ff4f922f8ee48669f351fafcff5eab8821622c2d"
 
@@ -157,16 +149,8 @@ file = "config/betterwitchhuts-neoforge-1_21.toml"
 hash = "b78cccad5e036fc43fcf0fc3f17da81b993c3985cbff54dad2053f6ebe007de5"
 
 [[files]]
-file = "config/biomemusic.json"
-hash = "a18d11bc9ed4996c86b1e6b461367312375ab14d8e3fb4709405c9d457d7737c"
-
-[[files]]
 file = "config/caverns_and_chasms-common.toml"
 hash = "f79e28634724928e843834a0b82153651c4a790088b9ce4c9f82e3142f4ca165"
-
-[[files]]
-file = "config/chickensshed.json"
-hash = "892908fc9a7cb390cb7937574cb3ef31bdf405988f552bac75bbbcbdccbda7fe"
 
 [[files]]
 file = "config/clutter/clutterbestiary_config.json"
@@ -177,20 +161,8 @@ file = "config/copperagebackport.json"
 hash = "f71a73454fe686b435acf2028e5490de884980a13c7a298df38231c9e94b9998"
 
 [[files]]
-file = "config/corn_delight-common.toml"
-hash = "fe6b577161d585acdd2650ce9b475e2ae2ff93fa0af13e322d019512eaea6125"
-
-[[files]]
-file = "config/craftingtweaks-common.toml"
-hash = "f8e26cfe44eb0e6d4d084b9a2af90f5028da034becee64b6ddfd50cdfd5c7fe1"
-
-[[files]]
 file = "config/craftingtweaks/grids/ie.json"
 hash = "19f314d04fe55f3b70762ea616f0b19e484ae5fe27c8e0152932008ab57f3dfe"
-
-[[files]]
-file = "config/create-client.toml"
-hash = "54cd5a6bab217376beed66ab2ed161fb39b9d3a463253b5717f7ecd92d18871f"
 
 [[files]]
 file = "config/create-server.toml"
@@ -313,10 +285,6 @@ file = "config/icys-better-horses.json"
 hash = "46ebd943313eee9020852c1284de4d5d293123022254070fbc947cd6731f982c"
 
 [[files]]
-file = "config/immediatelyfast.json"
-hash = "a6c9d147a51c9e432c5c74c00285cfc5ba8b6fa4a0c6686051a7168b158d0d7a"
-
-[[files]]
 file = "config/immersiveengineering-server.toml"
 hash = "bd83b0edee7f0fe4d415446992d7580eef3ccf9ecc5c64435db89d806f7a8c72"
 
@@ -357,24 +325,12 @@ file = "config/jade/hide-entities.json"
 hash = "3741bb54a4535fb5a00fb0ee1f4386f3dd17834aebdf9e89c21fcd3307109709"
 
 [[files]]
-file = "config/jade/jade.json"
-hash = "f70bfe5665de7c58d1f55ff824d4ffdb429b33c32c345361e2c68ec2fff2211b"
-
-[[files]]
 file = "config/jade/plugins.json"
-hash = "7d4085dcd65f337f1e23dd6d6c9352e10f0a71d548941659534ca43cdf00e5d1"
-
-[[files]]
-file = "config/jade/sort-order.json"
-hash = "05311413ae370d9fe6b2b4c9cfe11c4934a1cad2a7e30842d72849b0ea81e7db"
+hash = "dd98ea9b0dd4b5addf3c523d1d4f5bf493e9f7135c679f28966620cd8f398c42"
 
 [[files]]
 file = "config/kiwi-client.yaml"
 hash = "2e09e0647db0cadeedc3cb9080824f36ef205fd7504a8d5e032db309c1398891"
-
-[[files]]
-file = "config/lambdynlights.toml"
-hash = "f5594f107cc37a50cd83d7371d3fb417366e50a2827e20ab0635a4676c924c18"
 
 [[files]]
 file = "config/leavesbegone-server.toml"
@@ -407,10 +363,6 @@ hash = "d9abd2849c3a0e83d79adb19ee34ad716e5408e7394c93c576aaab4397152465"
 [[files]]
 file = "config/modularbees-common.toml"
 hash = "e727fda5090617e459dd0275fbc56492f67f224d60df9dad4cff0e4a81d5cd3b"
-
-[[files]]
-file = "config/modulation.json"
-hash = "8642fd83d4c24f1f8bf973fd42d25d5fa5ec6ebf8a03166a814a371ff59367de"
 
 [[files]]
 file = "config/moonlight-common.toml"
@@ -461,32 +413,12 @@ file = "config/notenoughanimations.json"
 hash = "f72dc2bce12a55066bd33e50c47b1ad33b1bdda65778cb5653d876e1fec3694d"
 
 [[files]]
-file = "config/obe.json"
-hash = "3fa3bee2c76823ed818977ebdf1de737a39184258b237f059798acee38c5c791"
-
-[[files]]
 file = "config/oritech-common.toml"
 hash = "02ada02406f1719564dd96ddb6e7afafe41d0ec498b71bc1c3d18b31c14461fc"
 
 [[files]]
 file = "config/oritech-startup.toml"
 hash = "eb5b17c2b17acc99383268c8a74a8c2601bd94fcbf60b6583104ab9e53b2950a"
-
-[[files]]
-file = "config/overflowingbars-client.toml"
-hash = "4c6394514049138c01d93ba56d3acc393bb4e19cd8308928f6e98a508d392b4e"
-
-[[files]]
-file = "config/particular-common.toml"
-hash = "744a0cf56c99a5c9c1adbb83eb88a57cb994648c9f85f7faf4ec458676156f54"
-
-[[files]]
-file = "config/presencefootsteps/updater.json"
-hash = "1e7c61df09c105e1eeca8cf3dcbdfeb976700e9904bcb3983fc7791adb7fad2e"
-
-[[files]]
-file = "config/presencefootsteps/userconfig.json"
-hash = "fd0b587eff4ea89df91ef7eaeaebf3e45785359efee99e7015b8744f7c860832"
 
 [[files]]
 file = "config/productivebees-server.toml"
@@ -507,10 +439,6 @@ hash = "6eb82ddff4f940703b4c9a6d65ab226ccfefb92f108cd4d1c4b06faf10b0681c"
 [[files]]
 file = "config/rearm/config.toml"
 hash = "2907dbb6e9d7d9c094427e47f9ff3d731b2313d59a68fd5bf4415c6b69964bdb"
-
-[[files]]
-file = "config/reliable_advancements.json"
-hash = "8246147b9a38490fb34f4dc1e6ebe82b07d5bb49707294afcbe79e389a70eabd"
 
 [[files]]
 file = "config/reliable_backpacks.json"
@@ -545,224 +473,8 @@ file = "config/relics.yaml"
 hash = "3a06e656323ddfd8221469c3aebf0849e65638aa886d71ceb4cbf9e023b9787d"
 
 [[files]]
-file = "config/remi/remi.json"
-hash = "bf3a0e2f812ec2d345fce91897822075955f7a7a2e5cc3d9541f803a7f47d5dc"
-
-[[files]]
-file = "config/remi/stack_groups/bits_n_bobs/chairs.json"
-hash = "513556a5e3bd2c25f32a9b4ad3e8af9d18139e46b1d62fb7e317b6e3f58d33f3"
-
-[[files]]
-file = "config/remi/stack_groups/c/minecraft_block_bookshelves.json"
-hash = "91d9f56e96b416276e5186187816fb4de1be1494c51ad0f63dddb47b91129185"
-
-[[files]]
-file = "config/remi/stack_groups/c/minecraft_block_chests_wooden.json"
-hash = "d7d373773c8ef9a7634582abbdbc59cd853ac1b2135d58d732dc58633fc27c62"
-
-[[files]]
-file = "config/remi/stack_groups/c/minecraft_block_ladders.json"
-hash = "8402a4f4bc63f883f8a304a2d2f9a65acaabf5d32599f19ed7fdf7fc606eb6f6"
-
-[[files]]
-file = "config/remi/stack_groups/create/tracks.json"
-hash = "3558ef769ff38703576b97605a7d87ac93906411bb6e7f250db9aa0bcfc68f7c"
-
-[[files]]
-file = "config/remi/stack_groups/create_vibrant_vaults/basic_shipping_containers.json"
-hash = "bc1d076f1dd60335112f03c060bb830c0d5526995a8bf6a999dafcda74601fb0"
-
-[[files]]
-file = "config/remi/stack_groups/create_vibrant_vaults/colored_horizontal_basic_shipping_containers.json"
-hash = "72ed868dac6b69655db75d7c1f58feda45f21f001636cb96b9047550f556323f"
-
-[[files]]
-file = "config/remi/stack_groups/create_vibrant_vaults/colored_horizontal_item_vaults.json"
-hash = "cd5ee171718d08083c6663420bec7a410d1c0868a87e715a58f11dbcfccb4b21"
-
-[[files]]
-file = "config/remi/stack_groups/create_vibrant_vaults/colored_horizontal_shipping_containers.json"
-hash = "2fae53e9b0ec78635abe1359cf91468cf688575b4506db0dce7deb81674668ac"
-
-[[files]]
-file = "config/remi/stack_groups/create_vibrant_vaults/colored_vertical_basic_shipping_containers.json"
-hash = "2167dc8514719040828a750b24c0fde38c023084d09805ab0ccbd897d9c44d9c"
-
-[[files]]
-file = "config/remi/stack_groups/create_vibrant_vaults/colored_vertical_item_vaults.json"
-hash = "d5472fe0dd15df3f9e5d8ea346e91ef875bf10ae5987c8570c41a2e6700cd8af"
-
-[[files]]
-file = "config/remi/stack_groups/create_vibrant_vaults/colored_vertical_shipping_containers.json"
-hash = "8ad7607531e8507dd1f08f7cd9fdce98a0df1b8c0a1c57b4711802614757bdb3"
-
-[[files]]
-file = "config/remi/stack_groups/create_vibrant_vaults/minecraft_block_vibrant_frogports.json"
-hash = "afe4415e6c2b8a80a053f8ba4e47fe26e3a6e31da459d88d4de3b18409a3b33f"
-
-[[files]]
-file = "config/remi/stack_groups/create_vibrant_vaults/minecraft_block_vibrant_packagers.json"
-hash = "24f619f2d6325401724a0a1675707890a29ef00695be3bf2c9e71b3ee78c4ba5"
-
-[[files]]
-file = "config/remi/stack_groups/create_vibrant_vaults/minecraft_block_vibrant_redstone_requesters.json"
-hash = "060caa216ef8dd816d63b54f49db89a5e3facb1a6aaf203118d5f48273cb165d"
-
-[[files]]
-file = "config/remi/stack_groups/create_vibrant_vaults/minecraft_block_vibrant_stock_links.json"
-hash = "e99007e3dc56334d03e397d94fe11f29f26bc8688d55ad06b0ca2fb191de0041"
-
-[[files]]
-file = "config/remi/stack_groups/create_vibrant_vaults/shipping_containers.json"
-hash = "09e92b71b2720ba6f1e28ed1aebc341838d27aaa07d0887097ea74633da66ab3"
-
-[[files]]
-file = "config/remi/stack_groups/electroenergetics/dyed_electrical_panels.json"
-hash = "b7f63c4d7d48bbf9a46bf1fed6a88cdaa6160e3bf8016f7ca96eef610ea81e2e"
-
-[[files]]
-file = "config/remi/stack_groups/electroenergetics/electric_motors.json"
-hash = "d17110894a7bf34b096fc82ad8d7bfc6d2fe36284404aa5679022cde47128330"
-
-[[files]]
-file = "config/remi/stack_groups/enderscape/rubble_shields.json"
-hash = "df36182687cd315d265c5ad2f345c8a3e710c00851f8e0f8ee8388bbca32213b"
-
-[[files]]
-file = "config/remi/stack_groups/farmersdelight/cabinets_wooden.json"
-hash = "08950b6cfdfd4b1843c3f2802b7d8722d0c7256eea6f7148ef3e1439885d068c"
-
-[[files]]
-file = "config/remi/stack_groups/goety/brazier.json"
-hash = "ed0e7fd02bc1327d04f06e64c98c916d606ea56e025b0445f606acbd92ed3222"
-
-[[files]]
-file = "config/remi/stack_groups/goety/dark_altars.json"
-hash = "5bc7f46c9bd32b4e5ddf2968ced12e89566c8cd92f61a099b9b4b1e2d4280951"
-
-[[files]]
-file = "config/remi/stack_groups/goety/focuses.json"
-hash = "97f1cd6687b92fccb91dcae61fa75993876b656271da5b0b204a9a4fb3901495"
-
-[[files]]
-file = "config/remi/stack_groups/goety/pedestals.json"
-hash = "d1203d148f5e01c6ef03bd497694f666deba5e81762ef03f9eea6a2c0f1c6824"
-
-[[files]]
-file = "config/remi/stack_groups/goety/plinths.json"
-hash = "d15233570bb5713938433d22492f6b29effaa0ea068adf84341b89f28c0ae7dc"
-
-[[files]]
-file = "config/remi/stack_groups/goety/plushie.json"
-hash = "efd4ffb86e42a207c66e43980c9f495d9a587aa929433f89362e251f0f5b6033"
-
-[[files]]
-file = "config/remi/stack_groups/goety/sarcophagus.json"
-hash = "0bf95aa087b17fe9dc1239a1fe3de3cd149f1228beaa6599ddc4e00ea3b8714e"
-
-[[files]]
-file = "config/remi/stack_groups/goety/stone_throne.json"
-hash = "4748bc726539af1b6e0e13e17b830fd015c7fd6bae9e2ed9099198b4b75ecf32"
-
-[[files]]
-file = "config/remi/stack_groups/just_blahaj/haj.json"
-hash = "e5da5c94d981644d7b1a6cc251039694ac6578026f5727d4d4b88acbdb5ba38c"
-
-[[files]]
-file = "config/remi/stack_groups/minecraft/minecraft_block_copper_chests.json"
-hash = "efbb832e6933ffb645a651fb926bd8dbee0a71237aada39724179917ce08bfcd"
-
-[[files]]
-file = "config/remi/stack_groups/minecraft/minecraft_block_fence_gates.json"
-hash = "9d9d8ee0b5388a9a853464c83c0b729b8d831c74887536a29e392a4aba4002eb"
-
-[[files]]
-file = "config/remi/stack_groups/minecraft/minecraft_block_wooden_shelves.json"
-hash = "f5c812aaf06dd3c2c567aa8576a9d6a6d739f592f52ccc8cea55b6af9b62fc48"
-
-[[files]]
-file = "config/remi/stack_groups/muft/pocket_jukeboxes.json"
-hash = "0920e2ee31d922561cf14fba42c70476e9c8adecc6a308e5c477ee920fab73c1"
-
-[[files]]
-file = "config/remi/stack_groups/natures_spirit/chalk.json"
-hash = "1c26ddd6353f27c717380357283a343fa99aa851b19b6b8c2986adcd45263740"
-
-[[files]]
-file = "config/remi/stack_groups/natures_spirit/kaolin.json"
-hash = "540ed557b3ebcf66d5fb3f109c0a68d56168671c6e9d3e2948e167bfae03e745"
-
-[[files]]
-file = "config/remi/stack_groups/natures_spirit/kaolin_brick_slabs.json"
-hash = "2d561d2ffc5f405c4b5943762a8a4b2c49b16685cb4059c30ba3ea7cb2d03c1c"
-
-[[files]]
-file = "config/remi/stack_groups/natures_spirit/kaolin_bricks.json"
-hash = "083e9c1a483cd9555e0a4a345c8acc6a174a81969bacb72568242429bd75e6da"
-
-[[files]]
-file = "config/remi/stack_groups/productivebees/advanced_beehives.json"
-hash = "bdabff1f2cd40ed3334f3e1ab2622a388a2c35c7795a881d8f6791bc1ad4ecda"
-
-[[files]]
-file = "config/remi/stack_groups/productivebees/expansion_boxes.json"
-hash = "5659ce57582e804930908e7fd202cffb73bc18ad2b105e231dd2ba00241d1cee"
-
-[[files]]
-file = "config/remi/stack_groups/quark/minecraft_block_hedges.json"
-hash = "9a8e581df37101f1a228cb994a8c71256fb16f85a23f28fa86dbae11f1a4f178"
-
-[[files]]
-file = "config/remi/stack_groups/quark/posts.json"
-hash = "1e3690ede1e5f1406adcacecdd0f9e04667d98e16793f7c98bb955b8a084487a"
-
-[[files]]
-file = "config/remi/stack_groups/quark/shards.json"
-hash = "dd9bcddfdf3393d0a1d2cf420528b71417faa3d49e017e2388d31310aa62c022"
-
-[[files]]
-file = "config/remi/stack_groups/theurgy/alchemical_niters.json"
-hash = "fbb5c859358092ca7717c44bbef427dc74672089f905c552697e464a1c195366"
-
-[[files]]
-file = "config/remi/stack_groups/theurgy/alchemical_sulfurs_animals.json"
-hash = "68cdc620f1171054216e4a10657402a1b604d166515b269c2bd345e8cd44160f"
-
-[[files]]
-file = "config/remi/stack_groups/theurgy/alchemical_sulfurs_crops.json"
-hash = "a6bffcd2a39f2dcfc5ad1a64f71a51d00b7ca117e9ee0ed953b1b2bbb32ccbb3"
-
-[[files]]
-file = "config/remi/stack_groups/theurgy/alchemical_sulfurs_earthen_matters.json"
-hash = "ba63d67e3befb02308e7acd16ca1e2e8b4d2f287130eda1e9adf26e2d3001990"
-
-[[files]]
-file = "config/remi/stack_groups/theurgy/alchemical_sulfurs_gems.json"
-hash = "3a6783bbb53e86ef5244201ebbefd75ea6c19c46bac236f587b34ad9fa1aeb17"
-
-[[files]]
-file = "config/remi/stack_groups/theurgy/alchemical_sulfurs_logs.json"
-hash = "5408c76dcf903f55cd3ecc878de79cf8e35a0da40f3ebc987fd8c05a9d373d4d"
-
-[[files]]
-file = "config/remi/stack_groups/theurgy/alchemical_sulfurs_metals.json"
-hash = "5588ce9a0c8b6e079180e4cb7897217e471a50cf7c23bf7614690f9be4648c8c"
-
-[[files]]
-file = "config/remi/stack_groups/theurgy/alchemical_sulfurs_mobs.json"
-hash = "88795d1ff837abb473f52db485b22616ebb577ce69cd4f9fcb2ca1ea973fad92"
-
-[[files]]
-file = "config/remi/stack_groups/theurgy/alchemical_sulfurs_other_minerals.json"
-hash = "5881f8206621cb7ba4627c3df9210bc4c0bb0416a119e4c174ec50c8518ba71d"
-
-[[files]]
 file = "config/resourcepackoverrides.json"
 hash = "4b3d97eb99de50d48ae1e01eb49b87072289a8e91c441f6ee3658c112cd007b2"
-
-[[files]]
-file = "config/retrorama.json"
-hash = "86481a8f53de0971ec04b416b33ba0064952339f3d931452865cf07acdb0e869"
 
 [[files]]
 file = "config/sawmill-common.toml"
@@ -833,10 +545,6 @@ file = "config/theurgy-server.toml"
 hash = "0601a34ae33546d6417e0ab6a6e52be00138e0a5596dcef8d8e8d09fb4cd24e4"
 
 [[files]]
-file = "config/toastcontrol-client.toml"
-hash = "3a46e561f00240d1dd7c74f4efcea3c4f6dad0b81d863d6fef9b329c0f9d3fd1"
-
-[[files]]
 file = "config/transition.json"
 hash = "60420a41571a4658b91babfa2b47d6fefb7c1766eeea969f51ff98ab34c2431c"
 
@@ -861,10 +569,6 @@ file = "config/visiting-villagers-common.toml"
 hash = "abd0b98bb49a813d6ea749643ada913e69899969172c074c0c2aac16b207e917"
 
 [[files]]
-file = "config/waterdripsound.json"
-hash = "6c19f3678260f19ee94795be0ccf28ec0f1a9c9aa5cb6dc07090d99f2505c71c"
-
-[[files]]
 file = "config/windswept-common.toml"
 hash = "0cbcb619e283317d79134886b2b5cf73bb165a3b13ee328ae4461ddcfd61c02a"
 
@@ -875,6 +579,294 @@ hash = "686c2d9cf08cb7cdea6121306d63fa3cea54048adbe4f710a20073b54c218ecd"
 [[files]]
 file = "config/witherreincarnated/common.toml"
 hash = "7a7d8a05baff160c978e50e235b5a2d634ed16ee837d859834364b8ec775ebdb"
+
+[[files]]
+file = "config/yosbr/config/MouseTweaks.cfg"
+hash = "4069ce1a439d8c37453c1b1e9f2037e0942674c7e48723a39b37eab245792ad4"
+
+[[files]]
+file = "config/yosbr/config/bathymetry.json5"
+hash = "dbc79d95f1237de95b0eb1c0d32c993bd6d766d20e967a0992d1f3c7de6427ea"
+
+[[files]]
+file = "config/yosbr/config/biomemusic.json"
+hash = "a18d11bc9ed4996c86b1e6b461367312375ab14d8e3fb4709405c9d457d7737c"
+
+[[files]]
+file = "config/yosbr/config/craftingtweaks-common.toml"
+hash = "f8e26cfe44eb0e6d4d084b9a2af90f5028da034becee64b6ddfd50cdfd5c7fe1"
+
+[[files]]
+file = "config/yosbr/config/create-client.toml"
+hash = "54cd5a6bab217376beed66ab2ed161fb39b9d3a463253b5717f7ecd92d18871f"
+
+[[files]]
+file = "config/yosbr/config/jade/immediatelyfast.json"
+hash = "a6c9d147a51c9e432c5c74c00285cfc5ba8b6fa4a0c6686051a7168b158d0d7a"
+
+[[files]]
+file = "config/yosbr/config/jade/jade.json"
+hash = "66bf110e8121595808844823400f947555fa60415efed2bf92b1c925689b72bd"
+
+[[files]]
+file = "config/yosbr/config/lambdynlights.toml"
+hash = "f5594f107cc37a50cd83d7371d3fb417366e50a2827e20ab0635a4676c924c18"
+
+[[files]]
+file = "config/yosbr/config/modulation.json"
+hash = "8642fd83d4c24f1f8bf973fd42d25d5fa5ec6ebf8a03166a814a371ff59367de"
+
+[[files]]
+file = "config/yosbr/config/obe.json"
+hash = "3fa3bee2c76823ed818977ebdf1de737a39184258b237f059798acee38c5c791"
+
+[[files]]
+file = "config/yosbr/config/overflowingbars-client.toml"
+hash = "4c6394514049138c01d93ba56d3acc393bb4e19cd8308928f6e98a508d392b4e"
+
+[[files]]
+file = "config/yosbr/config/presencefootsteps/updater.json"
+hash = "1e7c61df09c105e1eeca8cf3dcbdfeb976700e9904bcb3983fc7791adb7fad2e"
+
+[[files]]
+file = "config/yosbr/config/presencefootsteps/userconfig.json"
+hash = "fd0b587eff4ea89df91ef7eaeaebf3e45785359efee99e7015b8744f7c860832"
+
+[[files]]
+file = "config/yosbr/config/reliable_advancements.json"
+hash = "8246147b9a38490fb34f4dc1e6ebe82b07d5bb49707294afcbe79e389a70eabd"
+
+[[files]]
+file = "config/yosbr/config/remi/remi.json"
+hash = "bf3a0e2f812ec2d345fce91897822075955f7a7a2e5cc3d9541f803a7f47d5dc"
+
+[[files]]
+file = "config/yosbr/config/remi/stack_groups/bits_n_bobs/chairs.json"
+hash = "513556a5e3bd2c25f32a9b4ad3e8af9d18139e46b1d62fb7e317b6e3f58d33f3"
+
+[[files]]
+file = "config/yosbr/config/remi/stack_groups/c/minecraft_block_bookshelves.json"
+hash = "91d9f56e96b416276e5186187816fb4de1be1494c51ad0f63dddb47b91129185"
+
+[[files]]
+file = "config/yosbr/config/remi/stack_groups/c/minecraft_block_chests_wooden.json"
+hash = "d7d373773c8ef9a7634582abbdbc59cd853ac1b2135d58d732dc58633fc27c62"
+
+[[files]]
+file = "config/yosbr/config/remi/stack_groups/c/minecraft_block_ladders.json"
+hash = "8402a4f4bc63f883f8a304a2d2f9a65acaabf5d32599f19ed7fdf7fc606eb6f6"
+
+[[files]]
+file = "config/yosbr/config/remi/stack_groups/create/tracks.json"
+hash = "3558ef769ff38703576b97605a7d87ac93906411bb6e7f250db9aa0bcfc68f7c"
+
+[[files]]
+file = "config/yosbr/config/remi/stack_groups/create_vibrant_vaults/basic_shipping_containers.json"
+hash = "bc1d076f1dd60335112f03c060bb830c0d5526995a8bf6a999dafcda74601fb0"
+
+[[files]]
+file = "config/yosbr/config/remi/stack_groups/create_vibrant_vaults/colored_horizontal_basic_shipping_containers.json"
+hash = "72ed868dac6b69655db75d7c1f58feda45f21f001636cb96b9047550f556323f"
+
+[[files]]
+file = "config/yosbr/config/remi/stack_groups/create_vibrant_vaults/colored_horizontal_item_vaults.json"
+hash = "cd5ee171718d08083c6663420bec7a410d1c0868a87e715a58f11dbcfccb4b21"
+
+[[files]]
+file = "config/yosbr/config/remi/stack_groups/create_vibrant_vaults/colored_horizontal_shipping_containers.json"
+hash = "2fae53e9b0ec78635abe1359cf91468cf688575b4506db0dce7deb81674668ac"
+
+[[files]]
+file = "config/yosbr/config/remi/stack_groups/create_vibrant_vaults/colored_vertical_basic_shipping_containers.json"
+hash = "2167dc8514719040828a750b24c0fde38c023084d09805ab0ccbd897d9c44d9c"
+
+[[files]]
+file = "config/yosbr/config/remi/stack_groups/create_vibrant_vaults/colored_vertical_item_vaults.json"
+hash = "d5472fe0dd15df3f9e5d8ea346e91ef875bf10ae5987c8570c41a2e6700cd8af"
+
+[[files]]
+file = "config/yosbr/config/remi/stack_groups/create_vibrant_vaults/colored_vertical_shipping_containers.json"
+hash = "8ad7607531e8507dd1f08f7cd9fdce98a0df1b8c0a1c57b4711802614757bdb3"
+
+[[files]]
+file = "config/yosbr/config/remi/stack_groups/create_vibrant_vaults/minecraft_block_vibrant_frogports.json"
+hash = "afe4415e6c2b8a80a053f8ba4e47fe26e3a6e31da459d88d4de3b18409a3b33f"
+
+[[files]]
+file = "config/yosbr/config/remi/stack_groups/create_vibrant_vaults/minecraft_block_vibrant_packagers.json"
+hash = "24f619f2d6325401724a0a1675707890a29ef00695be3bf2c9e71b3ee78c4ba5"
+
+[[files]]
+file = "config/yosbr/config/remi/stack_groups/create_vibrant_vaults/minecraft_block_vibrant_redstone_requesters.json"
+hash = "060caa216ef8dd816d63b54f49db89a5e3facb1a6aaf203118d5f48273cb165d"
+
+[[files]]
+file = "config/yosbr/config/remi/stack_groups/create_vibrant_vaults/minecraft_block_vibrant_stock_links.json"
+hash = "e99007e3dc56334d03e397d94fe11f29f26bc8688d55ad06b0ca2fb191de0041"
+
+[[files]]
+file = "config/yosbr/config/remi/stack_groups/create_vibrant_vaults/shipping_containers.json"
+hash = "09e92b71b2720ba6f1e28ed1aebc341838d27aaa07d0887097ea74633da66ab3"
+
+[[files]]
+file = "config/yosbr/config/remi/stack_groups/electroenergetics/dyed_electrical_panels.json"
+hash = "b7f63c4d7d48bbf9a46bf1fed6a88cdaa6160e3bf8016f7ca96eef610ea81e2e"
+
+[[files]]
+file = "config/yosbr/config/remi/stack_groups/electroenergetics/electric_motors.json"
+hash = "d17110894a7bf34b096fc82ad8d7bfc6d2fe36284404aa5679022cde47128330"
+
+[[files]]
+file = "config/yosbr/config/remi/stack_groups/enderscape/rubble_shields.json"
+hash = "df36182687cd315d265c5ad2f345c8a3e710c00851f8e0f8ee8388bbca32213b"
+
+[[files]]
+file = "config/yosbr/config/remi/stack_groups/farmersdelight/cabinets_wooden.json"
+hash = "08950b6cfdfd4b1843c3f2802b7d8722d0c7256eea6f7148ef3e1439885d068c"
+
+[[files]]
+file = "config/yosbr/config/remi/stack_groups/goety/brazier.json"
+hash = "ed0e7fd02bc1327d04f06e64c98c916d606ea56e025b0445f606acbd92ed3222"
+
+[[files]]
+file = "config/yosbr/config/remi/stack_groups/goety/dark_altars.json"
+hash = "5bc7f46c9bd32b4e5ddf2968ced12e89566c8cd92f61a099b9b4b1e2d4280951"
+
+[[files]]
+file = "config/yosbr/config/remi/stack_groups/goety/focuses.json"
+hash = "97f1cd6687b92fccb91dcae61fa75993876b656271da5b0b204a9a4fb3901495"
+
+[[files]]
+file = "config/yosbr/config/remi/stack_groups/goety/pedestals.json"
+hash = "d1203d148f5e01c6ef03bd497694f666deba5e81762ef03f9eea6a2c0f1c6824"
+
+[[files]]
+file = "config/yosbr/config/remi/stack_groups/goety/plinths.json"
+hash = "d15233570bb5713938433d22492f6b29effaa0ea068adf84341b89f28c0ae7dc"
+
+[[files]]
+file = "config/yosbr/config/remi/stack_groups/goety/plushie.json"
+hash = "efd4ffb86e42a207c66e43980c9f495d9a587aa929433f89362e251f0f5b6033"
+
+[[files]]
+file = "config/yosbr/config/remi/stack_groups/goety/sarcophagus.json"
+hash = "0bf95aa087b17fe9dc1239a1fe3de3cd149f1228beaa6599ddc4e00ea3b8714e"
+
+[[files]]
+file = "config/yosbr/config/remi/stack_groups/goety/stone_throne.json"
+hash = "4748bc726539af1b6e0e13e17b830fd015c7fd6bae9e2ed9099198b4b75ecf32"
+
+[[files]]
+file = "config/yosbr/config/remi/stack_groups/just_blahaj/haj.json"
+hash = "e5da5c94d981644d7b1a6cc251039694ac6578026f5727d4d4b88acbdb5ba38c"
+
+[[files]]
+file = "config/yosbr/config/remi/stack_groups/minecraft/minecraft_block_copper_chests.json"
+hash = "efbb832e6933ffb645a651fb926bd8dbee0a71237aada39724179917ce08bfcd"
+
+[[files]]
+file = "config/yosbr/config/remi/stack_groups/minecraft/minecraft_block_fence_gates.json"
+hash = "9d9d8ee0b5388a9a853464c83c0b729b8d831c74887536a29e392a4aba4002eb"
+
+[[files]]
+file = "config/yosbr/config/remi/stack_groups/minecraft/minecraft_block_wooden_shelves.json"
+hash = "f5c812aaf06dd3c2c567aa8576a9d6a6d739f592f52ccc8cea55b6af9b62fc48"
+
+[[files]]
+file = "config/yosbr/config/remi/stack_groups/muft/pocket_jukeboxes.json"
+hash = "0920e2ee31d922561cf14fba42c70476e9c8adecc6a308e5c477ee920fab73c1"
+
+[[files]]
+file = "config/yosbr/config/remi/stack_groups/natures_spirit/chalk.json"
+hash = "1c26ddd6353f27c717380357283a343fa99aa851b19b6b8c2986adcd45263740"
+
+[[files]]
+file = "config/yosbr/config/remi/stack_groups/natures_spirit/kaolin.json"
+hash = "540ed557b3ebcf66d5fb3f109c0a68d56168671c6e9d3e2948e167bfae03e745"
+
+[[files]]
+file = "config/yosbr/config/remi/stack_groups/natures_spirit/kaolin_brick_slabs.json"
+hash = "2d561d2ffc5f405c4b5943762a8a4b2c49b16685cb4059c30ba3ea7cb2d03c1c"
+
+[[files]]
+file = "config/yosbr/config/remi/stack_groups/natures_spirit/kaolin_bricks.json"
+hash = "083e9c1a483cd9555e0a4a345c8acc6a174a81969bacb72568242429bd75e6da"
+
+[[files]]
+file = "config/yosbr/config/remi/stack_groups/productivebees/advanced_beehives.json"
+hash = "bdabff1f2cd40ed3334f3e1ab2622a388a2c35c7795a881d8f6791bc1ad4ecda"
+
+[[files]]
+file = "config/yosbr/config/remi/stack_groups/productivebees/expansion_boxes.json"
+hash = "5659ce57582e804930908e7fd202cffb73bc18ad2b105e231dd2ba00241d1cee"
+
+[[files]]
+file = "config/yosbr/config/remi/stack_groups/quark/minecraft_block_hedges.json"
+hash = "9a8e581df37101f1a228cb994a8c71256fb16f85a23f28fa86dbae11f1a4f178"
+
+[[files]]
+file = "config/yosbr/config/remi/stack_groups/quark/posts.json"
+hash = "1e3690ede1e5f1406adcacecdd0f9e04667d98e16793f7c98bb955b8a084487a"
+
+[[files]]
+file = "config/yosbr/config/remi/stack_groups/quark/shards.json"
+hash = "dd9bcddfdf3393d0a1d2cf420528b71417faa3d49e017e2388d31310aa62c022"
+
+[[files]]
+file = "config/yosbr/config/remi/stack_groups/theurgy/alchemical_niters.json"
+hash = "fbb5c859358092ca7717c44bbef427dc74672089f905c552697e464a1c195366"
+
+[[files]]
+file = "config/yosbr/config/remi/stack_groups/theurgy/alchemical_sulfurs_animals.json"
+hash = "68cdc620f1171054216e4a10657402a1b604d166515b269c2bd345e8cd44160f"
+
+[[files]]
+file = "config/yosbr/config/remi/stack_groups/theurgy/alchemical_sulfurs_crops.json"
+hash = "a6bffcd2a39f2dcfc5ad1a64f71a51d00b7ca117e9ee0ed953b1b2bbb32ccbb3"
+
+[[files]]
+file = "config/yosbr/config/remi/stack_groups/theurgy/alchemical_sulfurs_earthen_matters.json"
+hash = "ba63d67e3befb02308e7acd16ca1e2e8b4d2f287130eda1e9adf26e2d3001990"
+
+[[files]]
+file = "config/yosbr/config/remi/stack_groups/theurgy/alchemical_sulfurs_gems.json"
+hash = "3a6783bbb53e86ef5244201ebbefd75ea6c19c46bac236f587b34ad9fa1aeb17"
+
+[[files]]
+file = "config/yosbr/config/remi/stack_groups/theurgy/alchemical_sulfurs_logs.json"
+hash = "5408c76dcf903f55cd3ecc878de79cf8e35a0da40f3ebc987fd8c05a9d373d4d"
+
+[[files]]
+file = "config/yosbr/config/remi/stack_groups/theurgy/alchemical_sulfurs_metals.json"
+hash = "5588ce9a0c8b6e079180e4cb7897217e471a50cf7c23bf7614690f9be4648c8c"
+
+[[files]]
+file = "config/yosbr/config/remi/stack_groups/theurgy/alchemical_sulfurs_mobs.json"
+hash = "88795d1ff837abb473f52db485b22616ebb577ce69cd4f9fcb2ca1ea973fad92"
+
+[[files]]
+file = "config/yosbr/config/remi/stack_groups/theurgy/alchemical_sulfurs_other_minerals.json"
+hash = "5881f8206621cb7ba4627c3df9210bc4c0bb0416a119e4c174ec50c8518ba71d"
+
+[[files]]
+file = "config/yosbr/config/retrorama.json"
+hash = "86481a8f53de0971ec04b416b33ba0064952339f3d931452865cf07acdb0e869"
+
+[[files]]
+file = "config/yosbr/config/toastcontrol-client.toml"
+hash = "3a46e561f00240d1dd7c74f4efcea3c4f6dad0b81d863d6fef9b329c0f9d3fd1"
+
+[[files]]
+file = "config/yosbr/config/waterdripsound.json"
+hash = "6c19f3678260f19ee94795be0ccf28ec0f1a9c9aa5cb6dc07090d99f2505c71c"
+
+[[files]]
+file = "config/yosbr/polytone_options.json"
+hash = "356a023f64290ae87a05a841a122edb0e1a34b237821ee5c437938297b18b79b"
+
+[[files]]
+file = "config/yosbr/polytone_popup.json"
+hash = "a2c9683a38f6ea0e4b5de3ae716a4cd765d1fe222899fbbc5728c19116469a97"
 
 [[files]]
 file = "config/zeta-common.toml"
@@ -3616,6 +3608,11 @@ hash = "539f362e9e192cf3b2813e0dfdfc51a5e6814129c6e82a9733842529beea6242"
 metafile = true
 
 [[files]]
+file = "mods/yosbr-neo.pw.toml"
+hash = "f093cf9ea51450d9e691d1826517179c014fe94b216a519a9c36c1984859afdc"
+metafile = true
+
+[[files]]
 file = "mods/yungs-api.pw.toml"
 hash = "dde31f05114c72cb2f58e522417487730b872e456f77fdd02c032c9235791f6c"
 metafile = true
@@ -3649,10 +3646,6 @@ metafile = true
 file = "mods/zfastnoise.pw.toml"
 hash = "b24c213b8727e80ca559670e97971c735c4dc4be1d1a4bd637c41450e7654c1e"
 metafile = true
-
-[[files]]
-file = "polytone_options.json"
-hash = "356a023f64290ae87a05a841a122edb0e1a34b237821ee5c437938297b18b79b"
 
 [[files]]
 file = "resourcepacks/bare-bones-boss-bars.pw.toml"
