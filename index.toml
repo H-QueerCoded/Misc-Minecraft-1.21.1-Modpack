@@ -2191,11 +2191,6 @@ hash = "36debf7653e95a855b4fedacc19027cf2e01960fc0b6d55ef2ffbffbcb455690"
 metafile = true
 
 [[files]]
-file = "mods/customizable-elytra.pw.toml"
-hash = "fb495270ef1ca9dbbb53b84d4d7306cef03a6334402a9b85a3f72ae4477f7bd6"
-metafile = true
-
-[[files]]
 file = "mods/cut-through.pw.toml"
 hash = "4c16ee75d3b04443e96d854eec79344293963e9f4beaaf8e7215023e8ef53b88"
 metafile = true
@@ -2388,6 +2383,16 @@ metafile = true
 [[files]]
 file = "mods/fish-no-stuck.pw.toml"
 hash = "3556c76efbbefffde5e4f7cc32e19e0d3d85576920e7e76eb951ecf22023b077"
+metafile = true
+
+[[files]]
+file = "mods/fishing-real-extra-compatibility.pw.toml"
+hash = "eea89bf33b21fe1e312213bd68cf174405ee43c2ebe490725ea02221d9f7544d"
+metafile = true
+
+[[files]]
+file = "mods/fishing-real.pw.toml"
+hash = "c1e4014b420a33cf7fb761c45b89b44ede1895cb564f9bf4ca9a219311e5dcd2"
 metafile = true
 
 [[files]]
