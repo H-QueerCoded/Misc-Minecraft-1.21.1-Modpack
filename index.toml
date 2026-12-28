@@ -3176,11 +3176,6 @@ hash = "c99c5bac469e8d6ece5aae80f08635e3bbb8367f0c586b6288573c725faefe69"
 metafile = true
 
 [[files]]
-file = "mods/pride-moths.pw.toml"
-hash = "9725b2ea073ef1a7a65260ac35393abb020596140382ce7a05eecc8ab8869a00"
-metafile = true
-
-[[files]]
 file = "mods/pro-placer.pw.toml"
 hash = "7fc653d77e2f6f083f95a1dc0b89645498684e9c721b6aad27d60b1ecafc870e"
 metafile = true
