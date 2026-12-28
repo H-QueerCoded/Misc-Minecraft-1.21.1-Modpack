@@ -258,7 +258,7 @@ hash = "dc0aadfc6e629d2044081da3f8aedc4785efd23cbd78da1dc26cc90183c96fc2"
 
 [[files]]
 file = "config/everycomp-entries.toml"
-hash = "f6b770b86fcf2f9c60debebe5fde95b589593ebcbaad8ab3bb26589f46189e1a"
+hash = "08d48c071790e6e8ea655963ba2ce666f03d7a00be264ed7953d062636ee6b90"
 
 [[files]]
 file = "config/experience_obliterator.json"
@@ -647,10 +647,6 @@ hash = "159406be0151e15909b6d0b3b8a59cc13b25465b8001e6fba920f5d1f843b667"
 [[files]]
 file = "config/vanilladelight-common.toml"
 hash = "8cea99653020bb4cdd12b86b3eb2a7933a2d6377f69660bb5f797a1b304dbafb"
-
-[[files]]
-file = "config/vinery-common.toml"
-hash = "091d18a1e5b7d18b5725ce960c8bd9ab16d1e0f28909f115c04cdceebd395bd9"
 
 [[files]]
 file = "config/visiting-villagers-common.toml"
@@ -1852,11 +1848,6 @@ hash = "01582be6063d52fe699360fc548a4d823f6e8a7e7acda3571de6c9c060ec34f7"
 metafile = true
 
 [[files]]
-file = "mods/apple-wood-rebarked.pw.toml"
-hash = "f2252ae061e4dc9d8f9fda760b968af6134b132810639fe990c2e8b7e6a93884"
-metafile = true
-
-[[files]]
 file = "mods/applied-delight.pw.toml"
 hash = "45e0a91d0c573e2f4c3c523d33991f4d547e8d54e34be1521f68a0a2516e4219"
 metafile = true
@@ -2659,11 +2650,6 @@ metafile = true
 [[files]]
 file = "mods/lets-do-furniture.pw.toml"
 hash = "d59e92a3c0ffd24f5f9fcc6a7e3ebae18f7f9565173e56a27ed9ecd836206969"
-metafile = true
-
-[[files]]
-file = "mods/lets-do-vinery.pw.toml"
-hash = "9ea5eb69af8278115237331a30c9692f338c614d4f09479581fc4eaf28312150"
 metafile = true
 
 [[files]]

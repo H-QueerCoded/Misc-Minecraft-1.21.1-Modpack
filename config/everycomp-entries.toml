@@ -183,7 +183,7 @@
 			red_chalk = false
 			orange_chalk = false
 			yellow_chalk = false
-			lime_chalk = true
+			lime_chalk = false
 			green_chalk = false
 			cyan_chalk = false
 			light_blue_chalk = false
