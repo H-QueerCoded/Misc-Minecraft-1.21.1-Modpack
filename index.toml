@@ -2711,6 +2711,11 @@ hash = "919258f3056faaf25a0da458f53e7bf886933068eada285ab93ed7b1cd61e305"
 metafile = true
 
 [[files]]
+file = "mods/hi-fi.pw.toml"
+hash = "853c7082fe7850c50042db2ac7d03a34873dc43ff6b68bb0036ef30821006ce5"
+metafile = true
+
+[[files]]
 file = "mods/hrtffix.pw.toml"
 hash = "2b740943099ef1c80504c5cdba39d5f9554c811e62e5e9e43b6754cec7291869"
 metafile = true
