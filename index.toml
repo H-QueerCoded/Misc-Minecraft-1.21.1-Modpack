@@ -3441,6 +3441,11 @@ hash = "45c8a115d9458f8b7564f9f24aaf9d9e49b94e25366591b72de583da917b6aea"
 metafile = true
 
 [[files]]
+file = "mods/tax-free-levels.pw.toml"
+hash = "d37048f25ea3674136572a1445427b34294345b144ebb7cf90602be2c940661b"
+metafile = true
+
+[[files]]
 file = "mods/the-afterdark.pw.toml"
 hash = "79c500952f474fcba455c37f9ec62f4ed2f8222de607c8269c0fef50f4b54ad6"
 metafile = true
