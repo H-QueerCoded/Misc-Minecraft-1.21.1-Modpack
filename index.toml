@@ -2898,6 +2898,11 @@ hash = "2b3be51fe78d9f8e160e890a738464db3b51653f13bc9efa0f0fe7afe76c2750"
 metafile = true
 
 [[files]]
+file = "mods/lmft.pw.toml"
+hash = "35725a7bee95c5f0df1eeccd3ed406036c35fae26a7d7864fae1127a85957fdb"
+metafile = true
+
+[[files]]
 file = "mods/luckyowls-wardrobe.pw.toml"
 hash = "29df77bca784d60746347ada9cfb891a61fbdbf77c58867e3277057cbe5c218b"
 metafile = true
