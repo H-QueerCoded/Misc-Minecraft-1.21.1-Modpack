@@ -44,12 +44,6 @@
 			mahogany = true
 			saxaul = true
 
-		[types.wood_type.caverns_and_chasms]
-			azalea = true
-
-		[types.wood_type.createdieselgenerators]
-			chip_wood = false
-
 		[types.leaves_type.windswept]
 			holly = true
 			chestnut = true
@@ -195,12 +189,6 @@
 			chert = true
 			kaolin = false
 
-		[types.stone_type.caverns_and_chasms]
-			sugilite = true
-			cylindrite = true
-			cassiterite = true
-			rhyolite = true
-
 		[types.cake.vanilladelight]
 			carrot_cake = true
 			honey_cake = true
@@ -233,16 +221,9 @@
 			magenta_paper_lantern = true
 			pink_paper_lantern = true
 
-		[types.lantern.caverns_and_chasms]
-			cupric_lantern = true
-			copper_lantern = true
-			exposed_copper_lantern = true
-			weathered_copper_lantern = true
-			oxidized_copper_lantern = true
-			waxed_copper_lantern = true
-			waxed_exposed_copper_lantern = true
-			waxed_weathered_copper_lantern = true
-			waxed_oxidized_copper_lantern = true
+		[types.lantern.legionary]
+			golden_lantern = true
+			golden_soul_lantern = true
 
 		[entries.wood_type.farmersdelight]
 			cabinet = true
@@ -261,18 +242,18 @@
 		[entries.wood_type.modestmasonry]
 			pillar = true
 			carved_planks = true
-			carved_plank_slab = true
+			carved_plank_slab = false
 			boards = true
-			tile_wall = true
-			board_stairs = true
-			carved_plank_stairs = true
-			tile_slab = true
-			board_wall = true
-			carved_plank_wall = true
+			tile_wall = false
+			board_stairs = false
+			carved_plank_stairs = false
+			tile_slab = false
+			board_wall = false
+			carved_plank_wall = false
 			tiles = true
-			tile_stairs = true
+			tile_stairs = false
 			chiseled_planks = true
-			board_slab = true
+			board_slab = false
 
 		[entries.wood_type.create]
 			window = true
@@ -290,6 +271,9 @@
 			desk_chair = true
 			grandfather_clock = true
 
+		[entries.wood_type.copperagebackport]
+			shelf = true
+
 		[entries.leaves_type.quark]
 			hedge = true
 			leaf_carpet = false
@@ -300,24 +284,24 @@
 			vertical_slab = false
 
 		[entries.stone_type.stoneworks]
-			tile_wall = true
-			tile_stairs = true
+			tile_wall = false
+			tile_stairs = false
 			cracked_tiles = true
-			shingle_stairs = true
-			plate_slab = true
-			shingle_wall = true
+			shingle_stairs = false
+			plate_slab = false
+			shingle_wall = false
 			pavers = true
 			tiles = true
-			paver_stairs = true
-			tile_slab = true
-			paver_wall = true
+			paver_stairs = false
+			tile_slab = false
+			paver_wall = false
 			shingles = true
-			plate_stairs = true
-			plate_wall = true
+			plate_stairs = false
+			plate_wall = false
 			pillar = false
 			plates = true
-			shingle_slab = true
-			paver_slab = true
+			shingle_slab = false
+			paver_slab = false
 
 		[entries.stone_type.create]
 			table_cloth = false
@@ -355,7 +339,7 @@
 			tile_stairs = false
 			tile_wall = false
 			tile_slab = false
-			tiles = false
+			tiles = true
 
 		[entries.mud_type.quark]
 			carved_bricks = true

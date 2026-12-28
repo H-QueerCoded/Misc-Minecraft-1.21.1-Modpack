@@ -258,7 +258,7 @@ hash = "dc0aadfc6e629d2044081da3f8aedc4785efd23cbd78da1dc26cc90183c96fc2"
 
 [[files]]
 file = "config/everycomp-entries.toml"
-hash = "08d48c071790e6e8ea655963ba2ce666f03d7a00be264ed7953d062636ee6b90"
+hash = "a16e98dcfe8ccd79a05cbf714f7e10675e4a2cff589dd98d30c53324479ac4e8"
 
 [[files]]
 file = "config/experience_obliterator.json"
@@ -2188,6 +2188,11 @@ metafile = true
 [[files]]
 file = "mods/bookshelf-lib.pw.toml"
 hash = "68d6016fa3707c434b3aca5db041c7518c70feb53d0183faa2502cc6efd4c827"
+metafile = true
+
+[[files]]
+file = "mods/box-of-structures-goety.pw.toml"
+hash = "d8fa97e207e306f27b63041235ae0f51b505649bf07ed46336cea7bc263ac299"
 metafile = true
 
 [[files]]
