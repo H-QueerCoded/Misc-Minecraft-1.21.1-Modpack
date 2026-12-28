@@ -1711,6 +1711,11 @@ file = "kubejs/startup_scripts/sulfurs.js"
 hash = "5f6e18bc40ac2e957007afabb08b58d20f4c359d9733ef74ca9de52da9e21c8f"
 
 [[files]]
+file = "mods/0pack2reload.pw.toml"
+hash = "05609721e7b08d0bd8f29296c68dd0927148a15f315970d629c1fca3f375e7f0"
+metafile = true
+
+[[files]]
 file = "mods/accessible-step.pw.toml"
 hash = "0a29963989ee266df0d14affbab7b080e48e1d03630c242edd3e32e19ced44eb"
 metafile = true
@@ -2396,11 +2401,6 @@ hash = "dd0153bc05a3ffc8592dfaf35b4e8014127e6e1b352d7c18462d49a1ed7a5035"
 metafile = true
 
 [[files]]
-file = "mods/friends-and-foes-forge.pw.toml"
-hash = "56dc5a470c378e906e126568494edc9e8f37174404af0714be0264c825dce330"
-metafile = true
-
-[[files]]
 file = "mods/fungi-delight.pw.toml"
 hash = "2997a93c85ff1cb7db547bb659beb333d93c99153cb0e9d4d6ead7b427835d14"
 metafile = true
@@ -2438,6 +2438,11 @@ metafile = true
 [[files]]
 file = "mods/gnetum.pw.toml"
 hash = "6bc3b96615f522db24a452d0f23681861890a967ee026819672ebbd02f5719e9"
+metafile = true
+
+[[files]]
+file = "mods/goety-hostility.pw.toml"
+hash = "84b6e648a15a3a730217b0f35035239766a8338c00769b3e9c61ecaba5b1f487"
 metafile = true
 
 [[files]]
@@ -3323,11 +3328,6 @@ metafile = true
 [[files]]
 file = "mods/vanilla-delights.pw.toml"
 hash = "4311023c1fc9dae64d530816663ccf11d79a39558fb4e6ac74242ef933dc0bdf"
-metafile = true
-
-[[files]]
-file = "mods/variants-and-ventures.pw.toml"
-hash = "71e5eebb04bd256a641e1100a76a4fb10e36b44083878ab9414e238d507569a7"
 metafile = true
 
 [[files]]
