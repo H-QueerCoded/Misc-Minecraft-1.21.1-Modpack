@@ -2421,6 +2421,11 @@ hash = "7001cf4212edfda18536dfa0233c5f8d0753302dd38908a16ff80cd471992a0f"
 metafile = true
 
 [[files]]
+file = "mods/cyanide.pw.toml"
+hash = "08ab5ee502b94653263fdfea09b0c58958e9e6adffc45cb35f496cc5a0a6fb8d"
+metafile = true
+
+[[files]]
 file = "mods/dashpanels.pw.toml"
 hash = "ddf0cd016b63954828035c8d0d104e01a90ea8cec9e7d4c45cfbdf4fcc222b69"
 metafile = true
