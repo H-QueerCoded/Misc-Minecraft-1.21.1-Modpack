@@ -2697,12 +2697,12 @@ metafile = true
 
 [[files]]
 file = "mods/hephaestus-forge.pw.toml"
-hash = "c6dcf96eb55425709a1590ae649259ccc05cca10f74c037c4fe9468fa1d9fb65"
+hash = "fa612094a391c8fa773778395f3c3953abe4d0e89f988b8397d40258a432b461"
 metafile = true
 
 [[files]]
 file = "mods/hephaestus-tools.pw.toml"
-hash = "1b605abf745da2aed19919acedb35f2d53f219527be28f6f4383d5a567b91d8d"
+hash = "919258f3056faaf25a0da458f53e7bf886933068eada285ab93ed7b1cd61e305"
 metafile = true
 
 [[files]]
@@ -3473,6 +3473,11 @@ metafile = true
 [[files]]
 file = "mods/tis3d.pw.toml"
 hash = "eef109ca77ccb4a0d3657b5a3510a9e3b43c95e6aff844c45befd5f0738964db"
+metafile = true
+
+[[files]]
+file = "mods/titam-library.pw.toml"
+hash = "afddeef4bb73abc822c164360cb6c45d9e44157f3d43ac2adfd6650d895a9911"
 metafile = true
 
 [[files]]
