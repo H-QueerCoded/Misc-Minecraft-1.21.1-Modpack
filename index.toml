@@ -37,12 +37,16 @@ file = "config/alltheleaks.json"
 hash = "2437057bda7e53d91e7a8c400da308a8d848fbdcc80ed845a9c8dbdabd071482"
 
 [[files]]
+file = "config/almostunified/debug.json"
+hash = "3e6e854e8c05afdf3d084f3a55fa81e98b73054489af763e38295bf534661f2d"
+
+[[files]]
 file = "config/almostunified/duplicates.json"
 hash = "b70f57eadf6eec0ce43acd4c441f08feac1432826e04cb8e2736a73997c20c08"
 
 [[files]]
 file = "config/almostunified/placeholders.json"
-hash = "4409e1dcded17de573b32dab4d93fc92830576dc0920e11367264c0ee248f634"
+hash = "11e1a3cecd047ab01a8809177e8e90e7793f76b119cf85fda475fbc7e5ede5c0"
 
 [[files]]
 file = "config/almostunified/startup.json"
@@ -50,11 +54,11 @@ hash = "2c732058a0f232ab661c21c6a460ed44149a2e8136a0d31c73eb0c855269baa0"
 
 [[files]]
 file = "config/almostunified/tags.json"
-hash = "16970dd7a4047e8e6e070e07aad2ee3a07e8e09cdac4b32dd65209d21bfd8e10"
+hash = "84b36b3cf51fda9a8c30b566bf6d81ce313f78bfd06e95d9d54305ed1506d1be"
 
 [[files]]
 file = "config/almostunified/unification/materials.json"
-hash = "74065cc09b2516d5041d040db35459ddfdd50db3cb052b8cce28078f6b8ecfc0"
+hash = "54376865b4de4cccb8102b1628de98a4d52596863171a7f922afeda887f22018"
 
 [[files]]
 file = "config/alternatingflux-server.toml"
@@ -157,12 +161,16 @@ file = "config/biomemusic.json"
 hash = "a18d11bc9ed4996c86b1e6b461367312375ab14d8e3fb4709405c9d457d7737c"
 
 [[files]]
+file = "config/caverns_and_chasms-common.toml"
+hash = "f79e28634724928e843834a0b82153651c4a790088b9ce4c9f82e3142f4ca165"
+
+[[files]]
 file = "config/chickensshed.json"
 hash = "892908fc9a7cb390cb7937574cb3ef31bdf405988f552bac75bbbcbdccbda7fe"
 
 [[files]]
-file = "config/clutterbestiary_config.json"
-hash = "c347fd9a04c57b0c37066c8dec184615ede94ccda79d7fff5f4242e4e335f422"
+file = "config/clutter/clutterbestiary_config.json"
+hash = "6f22a48505a0b9b1de9b7331d83ad3b22c95ee73626b243351f2dd2846c67edd"
 
 [[files]]
 file = "config/copperagebackport.json"
@@ -195,6 +203,10 @@ hash = "ac1588b46eb2cf763c513ff8590865556951543c09500575514a772ca604e8e4"
 [[files]]
 file = "config/create_train_physics-common.toml"
 hash = "d5746ff6ec285a085e477f9d6dd5dcc6bb91db91b9db02139f2f63a3a76c86dd"
+
+[[files]]
+file = "config/createdieselgenerators-server.toml"
+hash = "938c4ab4c9745f96ba33bebbe30ace05893b79a788645c7080945eea686574d8"
 
 [[files]]
 file = "config/crossroads-server.toml"
@@ -246,7 +258,7 @@ hash = "dc0aadfc6e629d2044081da3f8aedc4785efd23cbd78da1dc26cc90183c96fc2"
 
 [[files]]
 file = "config/everycomp-entries.toml"
-hash = "fcc3f3e2b6296e857e74056e2b8dbe14f9b2e503a23c40fbd0b8d71815b421a4"
+hash = "f6b770b86fcf2f9c60debebe5fde95b589593ebcbaad8ab3bb26589f46189e1a"
 
 [[files]]
 file = "config/experience_obliterator.json"
@@ -275,10 +287,6 @@ hash = "b6c85cb392f799ed932ffe8d6051f48a283a0df3f8674acf4f8d89341836e686"
 [[files]]
 file = "config/fml.toml"
 hash = "5d5065f9b4c35fec3d857422c8dd9edc3651800df10bdca5662087ee86b13ac7"
-
-[[files]]
-file = "config/friendsandfoes.json"
-hash = "70da4df4a4db21a8e3d796a08c6b30fdb2573ec4cd9ee8bf02e96ee32e4b0e08"
 
 [[files]]
 file = "config/fungidelight-common.toml"
@@ -334,7 +342,7 @@ hash = "2ddbc43cfc701bb8194f5a14f084bd9b0e42aab0a2b3a228b7be6ddc7c37282d"
 
 [[files]]
 file = "config/incontrol/spawn.json"
-hash = "73e4d74cd5f748460efbd7a7a3b1ee375ba2fc868d7ffcba62a9701edda7f090"
+hash = "7a23ac4cd5ca0211f9010cb265caedeae971000833d8d80342c9fa2443f18f25"
 
 [[files]]
 file = "config/item_descriptions.toml"
@@ -490,7 +498,7 @@ hash = "8bddb5b165a483b32ae500bf42501474fd0084115664221c5fb578540b1155ae"
 
 [[files]]
 file = "config/quark-common.toml"
-hash = "e649e687f12efa38b910bd29f5befd1a3523a0a4e2d320a1e0bb2d95e4fa7cdc"
+hash = "f10fb7f4796a4823e4999bea1ed890fa0a630e5aa9b1ad1b4d5af9b63e98f42b"
 
 [[files]]
 file = "config/reachbehind-server.toml"
@@ -581,6 +589,10 @@ file = "config/spyglass-improvements/settings.json"
 hash = "31fc47b995ea2df5af5fecb091d8e03ea3b6682ea8c34772ffc07abd36da5a06"
 
 [[files]]
+file = "config/sta-worldgen.toml"
+hash = "5be6821ec6dbf4816c2f4bfae8e436d36799a162fee7fee1dbc18bb03108bb5f"
+
+[[files]]
 file = "config/stoneworks-common.toml"
 hash = "97377a93335391062c33a5bf2a5ff29ff0f7e789c32d507e4383d154aac17347"
 
@@ -603,6 +615,10 @@ hash = "d53f4c37a8d1d28b4bd8b72205bcc4f9f5a50c6b57dc2efbe0c6d5331071186c"
 [[files]]
 file = "config/stormiespiders/stormiespiders.json"
 hash = "c8c24b97720a02ec698726cac1147910dce5b685ce1b36c5050d442cdca4a4e7"
+
+[[files]]
+file = "config/taxfreelevels.json"
+hash = "dbb6a9e351bc03875a5b8d7dc39eb3329c9eccfc43338f8bcb578e7010dc563b"
 
 [[files]]
 file = "config/theurgy-server.toml"
@@ -631,10 +647,6 @@ hash = "159406be0151e15909b6d0b3b8a59cc13b25465b8001e6fba920f5d1f843b667"
 [[files]]
 file = "config/vanilladelight-common.toml"
 hash = "8cea99653020bb4cdd12b86b3eb2a7933a2d6377f69660bb5f797a1b304dbafb"
-
-[[files]]
-file = "config/variantsandventures.json"
-hash = "7bc031c317ad4e1215de5aabf0acbc9c7d99387e58e82e9ac1d25992bb2f4dbd"
 
 [[files]]
 file = "config/vinery-common.toml"
@@ -756,11 +768,15 @@ hash = "a862850e488cbefc69dc4a1b9b23fcde372b0ca9b85f50d9d8b6043a650d8d07"
 
 [[files]]
 file = "datapacks/recipe-edits/data/alexsmobs/tags/entity_type/giant_squid_targets.json"
-hash = "15ad2f61ecb5da4ae18ad99f68fe278ebae16a07844bbca440ef5fe15f6cc54d"
+hash = "4faf3f63e3aefffdcbd302c0897f9564fe567a04b23e040dc8eaf4cf1173fe64"
 
 [[files]]
 file = "datapacks/recipe-edits/data/alexsmobs/tags/entity_type/mimic_octopus_fears.json"
-hash = "f7d1094f8a1c5586eafdf149dcce107bc5a7a3c312ac49b855221de3d8b3b087"
+hash = "e10c7f16134283d2399f6e8f8316f5f45f3b2ef9ae4f0510d71c52c2a92d17ef"
+
+[[files]]
+file = "datapacks/recipe-edits/data/c/tags/fluid/crude_oil.json"
+hash = "13627e071675c216cc1784c0198beda7a3453794895670c7f88340ae5b351ada"
 
 [[files]]
 file = "datapacks/recipe-edits/data/c/tags/item/foods/edible_when_placed.json"
@@ -1700,7 +1716,7 @@ hash = "74af4096272deb83b3abe82a97d9d70e41a33c9f9671979725b920c72a2851c9"
 
 [[files]]
 file = "datapacks/recipe-edits/pack.mcmeta"
-hash = "2f5c227491e2e4ea8fac402714e60a4b9fcd3e66fbd7cd527ee972e9c3780daa"
+hash = "7bf967eba5a495d6d62ae363e67a064b3b97a2ca4c8defcb5a67fef1468bcc8f"
 
 [[files]]
 file = "kubejs/server_scripts/theurgy.js"

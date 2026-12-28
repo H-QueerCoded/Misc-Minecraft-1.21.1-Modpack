@@ -26,14 +26,5 @@
     "mob": "minecraft:drowned",
     "mincount": 10,
     "result": "deny"
-  },
-  {
-    "mob": [
-      "clutterbestiary:kiwi",
-      "clutterbestiary:emperor_penguin",
-      "clutterbestiary:capybara",
-      "clutterbestiary:booplet"
-    ],
-    "result": "deny"
   }
 ]

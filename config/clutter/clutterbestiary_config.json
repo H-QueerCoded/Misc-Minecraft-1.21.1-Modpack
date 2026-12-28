@@ -81,7 +81,7 @@
   },
   "chorus_beetle_spawn_enabled": {
     "comment": "Enable chorus_beetle spawning?",
-    "value": false
+    "value": true
   },
   "kiwi_min_group_size": {
     "comment": "Minimum group size for kiwi.",
@@ -213,7 +213,7 @@
   },
   "emperor_penguin_spawn_enabled": {
     "comment": "Enable emperor_penguin spawning?",
-    "value": false
+    "value": true
   },
   "butterfly_max_group_size": {
     "comment": "Maximum group size for butterfly.",

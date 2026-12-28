@@ -1,6 +1,8 @@
 {
   "custom_tags": {
-    "c:dusts/salt": ["ratatouille:salt"]
+    "c:dusts/salt": ["ratatouille:salt"],
+    "c:nuggets/copper": ["minecraft:copper_nugget"],
+    "c:nuggets": ["minecraft:copper_nugget"]
   },
   "tag_substitutions": {
     "c:dusts/quartz": ["c:dusts/nether_quartz"]

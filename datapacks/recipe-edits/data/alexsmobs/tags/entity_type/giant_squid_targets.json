@@ -1,8 +1,8 @@
 {
   "replace": false,
   "values": [
-    "unusual_fish:blindsailfin",
-    "unusual_fish:hatchet_fish",
+    "unusualfishmod:blindsailfin",
+    "unusualfishmod:hatchet_fish",
     "nautec:abyssal_maw",
     "nautec:silt_skipper"
   ]

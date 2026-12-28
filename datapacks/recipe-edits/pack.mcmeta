@@ -88,6 +88,10 @@
       {
         "namespace": "minecraft",
         "path": "recipe/bread.json"
+      },
+      {
+        "namespace": "sta",
+        "path": "recipe/mixing/steel_ingot"
       }
     ]
   }

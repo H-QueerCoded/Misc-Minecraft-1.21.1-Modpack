@@ -1,13 +1,10 @@
-		[types.wood_type.vinery]
-			dark_cherry = true
-
 		[types.wood_type.windswept]
 			holly = true
 			chestnut = true
 			pine = true
 
 		[types.wood_type.quark]
-			azalea = true
+			azalea = false
 			ancient = true
 			blossom = false
 
@@ -18,20 +15,40 @@
 
 		[types.wood_type.goety]
 			haunted = true
-			rotten = true
+			rotten = false
 			marsh = true
-			windswept = true
+			windswept = false
 			pine = false
 			chorus = true
-			corrupt_chorus = true
+			corrupt_chorus = false
 
 		[types.wood_type.culturaldelights]
-			beanstalk = true
+			beanstalk = false
 
-		[types.leaves_type.vinery]
-			grapevine = false
-			dark_cherry = true
-			apple = false
+		[types.wood_type.natures_spirit]
+			redwood = true
+			sugi = true
+			wisteria = true
+			fir = true
+			willow = true
+			aspen = true
+			maple = true
+			cypress = true
+			olive = true
+			joshua = true
+			ghaf = true
+			palo_verde = true
+			coconut = true
+			cedar = true
+			larch = true
+			mahogany = true
+			saxaul = true
+
+		[types.wood_type.caverns_and_chasms]
+			azalea = true
+
+		[types.wood_type.createdieselgenerators]
+			chip_wood = false
 
 		[types.leaves_type.windswept]
 			holly = true
@@ -48,19 +65,51 @@
 			red_blossom = false
 
 		[types.leaves_type.goety]
-			hardened = true
-			rotten = true
+			hardened = false
+			rotten = false
 			marsh = true
-			windswept = true
+			windswept = false
 			pine = false
 			chorus = true
-			chorus_blossom = true
+			chorus_blossom = false
 
 		[types.leaves_type.culturaldelights]
 			avocado = false
 			fruiting_avocado = false
 			lemon = false
 			fruiting_lemon = false
+
+		[types.leaves_type.natures_spirit]
+			frosty_redwood = true
+			redwood = true
+			sugi = true
+			wisteria = true
+			white_wisteria = true
+			part_white_wisteria = true
+			blue_wisteria = true
+			part_blue_wisteria = true
+			pink_wisteria = true
+			part_pink_wisteria = true
+			purple_wisteria = true
+			part_purple_wisteria = true
+			frosty_fir = true
+			fir = true
+			willow = true
+			aspen = true
+			yellow_aspen = true
+			red_maple = true
+			orange_maple = true
+			yellow_maple = true
+			cypress = true
+			olive = true
+			joshua = true
+			ghaf = true
+			palo_verde = true
+			coconut = false
+			cedar = true
+			larch = true
+			mahogany = true
+			saxaul = true
 
 		[types.stone_type.ae2]
 			quartz = true
@@ -71,7 +120,7 @@
 
 		[types.stone_type.quark]
 			soul_sandstone = true
-			limestone = true
+			limestone = false
 			jasper = true
 			shale = false
 			myalite = true
@@ -96,8 +145,8 @@
 
 		[types.stone_type.enderscape]
 			mirestone = true
-			veradite = true
-			kurodite = true
+			veradite = false
+			kurodite = false
 
 		[types.stone_type.goety]
 			shade_stone = true
@@ -106,7 +155,51 @@
 			ominous_stone = true
 
 		[types.stone_type.the_beyond]
-			pearl = true
+			pearl = false
+
+		[types.stone_type.natures_spirit]
+			white_kaolin = false
+			light_gray_kaolin = false
+			gray_kaolin = false
+			black_kaolin = false
+			brown_kaolin = false
+			red_kaolin = false
+			orange_kaolin = false
+			yellow_kaolin = false
+			lime_kaolin = false
+			green_kaolin = false
+			cyan_kaolin = false
+			light_blue_kaolin = false
+			blue_kaolin = false
+			purple_kaolin = false
+			magenta_kaolin = false
+			pink_kaolin = false
+			pink_sandstone = true
+			white_chalk = false
+			light_gray_chalk = false
+			gray_chalk = false
+			black_chalk = false
+			brown_chalk = false
+			red_chalk = false
+			orange_chalk = false
+			yellow_chalk = false
+			lime_chalk = true
+			green_chalk = false
+			cyan_chalk = false
+			light_blue_chalk = false
+			blue_chalk = false
+			purple_chalk = false
+			magenta_chalk = false
+			pink_chalk = false
+			travertine = true
+			chert = true
+			kaolin = false
+
+		[types.stone_type.caverns_and_chasms]
+			sugilite = true
+			cylindrite = true
+			cassiterite = true
+			rhyolite = true
 
 		[types.cake.vanilladelight]
 			carrot_cake = true
@@ -121,18 +214,38 @@
 		[types.lantern.enderscape]
 			bulb_lantern = true
 
-		[types.lantern.legionary]
-			golden_lantern = true
-			golden_soul_lantern = true
+		[types.lantern.natures_spirit]
+			paper_lantern = true
+			white_paper_lantern = true
+			light_gray_paper_lantern = true
+			gray_paper_lantern = true
+			black_paper_lantern = true
+			brown_paper_lantern = true
+			red_paper_lantern = true
+			orange_paper_lantern = true
+			yellow_paper_lantern = true
+			lime_paper_lantern = true
+			green_paper_lantern = true
+			blue_paper_lantern = true
+			light_blue_paper_lantern = true
+			cyan_paper_lantern = true
+			purple_paper_lantern = true
+			magenta_paper_lantern = true
+			pink_paper_lantern = true
 
-		[entries.wood_type.copperagebackport]
-			shelf = true
+		[types.lantern.caverns_and_chasms]
+			cupric_lantern = true
+			copper_lantern = true
+			exposed_copper_lantern = true
+			weathered_copper_lantern = true
+			oxidized_copper_lantern = true
+			waxed_copper_lantern = true
+			waxed_exposed_copper_lantern = true
+			waxed_weathered_copper_lantern = true
+			waxed_oxidized_copper_lantern = true
 
 		[entries.wood_type.farmersdelight]
 			cabinet = true
-
-		[entries.wood_type.friendsandfoes]
-			beehive = true
 
 		[entries.wood_type.quark]
 			vertical_planks = true
@@ -177,26 +290,13 @@
 			desk_chair = true
 			grandfather_clock = true
 
-		[entries.wood_type.vinery]
-			wine_rack_mid = true
-			chair = true
-			barrel = true
-			drawer = true
-			wine_rack_small = true
-			shelf = true
-			wine_rack_big = true
-			table = true
-			big_table = true
-			cabinet = true
-			lattice = true
-
 		[entries.leaves_type.quark]
 			hedge = true
 			leaf_carpet = false
 
 		[entries.stone_type.quark]
 			polished_vertical_slab = false
-			pillar = true
+			pillar = false
 			vertical_slab = false
 
 		[entries.stone_type.stoneworks]
@@ -214,7 +314,7 @@
 			shingles = true
 			plate_stairs = true
 			plate_wall = true
-			pillar = true
+			pillar = false
 			plates = true
 			shingle_slab = true
 			paver_slab = true
@@ -250,6 +350,12 @@
 			bars = false
 			funnel = false
 			casing = false
+
+		[entries.stone_type.bits_n_bobs]
+			tile_stairs = false
+			tile_wall = false
+			tile_slab = false
+			tiles = false
 
 		[entries.mud_type.quark]
 			carved_bricks = true
