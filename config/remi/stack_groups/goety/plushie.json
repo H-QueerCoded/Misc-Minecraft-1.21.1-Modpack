@@ -1,0 +1,7 @@
+{
+  "type": "remi:tag",
+  "id": "goety:plushie",
+  "tag": "goety:plushie",
+  "registry": "minecraft:item",
+  "enabled": true
+}

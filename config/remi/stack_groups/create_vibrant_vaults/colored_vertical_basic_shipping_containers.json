@@ -1,0 +1,7 @@
+{
+  "type": "remi:tag",
+  "id": "create_vibrant_vaults:colored_vertical_basic_shipping_containers",
+  "tag": "create_vibrant_vaults:colored_vertical_basic_shipping_containers",
+  "registry": "minecraft:item",
+  "enabled": true
+}

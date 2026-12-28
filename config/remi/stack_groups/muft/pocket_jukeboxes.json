@@ -1,0 +1,7 @@
+{
+  "type": "remi:tag",
+  "id": "muft:pocket_jukeboxes",
+  "tag": "muft:pocket_jukeboxes",
+  "registry": "minecraft:item",
+  "enabled": true
+}

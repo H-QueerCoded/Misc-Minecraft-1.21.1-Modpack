@@ -1,0 +1,7 @@
+{
+  "type": "remi:tag",
+  "id": "create_vibrant_vaults:minecraft_block_vibrant_redstone_requesters",
+  "tag": "create_vibrant_vaults:vibrant_redstone_requesters",
+  "registry": "minecraft:block",
+  "enabled": true
+}

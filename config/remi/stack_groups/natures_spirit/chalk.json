@@ -1,0 +1,7 @@
+{
+  "type": "remi:tag",
+  "id": "natures_spirit:chalk",
+  "tag": "natures_spirit:chalk",
+  "registry": "minecraft:item",
+  "enabled": true
+}

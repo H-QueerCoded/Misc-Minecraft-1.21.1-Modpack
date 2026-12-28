@@ -1,0 +1,7 @@
+{
+  "type": "remi:tag",
+  "id": "goety:brazier",
+  "tag": "goety:brazier",
+  "registry": "minecraft:item",
+  "enabled": true
+}

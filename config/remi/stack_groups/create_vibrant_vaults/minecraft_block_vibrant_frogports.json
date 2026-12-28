@@ -1,0 +1,7 @@
+{
+  "type": "remi:tag",
+  "id": "create_vibrant_vaults:minecraft_block_vibrant_frogports",
+  "tag": "create_vibrant_vaults:vibrant_frogports",
+  "registry": "minecraft:block",
+  "enabled": true
+}

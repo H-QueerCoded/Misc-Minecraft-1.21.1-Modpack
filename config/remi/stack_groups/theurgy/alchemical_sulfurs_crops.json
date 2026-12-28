@@ -1,0 +1,7 @@
+{
+  "type": "remi:tag",
+  "id": "theurgy:alchemical_sulfurs/crops",
+  "tag": "theurgy:alchemical_sulfurs/crops",
+  "registry": "minecraft:item",
+  "enabled": true
+}

@@ -546,7 +546,215 @@ hash = "3a06e656323ddfd8221469c3aebf0849e65638aa886d71ceb4cbf9e023b9787d"
 
 [[files]]
 file = "config/remi/remi.json"
-hash = "38ad6465608dd577493c081be47417a9d491be67cfd1e8cfeaa0ac4694d533bd"
+hash = "bf3a0e2f812ec2d345fce91897822075955f7a7a2e5cc3d9541f803a7f47d5dc"
+
+[[files]]
+file = "config/remi/stack_groups/bits_n_bobs/chairs.json"
+hash = "513556a5e3bd2c25f32a9b4ad3e8af9d18139e46b1d62fb7e317b6e3f58d33f3"
+
+[[files]]
+file = "config/remi/stack_groups/c/minecraft_block_bookshelves.json"
+hash = "91d9f56e96b416276e5186187816fb4de1be1494c51ad0f63dddb47b91129185"
+
+[[files]]
+file = "config/remi/stack_groups/c/minecraft_block_chests_wooden.json"
+hash = "d7d373773c8ef9a7634582abbdbc59cd853ac1b2135d58d732dc58633fc27c62"
+
+[[files]]
+file = "config/remi/stack_groups/c/minecraft_block_ladders.json"
+hash = "8402a4f4bc63f883f8a304a2d2f9a65acaabf5d32599f19ed7fdf7fc606eb6f6"
+
+[[files]]
+file = "config/remi/stack_groups/create/tracks.json"
+hash = "3558ef769ff38703576b97605a7d87ac93906411bb6e7f250db9aa0bcfc68f7c"
+
+[[files]]
+file = "config/remi/stack_groups/create_vibrant_vaults/basic_shipping_containers.json"
+hash = "bc1d076f1dd60335112f03c060bb830c0d5526995a8bf6a999dafcda74601fb0"
+
+[[files]]
+file = "config/remi/stack_groups/create_vibrant_vaults/colored_horizontal_basic_shipping_containers.json"
+hash = "72ed868dac6b69655db75d7c1f58feda45f21f001636cb96b9047550f556323f"
+
+[[files]]
+file = "config/remi/stack_groups/create_vibrant_vaults/colored_horizontal_item_vaults.json"
+hash = "cd5ee171718d08083c6663420bec7a410d1c0868a87e715a58f11dbcfccb4b21"
+
+[[files]]
+file = "config/remi/stack_groups/create_vibrant_vaults/colored_horizontal_shipping_containers.json"
+hash = "2fae53e9b0ec78635abe1359cf91468cf688575b4506db0dce7deb81674668ac"
+
+[[files]]
+file = "config/remi/stack_groups/create_vibrant_vaults/colored_vertical_basic_shipping_containers.json"
+hash = "2167dc8514719040828a750b24c0fde38c023084d09805ab0ccbd897d9c44d9c"
+
+[[files]]
+file = "config/remi/stack_groups/create_vibrant_vaults/colored_vertical_item_vaults.json"
+hash = "d5472fe0dd15df3f9e5d8ea346e91ef875bf10ae5987c8570c41a2e6700cd8af"
+
+[[files]]
+file = "config/remi/stack_groups/create_vibrant_vaults/colored_vertical_shipping_containers.json"
+hash = "8ad7607531e8507dd1f08f7cd9fdce98a0df1b8c0a1c57b4711802614757bdb3"
+
+[[files]]
+file = "config/remi/stack_groups/create_vibrant_vaults/minecraft_block_vibrant_frogports.json"
+hash = "afe4415e6c2b8a80a053f8ba4e47fe26e3a6e31da459d88d4de3b18409a3b33f"
+
+[[files]]
+file = "config/remi/stack_groups/create_vibrant_vaults/minecraft_block_vibrant_packagers.json"
+hash = "24f619f2d6325401724a0a1675707890a29ef00695be3bf2c9e71b3ee78c4ba5"
+
+[[files]]
+file = "config/remi/stack_groups/create_vibrant_vaults/minecraft_block_vibrant_redstone_requesters.json"
+hash = "060caa216ef8dd816d63b54f49db89a5e3facb1a6aaf203118d5f48273cb165d"
+
+[[files]]
+file = "config/remi/stack_groups/create_vibrant_vaults/minecraft_block_vibrant_stock_links.json"
+hash = "e99007e3dc56334d03e397d94fe11f29f26bc8688d55ad06b0ca2fb191de0041"
+
+[[files]]
+file = "config/remi/stack_groups/create_vibrant_vaults/shipping_containers.json"
+hash = "09e92b71b2720ba6f1e28ed1aebc341838d27aaa07d0887097ea74633da66ab3"
+
+[[files]]
+file = "config/remi/stack_groups/electroenergetics/dyed_electrical_panels.json"
+hash = "b7f63c4d7d48bbf9a46bf1fed6a88cdaa6160e3bf8016f7ca96eef610ea81e2e"
+
+[[files]]
+file = "config/remi/stack_groups/electroenergetics/electric_motors.json"
+hash = "d17110894a7bf34b096fc82ad8d7bfc6d2fe36284404aa5679022cde47128330"
+
+[[files]]
+file = "config/remi/stack_groups/enderscape/rubble_shields.json"
+hash = "df36182687cd315d265c5ad2f345c8a3e710c00851f8e0f8ee8388bbca32213b"
+
+[[files]]
+file = "config/remi/stack_groups/farmersdelight/cabinets_wooden.json"
+hash = "08950b6cfdfd4b1843c3f2802b7d8722d0c7256eea6f7148ef3e1439885d068c"
+
+[[files]]
+file = "config/remi/stack_groups/goety/brazier.json"
+hash = "ed0e7fd02bc1327d04f06e64c98c916d606ea56e025b0445f606acbd92ed3222"
+
+[[files]]
+file = "config/remi/stack_groups/goety/dark_altars.json"
+hash = "5bc7f46c9bd32b4e5ddf2968ced12e89566c8cd92f61a099b9b4b1e2d4280951"
+
+[[files]]
+file = "config/remi/stack_groups/goety/focuses.json"
+hash = "97f1cd6687b92fccb91dcae61fa75993876b656271da5b0b204a9a4fb3901495"
+
+[[files]]
+file = "config/remi/stack_groups/goety/pedestals.json"
+hash = "d1203d148f5e01c6ef03bd497694f666deba5e81762ef03f9eea6a2c0f1c6824"
+
+[[files]]
+file = "config/remi/stack_groups/goety/plinths.json"
+hash = "d15233570bb5713938433d22492f6b29effaa0ea068adf84341b89f28c0ae7dc"
+
+[[files]]
+file = "config/remi/stack_groups/goety/plushie.json"
+hash = "efd4ffb86e42a207c66e43980c9f495d9a587aa929433f89362e251f0f5b6033"
+
+[[files]]
+file = "config/remi/stack_groups/goety/sarcophagus.json"
+hash = "0bf95aa087b17fe9dc1239a1fe3de3cd149f1228beaa6599ddc4e00ea3b8714e"
+
+[[files]]
+file = "config/remi/stack_groups/goety/stone_throne.json"
+hash = "4748bc726539af1b6e0e13e17b830fd015c7fd6bae9e2ed9099198b4b75ecf32"
+
+[[files]]
+file = "config/remi/stack_groups/just_blahaj/haj.json"
+hash = "e5da5c94d981644d7b1a6cc251039694ac6578026f5727d4d4b88acbdb5ba38c"
+
+[[files]]
+file = "config/remi/stack_groups/minecraft/minecraft_block_copper_chests.json"
+hash = "efbb832e6933ffb645a651fb926bd8dbee0a71237aada39724179917ce08bfcd"
+
+[[files]]
+file = "config/remi/stack_groups/minecraft/minecraft_block_fence_gates.json"
+hash = "9d9d8ee0b5388a9a853464c83c0b729b8d831c74887536a29e392a4aba4002eb"
+
+[[files]]
+file = "config/remi/stack_groups/minecraft/minecraft_block_wooden_shelves.json"
+hash = "f5c812aaf06dd3c2c567aa8576a9d6a6d739f592f52ccc8cea55b6af9b62fc48"
+
+[[files]]
+file = "config/remi/stack_groups/muft/pocket_jukeboxes.json"
+hash = "0920e2ee31d922561cf14fba42c70476e9c8adecc6a308e5c477ee920fab73c1"
+
+[[files]]
+file = "config/remi/stack_groups/natures_spirit/chalk.json"
+hash = "1c26ddd6353f27c717380357283a343fa99aa851b19b6b8c2986adcd45263740"
+
+[[files]]
+file = "config/remi/stack_groups/natures_spirit/kaolin.json"
+hash = "540ed557b3ebcf66d5fb3f109c0a68d56168671c6e9d3e2948e167bfae03e745"
+
+[[files]]
+file = "config/remi/stack_groups/natures_spirit/kaolin_brick_slabs.json"
+hash = "2d561d2ffc5f405c4b5943762a8a4b2c49b16685cb4059c30ba3ea7cb2d03c1c"
+
+[[files]]
+file = "config/remi/stack_groups/natures_spirit/kaolin_bricks.json"
+hash = "083e9c1a483cd9555e0a4a345c8acc6a174a81969bacb72568242429bd75e6da"
+
+[[files]]
+file = "config/remi/stack_groups/productivebees/advanced_beehives.json"
+hash = "bdabff1f2cd40ed3334f3e1ab2622a388a2c35c7795a881d8f6791bc1ad4ecda"
+
+[[files]]
+file = "config/remi/stack_groups/productivebees/expansion_boxes.json"
+hash = "5659ce57582e804930908e7fd202cffb73bc18ad2b105e231dd2ba00241d1cee"
+
+[[files]]
+file = "config/remi/stack_groups/quark/minecraft_block_hedges.json"
+hash = "9a8e581df37101f1a228cb994a8c71256fb16f85a23f28fa86dbae11f1a4f178"
+
+[[files]]
+file = "config/remi/stack_groups/quark/posts.json"
+hash = "1e3690ede1e5f1406adcacecdd0f9e04667d98e16793f7c98bb955b8a084487a"
+
+[[files]]
+file = "config/remi/stack_groups/quark/shards.json"
+hash = "dd9bcddfdf3393d0a1d2cf420528b71417faa3d49e017e2388d31310aa62c022"
+
+[[files]]
+file = "config/remi/stack_groups/theurgy/alchemical_niters.json"
+hash = "fbb5c859358092ca7717c44bbef427dc74672089f905c552697e464a1c195366"
+
+[[files]]
+file = "config/remi/stack_groups/theurgy/alchemical_sulfurs_animals.json"
+hash = "68cdc620f1171054216e4a10657402a1b604d166515b269c2bd345e8cd44160f"
+
+[[files]]
+file = "config/remi/stack_groups/theurgy/alchemical_sulfurs_crops.json"
+hash = "a6bffcd2a39f2dcfc5ad1a64f71a51d00b7ca117e9ee0ed953b1b2bbb32ccbb3"
+
+[[files]]
+file = "config/remi/stack_groups/theurgy/alchemical_sulfurs_earthen_matters.json"
+hash = "ba63d67e3befb02308e7acd16ca1e2e8b4d2f287130eda1e9adf26e2d3001990"
+
+[[files]]
+file = "config/remi/stack_groups/theurgy/alchemical_sulfurs_gems.json"
+hash = "3a6783bbb53e86ef5244201ebbefd75ea6c19c46bac236f587b34ad9fa1aeb17"
+
+[[files]]
+file = "config/remi/stack_groups/theurgy/alchemical_sulfurs_logs.json"
+hash = "5408c76dcf903f55cd3ecc878de79cf8e35a0da40f3ebc987fd8c05a9d373d4d"
+
+[[files]]
+file = "config/remi/stack_groups/theurgy/alchemical_sulfurs_metals.json"
+hash = "5588ce9a0c8b6e079180e4cb7897217e471a50cf7c23bf7614690f9be4648c8c"
+
+[[files]]
+file = "config/remi/stack_groups/theurgy/alchemical_sulfurs_mobs.json"
+hash = "88795d1ff837abb473f52db485b22616ebb577ce69cd4f9fcb2ca1ea973fad92"
+
+[[files]]
+file = "config/remi/stack_groups/theurgy/alchemical_sulfurs_other_minerals.json"
+hash = "5881f8206621cb7ba4627c3df9210bc4c0bb0416a119e4c174ec50c8518ba71d"
 
 [[files]]
 file = "config/resourcepackoverrides.json"

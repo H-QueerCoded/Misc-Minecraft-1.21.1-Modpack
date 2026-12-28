@@ -1,0 +1,7 @@
+{
+  "type": "remi:tag",
+  "id": "natures_spirit:kaolin_brick_slabs",
+  "tag": "natures_spirit:kaolin_brick_slabs",
+  "registry": "minecraft:item",
+  "enabled": true
+}

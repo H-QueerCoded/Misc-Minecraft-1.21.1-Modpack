@@ -1,0 +1,7 @@
+{
+  "type": "remi:tag",
+  "id": "goety:stone_throne",
+  "tag": "goety:stone_throne",
+  "registry": "minecraft:item",
+  "enabled": true
+}

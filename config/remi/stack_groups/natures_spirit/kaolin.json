@@ -1,0 +1,7 @@
+{
+  "type": "remi:tag",
+  "id": "natures_spirit:kaolin",
+  "tag": "natures_spirit:kaolin",
+  "registry": "minecraft:item",
+  "enabled": true
+}

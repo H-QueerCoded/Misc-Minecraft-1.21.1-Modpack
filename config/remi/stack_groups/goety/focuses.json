@@ -1,0 +1,7 @@
+{
+  "type": "remi:tag",
+  "id": "goety:focuses",
+  "tag": "goety:focuses",
+  "registry": "minecraft:item",
+  "enabled": true
+}

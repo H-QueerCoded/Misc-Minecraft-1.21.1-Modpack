@@ -1,0 +1,7 @@
+{
+  "type": "remi:tag",
+  "id": "create_vibrant_vaults:minecraft_block_vibrant_stock_links",
+  "tag": "create_vibrant_vaults:vibrant_stock_links",
+  "registry": "minecraft:block",
+  "enabled": true
+}

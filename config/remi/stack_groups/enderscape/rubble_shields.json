@@ -1,0 +1,7 @@
+{
+  "type": "remi:tag",
+  "id": "enderscape:rubble_shields",
+  "tag": "enderscape:rubble_shields",
+  "registry": "minecraft:item",
+  "enabled": true
+}

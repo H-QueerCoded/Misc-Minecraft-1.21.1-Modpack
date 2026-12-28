@@ -1,0 +1,7 @@
+{
+  "type": "remi:tag",
+  "id": "theurgy:alchemical_sulfurs/mobs",
+  "tag": "theurgy:alchemical_sulfurs/mobs",
+  "registry": "minecraft:item",
+  "enabled": true
+}

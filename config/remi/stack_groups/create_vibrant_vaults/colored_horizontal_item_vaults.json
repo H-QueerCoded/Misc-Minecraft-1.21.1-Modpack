@@ -1,0 +1,7 @@
+{
+  "type": "remi:tag",
+  "id": "create_vibrant_vaults:colored_horizontal_item_vaults",
+  "tag": "create_vibrant_vaults:colored_horizontal_item_vaults",
+  "registry": "minecraft:item",
+  "enabled": true
+}

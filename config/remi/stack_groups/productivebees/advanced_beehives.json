@@ -1,0 +1,7 @@
+{
+  "type": "remi:tag",
+  "id": "productivebees:advanced_beehives",
+  "tag": "productivebees:advanced_beehives",
+  "registry": "minecraft:item",
+  "enabled": true
+}

@@ -1,0 +1,7 @@
+{
+  "type": "remi:tag",
+  "id": "productivebees:expansion_boxes",
+  "tag": "productivebees:expansion_boxes",
+  "registry": "minecraft:item",
+  "enabled": true
+}

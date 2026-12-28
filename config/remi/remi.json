@@ -11,6 +11,7 @@
   "syncSelectedCreativeModeTab": true,
   "showCreativeTabNameInSearchbar": true,
   "switchToSearchTabWhenSearching": true,
+  "rememberCreativeTabPosition": true,
   "maxSidebarTabs": 0,
   "disabledCreativeModeTabs": [
     "minecraft:op_blocks"
@@ -21,7 +22,10 @@
   "stackGroupsCraftables": true,
   "stackGroupsWorkstation": false,
   "stackGroupsFavorites": false,
-  "disabledStackGroups": [],
+  "disabledStackGroups": [
+    "create:tracks",
+    "create_vibrant_vaults:basic_shipping_containers"
+  ],
   "stackGroupItemOrder": {},
   "emiOnlyInRecipeBook": false,
   "emiOnlyInRecipeBookState": false,

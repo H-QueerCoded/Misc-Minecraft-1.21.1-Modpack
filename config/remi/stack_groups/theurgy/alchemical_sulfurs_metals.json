@@ -1,0 +1,7 @@
+{
+  "type": "remi:tag",
+  "id": "theurgy:alchemical_sulfurs/metals",
+  "tag": "theurgy:alchemical_sulfurs/metals",
+  "registry": "minecraft:item",
+  "enabled": true
+}

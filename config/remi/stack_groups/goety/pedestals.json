@@ -1,0 +1,7 @@
+{
+  "type": "remi:tag",
+  "id": "goety:pedestals",
+  "tag": "goety:pedestals",
+  "registry": "minecraft:item",
+  "enabled": true
+}

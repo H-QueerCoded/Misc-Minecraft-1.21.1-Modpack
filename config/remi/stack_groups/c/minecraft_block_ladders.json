@@ -1,0 +1,7 @@
+{
+  "type": "remi:tag",
+  "id": "c:minecraft_block_ladders",
+  "tag": "c:ladders",
+  "registry": "minecraft:block",
+  "enabled": true
+}
