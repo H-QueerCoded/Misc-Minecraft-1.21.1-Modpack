@@ -1,13 +1,13 @@
 name = "AE2 Tangible Bookmarks"
-filename = "AE2-TangibleBookmarks-1.21.1-19.1.5.jar"
+filename = "AE2-TangibleBookmarks-1.21.1-19.1.6.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/gpwwX5bd/versions/Ca47BJa9/AE2-TangibleBookmarks-1.21.1-19.1.5.jar"
+url = "https://cdn.modrinth.com/data/gpwwX5bd/versions/jEKcll0n/AE2-TangibleBookmarks-1.21.1-19.1.6.jar"
 hash-format = "sha512"
-hash = "3667dc056512a5063a9e353abc4e23d0d022dc8ed2c0020b8494de08d3d271643650b215caea8070f7188611d1302e9a4a5a74f82ab856e476d3afeea4082392"
+hash = "9719021765be62c16ce893211a6aabaaf40a888acf48b603b2b747afef5c00698d3598fde104d09255c6cea5ba213213831f8f592ca422e9c9eb277db8dab281"
 
 [update]
 [update.modrinth]
 mod-id = "gpwwX5bd"
-version = "Ca47BJa9"
+version = "jEKcll0n"
