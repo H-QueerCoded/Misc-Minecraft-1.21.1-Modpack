@@ -3221,11 +3221,6 @@ hash = "90205f57bb28e4c990ff7aa2e98cae6ec68fb78470047ceb018b25bba5dba85a"
 metafile = true
 
 [[files]]
-file = "mods/quark-x-not-enough-trials.pw.toml"
-hash = "ff64d2ce82db58b4682f394bef1d165b06447f6b54f8b7f3f778fb8434b9a400"
-metafile = true
-
-[[files]]
 file = "mods/quark.pw.toml"
 hash = "2c1577c64d948f556eb46f00cd1a541559cfe4bb20906fde8c3edf10d28844d8"
 metafile = true
