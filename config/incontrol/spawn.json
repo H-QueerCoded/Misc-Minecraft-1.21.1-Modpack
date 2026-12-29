@@ -4,7 +4,8 @@
         "mutantmonsters:mutant_enderman",
         "mutantmonsters:mutant_creeper",
         "mutantmonsters:mutant_skeleton",
-        "mutantmonsters:mutant_zombie"
+        "mutantmonsters:mutant_zombie",
+        "goetyhostility:frozen_zombie"
     ],
     "dimension": "minecraft:overworld",
     "result": "deny"

@@ -298,7 +298,7 @@ hash = "2ddbc43cfc701bb8194f5a14f084bd9b0e42aab0a2b3a228b7be6ddc7c37282d"
 
 [[files]]
 file = "config/incontrol/spawn.json"
-hash = "7a23ac4cd5ca0211f9010cb265caedeae971000833d8d80342c9fa2443f18f25"
+hash = "c12b2cfe488c720f340e964fbdd39734ac91d62fc97851f63bb0a21afdc08070"
 
 [[files]]
 file = "config/item_descriptions.toml"
@@ -609,12 +609,12 @@ file = "config/yosbr/config/create-client.toml"
 hash = "54cd5a6bab217376beed66ab2ed161fb39b9d3a463253b5717f7ecd92d18871f"
 
 [[files]]
-file = "config/yosbr/config/jade/immediatelyfast.json"
+file = "config/yosbr/config/immediatelyfast.json"
 hash = "a6c9d147a51c9e432c5c74c00285cfc5ba8b6fa4a0c6686051a7168b158d0d7a"
 
 [[files]]
 file = "config/yosbr/config/jade/jade.json"
-hash = "66bf110e8121595808844823400f947555fa60415efed2bf92b1c925689b72bd"
+hash = "74084e0c361cc3ee766a2a3e00968fe31d3f7d9058b340f256c865d0fe227c3d"
 
 [[files]]
 file = "config/yosbr/config/lambdynlights.toml"
