@@ -1,0 +1,13 @@
+name = "Caverns & Chasms X Not Enough Trials"
+filename = "CCXNET-1.21-v1.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "72200b779a0ced5b6db02ca8eac4bd3788a80817"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9943849
+project-id = 1815647

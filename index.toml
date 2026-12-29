@@ -2221,6 +2221,11 @@ hash = "3c3ced2886d369947dec31ef33fb8e4027a688f640fd6eb34cc90ffff3a0a55d"
 metafile = true
 
 [[files]]
+file = "mods/caverns-chasms-x-not-enough-trials.pw.toml"
+hash = "74db29bcdb6aecd2c2f8bb462703481cb90f00690cf689aa60a89d1a233e5d42"
+metafile = true
+
+[[files]]
 file = "mods/cerulean-advancements.pw.toml"
 hash = "38fd158a6edc5fa536323c44ff587a1e34b0ad51a880b8459ac8c96155f6fb9b"
 metafile = true
