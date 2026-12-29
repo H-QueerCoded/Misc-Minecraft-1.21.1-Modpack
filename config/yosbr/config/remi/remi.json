@@ -22,10 +22,7 @@
   "stackGroupsCraftables": true,
   "stackGroupsWorkstation": false,
   "stackGroupsFavorites": false,
-  "disabledStackGroups": [
-    "create:tracks",
-    "create_vibrant_vaults:basic_shipping_containers"
-  ],
+  "disabledStackGroups": [],
   "stackGroupItemOrder": {},
   "emiOnlyInRecipeBook": false,
   "emiOnlyInRecipeBookState": false,

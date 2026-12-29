@@ -246,7 +246,7 @@ hash = "b6c85cb392f799ed932ffe8d6051f48a283a0df3f8674acf4f8d89341836e686"
 
 [[files]]
 file = "config/fml.toml"
-hash = "abdbe79e5f78f003b36ccdcb0b38052ce0af339e374bfb5920692dc831ad0299"
+hash = "22c79d0c34d91e923135d21a87095ad7a38a1530df286789b4a09e26b21cfc25"
 
 [[files]]
 file = "config/fungidelight-common.toml"
@@ -621,6 +621,14 @@ file = "config/yosbr/config/jade/jade.json"
 hash = "74084e0c361cc3ee766a2a3e00968fe31d3f7d9058b340f256c865d0fe227c3d"
 
 [[files]]
+file = "config/yosbr/config/jei/client/default/jei-client.ini"
+hash = "7d9643583144020e77a1ca21af12358e3b453a202509159ab41f7ecd7b59f914"
+
+[[files]]
+file = "config/yosbr/config/jei/client/recipe-category-sort-order.ini"
+hash = "7bbf3438c6fa899bf322432d57298a4d3e6fc122af11d7a03ef72eaf638e2d9d"
+
+[[files]]
 file = "config/yosbr/config/lambdynlights.toml"
 hash = "f5594f107cc37a50cd83d7371d3fb417366e50a2827e20ab0635a4676c924c18"
 
@@ -650,7 +658,7 @@ hash = "8246147b9a38490fb34f4dc1e6ebe82b07d5bb49707294afcbe79e389a70eabd"
 
 [[files]]
 file = "config/yosbr/config/remi/remi.json"
-hash = "bf3a0e2f812ec2d345fce91897822075955f7a7a2e5cc3d9541f803a7f47d5dc"
+hash = "9197a3acafca47939ca1bccffdf718bfda78c789ffdda455f741b23cc12de9be"
 
 [[files]]
 file = "config/yosbr/config/remi/stack_groups/bits_n_bobs/chairs.json"
