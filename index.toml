@@ -1,10 +1,6 @@
 hash-format = "sha256"
 
 [[files]]
-file = "config/accessories.json5"
-hash = "79cf562748d43fe12a0c398282d205be42f075fb8c7ed8c83e3f5654c71a5c47"
-
-[[files]]
 file = "config/accessories_compat.json5"
 hash = "7ddb79a2c30485cf2f8ae3c641b6cc48d4a75c7752010ec16f8b0a22b4ea9ae6"
 
@@ -591,6 +587,10 @@ hash = "1ee1fd658de489c7e2367197c6c829e3de5095eab952f44ebc9889c481a61a69"
 [[files]]
 file = "config/yosbr/config/MouseTweaks.cfg"
 hash = "4069ce1a439d8c37453c1b1e9f2037e0942674c7e48723a39b37eab245792ad4"
+
+[[files]]
+file = "config/yosbr/config/accessories.json5"
+hash = "c0148afd1259b88e1709d2cfa075589aa01e1ab1dcd4fc7685107d990d9787ae"
 
 [[files]]
 file = "config/yosbr/config/bathymetry.json5"

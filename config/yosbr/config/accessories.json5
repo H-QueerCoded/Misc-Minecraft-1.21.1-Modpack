@@ -36,11 +36,5 @@
 			"darkenedBrightness": 0.5,
 			"darkenedOpacity": 1.0
 		}
-	},
-	"modifiers": [
-		{
-			"slotType": "shoes",
-			"amount": -1
-		}
-	]
+	}
 }
