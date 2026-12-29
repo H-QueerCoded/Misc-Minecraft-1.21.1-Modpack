@@ -246,7 +246,7 @@ hash = "b6c85cb392f799ed932ffe8d6051f48a283a0df3f8674acf4f8d89341836e686"
 
 [[files]]
 file = "config/fml.toml"
-hash = "5d5065f9b4c35fec3d857422c8dd9edc3651800df10bdca5662087ee86b13ac7"
+hash = "abdbe79e5f78f003b36ccdcb0b38052ce0af339e374bfb5920692dc831ad0299"
 
 [[files]]
 file = "config/fungidelight-common.toml"
@@ -599,6 +599,10 @@ hash = "dbc79d95f1237de95b0eb1c0d32c993bd6d766d20e967a0992d1f3c7de6427ea"
 [[files]]
 file = "config/yosbr/config/biomemusic.json"
 hash = "a18d11bc9ed4996c86b1e6b461367312375ab14d8e3fb4709405c9d457d7737c"
+
+[[files]]
+file = "config/yosbr/config/blocks_previewer/default.json"
+hash = "4a4b07b9835bdc05e2972980c2ae8c154ec4336270fbd4cef06645994c952bc0"
 
 [[files]]
 file = "config/yosbr/config/craftingtweaks-common.toml"
