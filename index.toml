@@ -3306,11 +3306,6 @@ hash = "4e7957a021038ebf5a82186e96a173479bfb91b87a369db382d5957007fb9cfd"
 metafile = true
 
 [[files]]
-file = "mods/reliquified-artifacts.pw.toml"
-hash = "ec43f8771db8f39c8fda5def51c7d075ef6c7a2a4b17279267490f7eb5cb0255"
-metafile = true
-
-[[files]]
 file = "mods/repackaged.pw.toml"
 hash = "e12427fe073cf3c846c56560cff896b09101ba3c8f14c060f5f8c9934cc8f463"
 metafile = true
