@@ -3105,17 +3105,17 @@ metafile = true
 
 [[files]]
 file = "mods/oreganized-armament.pw.toml"
-hash = "56ed47474b92f8a369241b5fb51ee524196754ce91691b207bca96b7958f5025"
+hash = "d4e43e560dd0e49d7a0c12ff515ab4c5be1f2bb56818f6946366eac1b934bb1b"
 metafile = true
 
 [[files]]
 file = "mods/oreganized-core.pw.toml"
-hash = "770f33a32de717832274d413a4a886d47ea702ba2718c1bb8a7a3828e8ff634d"
+hash = "2218b2e0f0720fdcc552486ad5abfebc8e0af83c413e20f49af763360f11736d"
 metafile = true
 
 [[files]]
 file = "mods/oreganized-plumbum.pw.toml"
-hash = "2122c37308f3bf008bd7a1f6e8e0863beef7a267ab3aea9c3bf74cade084a184"
+hash = "f796a43d550c5017e93704f5d74c595dcc2cff6fe0865ba490d9df1221cc1357"
 metafile = true
 
 [[files]]

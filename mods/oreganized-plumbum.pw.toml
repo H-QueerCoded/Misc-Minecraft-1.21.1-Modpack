@@ -1,13 +1,13 @@
 name = "Oreganized Plumbum"
-filename = "Oreganized Plumbum 5.5.0+mc1.21.1.jar"
+filename = "Oreganized Plumbum 5.7.0+mc1.21.1.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/UnvPGmjo/versions/3HNofvlF/Oreganized%20Plumbum%205.5.0%2Bmc1.21.1.jar"
+url = "https://cdn.modrinth.com/data/UnvPGmjo/versions/NsLVMlew/Oreganized%20Plumbum%205.7.0%2Bmc1.21.1.jar"
 hash-format = "sha512"
-hash = "3fcead825befd849a1655d1dc05f4abfde2a45e1b76c8d55429b6728b8746945ea46edfeeec6c9bd3bfe45aaad9e07d585acba035805250dc8cb247d4a6575db"
+hash = "5c209e042be9708858b0b7f2cd738f12b2d422c03af204037183661104b067af084d8e8243d98c7fd40ebff527acd9e9fa21fa26930f703cb435f1147ac1b0aa"
 
 [update]
 [update.modrinth]
 mod-id = "UnvPGmjo"
-version = "3HNofvlF"
+version = "NsLVMlew"
