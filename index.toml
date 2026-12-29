@@ -3046,13 +3046,8 @@ hash = "69fd81f2cb5f07b073ac316d29d8bb5174ab18d563742dca9fdaae18ac6575bf"
 metafile = true
 
 [[files]]
-file = "mods/natures-delight.pw.toml"
-hash = "da7f4de25d9376a5ea8beac1b2b9a79c04b46e93e6754261acb1a8a1da69cd6f"
-metafile = true
-
-[[files]]
 file = "mods/natures-spirit.pw.toml"
-hash = "0a8f29f12290d91ad92eb2023c7b1497ee48fc21297281b32f39fceebdefa831"
+hash = "396d723b7cd83b0b391d19c9c9111591503f40c9530677ff5a8104bcff78f44a"
 metafile = true
 
 [[files]]
