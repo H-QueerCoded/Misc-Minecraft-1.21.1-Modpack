@@ -1,0 +1,6 @@
+[
+    {
+        "action": "remove",
+        "items": ["createdieselgenerators:oil_scanner", "createdieselgenerators:pumpjack_hole", "createdieselgenerators:pumpjack_bearing", "createdieselgenerators:pumpjack_crank", "createdieselgenerators:pumpjack_head", "createdieselgenerators:asphalt_block", "createdieselgenerators:asphalt_stairs", "createdieselgenerators:asphalt_slab"]
+    }
+]

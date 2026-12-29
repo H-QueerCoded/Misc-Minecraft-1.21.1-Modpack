@@ -1,0 +1,13 @@
+name = "Ratchel - Caverns & Chasms"
+filename = "ratchel-1.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/ssydorQs/versions/uVq7KpNg/ratchel-1.0.jar"
+hash-format = "sha512"
+hash = "c2b2d8a2826b5d84a13df544d3df7be2f97e5107e698163da6d31a110f243cc2b8526e0745ae3a78994b645f13d7d6bca555039ee03a89cd1fdaca8d6403f5c0"
+
+[update]
+[update.modrinth]
+mod-id = "ssydorQs"
+version = "uVq7KpNg"

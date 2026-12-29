@@ -1,0 +1,10 @@
+{
+  "type": "oritech:fuel_generator",
+  "fluidInput": {
+    "fluid": "#c:crude_oil",
+    "amount": 100
+  },
+  "time": 20,
+  "ingredients": [],
+  "results": []
+}

@@ -445,6 +445,10 @@ file = "config/reliable_backpacks.json"
 hash = "e4c429c30f11555ab87a28043d0d3a42521301c57081aeb340fecc34392700ea"
 
 [[files]]
+file = "config/reliable_remover/diesel.json"
+hash = "5e6b372bb06e3648d2ea4254dc4f5994fb4ec2d2f12335cf47033d0f2f476669"
+
+[[files]]
 file = "config/reliable_remover/end.json"
 hash = "581e8f2efd8edcc970e8a3dbe84d9af4ebd94132ae4fe54e134d6ec0436893e1"
 
@@ -972,7 +976,7 @@ hash = "e10c7f16134283d2399f6e8f8316f5f45f3b2ef9ae4f0510d71c52c2a92d17ef"
 
 [[files]]
 file = "datapacks/recipe-edits/data/c/tags/fluid/crude_oil.json"
-hash = "13627e071675c216cc1784c0198beda7a3453794895670c7f88340ae5b351ada"
+hash = "c2d5f2c764a1c1b8e0976336f185d2b21c2551d62a2d4259ac2a7322e5c77473"
 
 [[files]]
 file = "datapacks/recipe-edits/data/c/tags/item/foods/edible_when_placed.json"
@@ -1731,12 +1735,20 @@ file = "datapacks/recipe-edits/data/natures_delight/recipe/cooking/manakish.json
 hash = "ba47f374a5686ef839bdf8cf43f7a8552b597fb97e6873181b721502bef3f50c"
 
 [[files]]
+file = "datapacks/recipe-edits/data/nautec/data_maps/fluid/combustion_fuels.json"
+hash = "25ef169f07ae3e2d0cda52fcfa0d3b109a1c37d9d073ea7bd7c52ba8335c6c03"
+
+[[files]]
 file = "datapacks/recipe-edits/data/oreganized/recipe/lead_bolt.json"
 hash = "3234e54b3221c50938be1d60a0f08cc52a18295817a033380c51a633c7a0ef5f"
 
 [[files]]
 file = "datapacks/recipe-edits/data/oritech/recipe/foundry/alloy/electrum.json"
 hash = "65b9aae20029bbc299b2b6c620f990ef00b5a5cf5e7686d0cb12b83814ce1a47"
+
+[[files]]
+file = "datapacks/recipe-edits/data/oritech/recipe/fuelgen/crude.json"
+hash = "e70337f1cc9ca72ef253a33415431a1fa43fed79fe5d14675eb9bec01b63403e"
 
 [[files]]
 file = "datapacks/recipe-edits/data/railways/railways_liquid_fuel/biodiesel.json"
@@ -2103,11 +2115,6 @@ hash = "a14aa30b199bcc4fb3b382327be7cabb22ce03d8e780f68c3b8307136f0589d7"
 metafile = true
 
 [[files]]
-file = "mods/backport-copper-age.pw.toml"
-hash = "af9a5e8ab68afb107f5fd808b25171ce09096c98b6f5865d8b688ca3148cd516"
-metafile = true
-
-[[files]]
 file = "mods/badoptimizations.pw.toml"
 hash = "039e611740e4495025891315da7e89779e5aee9243591a6b06e2c02b36075abf"
 metafile = true
@@ -2205,6 +2212,11 @@ metafile = true
 [[files]]
 file = "mods/capybara-uam.pw.toml"
 hash = "9055c43562b43f3ef88ec4f2cfed533ff6253b8695e77a65a30de9f680e8f155"
+metafile = true
+
+[[files]]
+file = "mods/caverns-and-chasms.pw.toml"
+hash = "3c3ced2886d369947dec31ef33fb8e4027a688f640fd6eb34cc90ffff3a0a55d"
 metafile = true
 
 [[files]]
@@ -2393,11 +2405,6 @@ hash = "69ffa7abf1486f867d23ce48f304aff18bb2c19b2ac88ebc9bba927ab18665eb"
 metafile = true
 
 [[files]]
-file = "mods/crossroads.pw.toml"
-hash = "984c0c6c4b90e6ef22fd473c2a6dfcd27aef2f04d4b24c06598a78b871f15f18"
-metafile = true
-
-[[files]]
 file = "mods/cultural-delights.pw.toml"
 hash = "07405961487e4b3d3c094205097b204e4ac18b7205374813201d07a22f6f531c"
 metafile = true
@@ -2550,11 +2557,6 @@ metafile = true
 [[files]]
 file = "mods/entitytexturefeatures.pw.toml"
 hash = "d4d15ce3e1672fcab304cf971524023e3c099f86d67073921adffb6e2ac0d5d0"
-metafile = true
-
-[[files]]
-file = "mods/essentialsmod.pw.toml"
-hash = "79f9459660d5ad1d24632108b404f9f25e5d6ff4aa43b4c3c85abcdbddcc8044"
 metafile = true
 
 [[files]]
@@ -3250,6 +3252,11 @@ metafile = true
 [[files]]
 file = "mods/random-optimization.pw.toml"
 hash = "2cb5bc20f389afae0634d0c0e24a3a30d84f73aab8f518bb504edbc55cf191d1"
+metafile = true
+
+[[files]]
+file = "mods/ratchel-caverns-chasms.pw.toml"
+hash = "85a5497e4010c7ccc86b361899f6c2bb4a972c7b78ea847437db0517abfdf9f1"
 metafile = true
 
 [[files]]
