@@ -3,7 +3,6 @@
   "values": [],
   "remove": [
     "#artifacts:slot/face",
-    "goety:targeting_monocle",
-    "relics:piglin_mask"
+    "goety:targeting_monocle"
   ]
 }

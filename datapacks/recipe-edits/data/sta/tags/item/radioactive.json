@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "oritech:uranium_gem",
+    "oritech:uranium_pellet",
+    "oritech:small_uranium_pellet"
+  ]
+}
