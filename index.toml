@@ -2225,7 +2225,7 @@ metafile = true
 
 [[files]]
 file = "mods/clayworks.pw.toml"
-hash = "171914c4eb938f32813bc9449ca5dc90210b33b5b389b4c9f2d718b4e34df2f1"
+hash = "b24e888c800d9124881ee840fba35db76a7cb08123bd17e6304b2bcc6ad61574"
 metafile = true
 
 [[files]]
