@@ -3305,11 +3305,6 @@ hash = "077f5ac3091974852a9aa53b90e40b46995d44f4f155aba373ab66ba6c634e76"
 metafile = true
 
 [[files]]
-file = "mods/relics-mod.pw.toml"
-hash = "4e7957a021038ebf5a82186e96a173479bfb91b87a369db382d5957007fb9cfd"
-metafile = true
-
-[[files]]
 file = "mods/repackaged.pw.toml"
 hash = "e12427fe073cf3c846c56560cff896b09101ba3c8f14c060f5f8c9934cc8f463"
 metafile = true
