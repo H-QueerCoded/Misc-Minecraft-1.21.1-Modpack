@@ -2241,7 +2241,7 @@ metafile = true
 
 [[files]]
 file = "mods/caverns-and-chasms.pw.toml"
-hash = "3c3ced2886d369947dec31ef33fb8e4027a688f640fd6eb34cc90ffff3a0a55d"
+hash = "f55375a6d9789f0713f09388a37c3779745c86df25350c3fffc3211af661c50d"
 metafile = true
 
 [[files]]
