@@ -3145,7 +3145,7 @@ metafile = true
 
 [[files]]
 file = "mods/particle-effects.pw.toml"
-hash = "f0f705a89c898c2ce838675a33997c6c61fd69c152437518161266bb01e4b2c5"
+hash = "4f3a223de75e5f7f2554e3ae479295f24ddd4efcfab4610243c1fd3d638f063e"
 metafile = true
 
 [[files]]
