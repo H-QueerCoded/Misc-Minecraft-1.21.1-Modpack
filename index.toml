@@ -2824,6 +2824,11 @@ hash = "f6fe493b8dcf437ad91e0dcc0889715b90b495b2558e7506eaaaf6d69bfedd05"
 metafile = true
 
 [[files]]
+file = "mods/jei.pw.toml"
+hash = "6cd9f8d4fc77c5599f7337351349c6db518fd89df130e5898413aac309c9c06b"
+metafile = true
+
+[[files]]
 file = "mods/jukebox-playlists.pw.toml"
 hash = "08611d9551797cd6a5fc8c549ffd8622d029220313d7498dac6c68db9c069d46"
 metafile = true
@@ -3516,11 +3521,6 @@ metafile = true
 [[files]]
 file = "mods/titam-library.pw.toml"
 hash = "afddeef4bb73abc822c164360cb6c45d9e44157f3d43ac2adfd6650d895a9911"
-metafile = true
-
-[[files]]
-file = "mods/tmrv.pw.toml"
-hash = "40f7d1c072b54e11492e7774835901d4f5d757b01cac54947657695f580afd3a"
 metafile = true
 
 [[files]]
