@@ -2270,7 +2270,7 @@ metafile = true
 
 [[files]]
 file = "mods/contraption-lights.pw.toml"
-hash = "04721fe7db5c7e1586325cc56cec9c25b5d713ce7062a74f95e2df0b0c88001e"
+hash = "76f52f01d795e051e9ef2219d3b86b6d95d7e7c0ff65500df5cd3fe6c6bd18b8"
 metafile = true
 
 [[files]]
@@ -2325,7 +2325,7 @@ metafile = true
 
 [[files]]
 file = "mods/create-electro-energetics.pw.toml"
-hash = "d9da6eb607351b0667e98eca68ff3fe3e5106cded14cb9c089147528d2fc35bb"
+hash = "ffd293555eae6d7f2bad617d63e6f50b1eb8e04ed362e9a3766a7a4cfb8b2365"
 metafile = true
 
 [[files]]
