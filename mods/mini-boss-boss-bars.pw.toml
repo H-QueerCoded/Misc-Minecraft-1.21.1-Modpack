@@ -1,13 +1,13 @@
 name = "Mini-boss Boss Bars"
-filename = "Mini-boss Boss Bars 1.21.1 1.0.38.jar"
+filename = "Mini-boss Boss Bars 1.21.1 1.0.39.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/A8rzsSSb/versions/fYKIm9OQ/Mini-boss%20Boss%20Bars%201.21.1%201.0.38.jar"
+url = "https://cdn.modrinth.com/data/A8rzsSSb/versions/za1sNHBv/Mini-boss%20Boss%20Bars%201.21.1%201.0.39.jar"
 hash-format = "sha512"
-hash = "6315060bacf4ee71b0ee871f2e2c9ab678cce718a5f05958b99e864be481082b55249c6de9862699ffc841e38ae909da0931ae212f169c5a78cb5a842ad0b9b6"
+hash = "d1cfa8c2218da48cd87e504d2751269d1c982a3c2750e9733f65b07149170794c3b46b25724505d778cda1228bf238c7eab3bf84a786ff12db637504d2b9a676"
 
 [update]
 [update.modrinth]
 mod-id = "A8rzsSSb"
-version = "fYKIm9OQ"
+version = "za1sNHBv"

@@ -125,6 +125,7 @@
     "water_bottles_on_concrete": false,
     "leaves_support_blocks": false,
     "monsters_leave_boats": false,
+    "launching_pistons": false,
     "localized_boss_sounds": true,
     "private_advancement_messages": false
   },
@@ -138,7 +139,7 @@
     "chat_markdown": true,
     "cursor_feedback": true,
     "slot_highlight_behind_item": true,
-    "panorama_screenshot": true,
+    "panorama_screenshot": false,
     "panorama_resolution": 1024
   },
   "vanilla_visual": {
@@ -149,6 +150,7 @@
     "less_annoying_fire": true,
     "pixel_consistent_block_drops": false,
     "hide_own_effect_particles": true,
+    "procedural_lava": false,
     "smooth_light": false,
     "smooth_light_fade_out_only": false,
     "smooth_light_fade_speed": 2,

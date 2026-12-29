@@ -1,13 +1,13 @@
 name = "Retrorama"
-filename = "retrorama-neoforge-1.0.3+1.21.1.jar"
+filename = "retrorama-neoforge-1.1.0+1.21.1.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/f0thW4rr/versions/FxLZvYDk/retrorama-neoforge-1.0.3%2B1.21.1.jar"
+url = "https://cdn.modrinth.com/data/f0thW4rr/versions/nPnM2OaI/retrorama-neoforge-1.1.0%2B1.21.1.jar"
 hash-format = "sha512"
-hash = "01f75cdc4685b06ef33e134fba42db50b8d21cb57b22d8c43a6777151dfebaa19fe9d771b9ff2b20aee1c2d1bb7910365d713f24484ee75c7f9316a1ebc0d165"
+hash = "2b0c7e828efeeaa1844c9fbd86421c10137596abcb7e0e7b79ec641f25a0da35561b5e6dbb3adce7986ef1b7e8428c91b54602044c1b0332585bf4e6c9f96059"
 
 [update]
 [update.modrinth]
 mod-id = "f0thW4rr"
-version = "FxLZvYDk"
+version = "nPnM2OaI"

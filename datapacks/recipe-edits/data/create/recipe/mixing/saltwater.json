@@ -2,7 +2,7 @@
   "type": "create:mixing",
   "ingredients": [
     {
-      "tag": "c:dust/salt"
+      "tag": "c:dusts/salt"
     },
     {
       "type": "neoforge:single",

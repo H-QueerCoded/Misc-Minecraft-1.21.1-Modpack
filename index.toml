@@ -157,10 +157,6 @@ file = "config/clutter/clutterbestiary_config.json"
 hash = "6f22a48505a0b9b1de9b7331d83ad3b22c95ee73626b243351f2dd2846c67edd"
 
 [[files]]
-file = "config/copperagebackport.json"
-hash = "f71a73454fe686b435acf2028e5490de884980a13c7a298df38231c9e94b9998"
-
-[[files]]
 file = "config/craftingtweaks/grids/ie.json"
 hash = "19f314d04fe55f3b70762ea616f0b19e484ae5fe27c8e0152932008ab57f3dfe"
 
@@ -179,10 +175,6 @@ hash = "d5746ff6ec285a085e477f9d6dd5dcc6bb91db91b9db02139f2f63a3a76c86dd"
 [[files]]
 file = "config/createdieselgenerators-server.toml"
 hash = "938c4ab4c9745f96ba33bebbe30ace05893b79a788645c7080945eea686574d8"
-
-[[files]]
-file = "config/crossroads-server.toml"
-hash = "13ae3c86e4a13df263e9101a8e9554ffebbfc23dfedb04235bf68e4d440b1316"
 
 [[files]]
 file = "config/cupboard.json"
@@ -215,10 +207,6 @@ hash = "595963ecf869761b492bce6bde7eee09eaf52a7ab45788484272cd435b2bbc83"
 [[files]]
 file = "config/entity_texture_features.json"
 hash = "bd66edf9d1a72cd717bbe9b17b41ffd16963b089493e5ddae3d3ad69153105ba"
-
-[[files]]
-file = "config/essentials-server.toml"
-hash = "b4ed06783003490d0476f5a80db37f204ecc61e55da3bc0bb02e2e01a3cde0cd"
 
 [[files]]
 file = "config/everycomp-client.toml"
@@ -1019,6 +1007,10 @@ file = "datapacks/recipe-edits/data/create/recipe/mixing/brass_ingot.json"
 hash = "3ed49a23df1e49a582c5478e6ef68faf622c59598b94729cda7bbd79ec64cd77"
 
 [[files]]
+file = "datapacks/recipe-edits/data/create/recipe/mixing/saltwater.json"
+hash = "1c44a56e38deb09173db93cdc5648abd3689675c1bbbb1c10956cc3fd758ab74"
+
+[[files]]
 file = "datapacks/recipe-edits/data/create/recipe/railway_casing.json"
 hash = "e8349e63a4af1f066c6655de1255271c572247bba592475586ff28f2aca6fef0"
 
@@ -1151,10 +1143,6 @@ file = "datapacks/recipe-edits/data/hephaestus/recipe/smeltery/casting/basin/bra
 hash = "f0df2f140c63104c669c16e1caa44dd0f187db795e54882156e113a28277e63b"
 
 [[files]]
-file = "datapacks/recipe-edits/data/hephaestus/recipe/smeltery/casting/basin/bronze/block_cast.json"
-hash = "5c662e40e0f4eac52f2ec70d91a407097bb52f002999ed2bda966bf2d4a351e7"
-
-[[files]]
 file = "datapacks/recipe-edits/data/hephaestus/recipe/smeltery/casting/basin/constantan/block_cast.json"
 hash = "1cc99df0c41437147fb99db813bb7720d35e4afd32519412185efa940c87f789"
 
@@ -1217,14 +1205,6 @@ hash = "c4d1bc2ee404273bfbd22a49995c14a5ca5b328bf98d304f4429053789a78eda"
 [[files]]
 file = "datapacks/recipe-edits/data/hephaestus/recipe/smeltery/casting/table/brass/plate_cast.json"
 hash = "10d3b8483cf3a5d2014033d4a8d474d2c1f71543cc48c118c1f33d91511bd2f2"
-
-[[files]]
-file = "datapacks/recipe-edits/data/hephaestus/recipe/smeltery/casting/table/bronze/ingot_cast.json"
-hash = "dbab7b059204af8a81d57e72005a997d23a6dfaa7e2950f6cdf92d0a2fc77c9a"
-
-[[files]]
-file = "datapacks/recipe-edits/data/hephaestus/recipe/smeltery/casting/table/bronze/nugget_cast.json"
-hash = "fbaffa714c6a8c5f5fdb04ecb1ed0055375ebb6ad3de9a62f12f84ca88f5f1c3"
 
 [[files]]
 file = "datapacks/recipe-edits/data/hephaestus/recipe/smeltery/casting/table/constantan/ingot_cast.json"
@@ -1393,18 +1373,6 @@ hash = "08c859016dc0d2d8a2983130935be9d3b328b8fac2c1477b024efcd7641ac9c2"
 [[files]]
 file = "datapacks/recipe-edits/data/hephaestus/recipe/smeltery/melting/brass/plate.json"
 hash = "9fe8cf98ff852d37515735e54e849d8bc93a9ef6828e5fbc0db8c9aebfdb9027"
-
-[[files]]
-file = "datapacks/recipe-edits/data/hephaestus/recipe/smeltery/melting/bronze/block.json"
-hash = "cc74d7bd6dc4b52cf90cb8a46fb968a99f9fbabc252dcc892cd8f70454073642"
-
-[[files]]
-file = "datapacks/recipe-edits/data/hephaestus/recipe/smeltery/melting/bronze/ingot.json"
-hash = "99e20c540abe85aa56cb51fa73d96cdb6c07128201a6e67a1686a1388cc830f5"
-
-[[files]]
-file = "datapacks/recipe-edits/data/hephaestus/recipe/smeltery/melting/bronze/nugget.json"
-hash = "dfa52b38a85f9105b89ff1eca1d1e569368f9e5d83c3cf4079e0fea9dcf7e4a2"
 
 [[files]]
 file = "datapacks/recipe-edits/data/hephaestus/recipe/smeltery/melting/constantan/block.json"
@@ -1751,6 +1719,14 @@ file = "datapacks/recipe-edits/data/oritech/recipe/fuelgen/crude.json"
 hash = "e70337f1cc9ca72ef253a33415431a1fa43fed79fe5d14675eb9bec01b63403e"
 
 [[files]]
+file = "datapacks/recipe-edits/data/oritech/recipe/refinery/oilalt.json"
+hash = "93b75039bbe44fbfd5c2ccc82ecd868efbbfb62a7bf07b98991cee6a7dd5d5ad"
+
+[[files]]
+file = "datapacks/recipe-edits/data/oritech/recipe/refinery/oilbase.json"
+hash = "9a9209bbd27805cc8c72644dc19bb886dba00229c91a78c89e7b0a670929fb18"
+
+[[files]]
 file = "datapacks/recipe-edits/data/railways/railways_liquid_fuel/biodiesel.json"
 hash = "0241d3ad0c55da65b2d270f009823d375273e94a05b6b0cbe24e9b99ea9cfe8d"
 
@@ -1887,6 +1863,14 @@ file = "datapacks/recipe-edits/data/sol_valheim_reforged/tags/item/not_food.json
 hash = "2224a8988275567682e331d5c94d2ed3fdafcedbd58d6955328b95e8d267a0dc"
 
 [[files]]
+file = "datapacks/recipe-edits/data/sta/recipe/mixing/mineral_brine.json"
+hash = "93173565f7cc8c9e9a74fedb5be873e5bb1c0de72bfcb16a9aae9e683ade433d"
+
+[[files]]
+file = "datapacks/recipe-edits/data/sta/recipe/mixing/raw_zirconium.json"
+hash = "ef8ffd64774aaeabfd563d2c21514d2a35c3533fffbf38096ae13c21bebbbac3"
+
+[[files]]
 file = "datapacks/recipe-edits/data/vag/recipe/bolt.json"
 hash = "17bd23f0c28f716a1371d8b70a5cff7a25d16e5c74eb6c95f56cc50a318035fe"
 
@@ -1924,7 +1908,7 @@ hash = "74af4096272deb83b3abe82a97d9d70e41a33c9f9671979725b920c72a2851c9"
 
 [[files]]
 file = "datapacks/recipe-edits/pack.mcmeta"
-hash = "7bf967eba5a495d6d62ae363e67a064b3b97a2ca4c8defcb5a67fef1468bcc8f"
+hash = "3ab53928dc5e51ed34745595fe506f08d2bd1cab06bb45141ccb662bb046d879"
 
 [[files]]
 file = "kubejs/server_scripts/theurgy.js"
@@ -2021,7 +2005,7 @@ metafile = true
 
 [[files]]
 file = "mods/almostunified.pw.toml"
-hash = "3805fe2877cffdae5e7bf74d85069a2535daa39a0f3ed766755be49294a07680"
+hash = "3fd61ad58b5caa764fdfa5e6cbfbbd03d121b508dbc6158d36115cd77777e673"
 metafile = true
 
 [[files]]
@@ -2116,7 +2100,7 @@ metafile = true
 
 [[files]]
 file = "mods/badoptimizations.pw.toml"
-hash = "039e611740e4495025891315da7e89779e5aee9243591a6b06e2c02b36075abf"
+hash = "b6ded3d1fd7a2685f65ab5ffb8af22d79f44161344cd339952b4ef6a76cc935c"
 metafile = true
 
 [[files]]
@@ -2176,7 +2160,7 @@ metafile = true
 
 [[files]]
 file = "mods/blueprint.pw.toml"
-hash = "e3f767a62b5b4985d712d682917aad466b2dc5eacfbd9e4151194eb68be304f9"
+hash = "4f335f04d67f9792efb4bd5aa16dae10e00901935922916f69a0cbc11737cb72"
 metafile = true
 
 [[files]]
@@ -2241,7 +2225,7 @@ metafile = true
 
 [[files]]
 file = "mods/cloth-config.pw.toml"
-hash = "75181b55e0407d1fca1e2f346c6501f919f5109545990ddfb66db9cd1b771f8a"
+hash = "9ee624f820caf21d82e85b82e14834285db3191aa718c5eddb8df1e07f405b04"
 metafile = true
 
 [[files]]
@@ -2251,7 +2235,7 @@ metafile = true
 
 [[files]]
 file = "mods/collective.pw.toml"
-hash = "3e331904b85935623be0af57b1bd308778a6568e7a0556ef6f8c644b4380d864"
+hash = "6f3eff30e702ee9e35830f6cd050627d3e8128e8cca5ace0936f2d13fcdb6998"
 metafile = true
 
 [[files]]
@@ -2261,7 +2245,7 @@ metafile = true
 
 [[files]]
 file = "mods/compact-f3-plus.pw.toml"
-hash = "d4a5a34255f5e723741e37dd19b783750227cca73b61a5b8ebc4068f429c7d6a"
+hash = "0b83e7b4bb05be5c251a58af68e70ca084e82ded8aa7459e043c38450d9ed046"
 metafile = true
 
 [[files]]
@@ -2286,7 +2270,7 @@ metafile = true
 
 [[files]]
 file = "mods/control-freak.pw.toml"
-hash = "6a37a266257e0ec9ddb4fd56f2c3f5dfd9b495b2a047d51f71f0010c309d0a02"
+hash = "e2542f6dd64fab6b2a27bb209fa38c158e63d761f10ef970af516315e655c6fe"
 metafile = true
 
 [[files]]
@@ -2411,12 +2395,12 @@ metafile = true
 
 [[files]]
 file = "mods/cupboard.pw.toml"
-hash = "55f8f5c6152e6c0ceb79d38ca741910665754d1ce0755234b09318923e586e43"
+hash = "b3f22835a88837e84d2a37277a17c4e4078780bd06763947a8efd1b461da7199"
 metafile = true
 
 [[files]]
 file = "mods/curios.pw.toml"
-hash = "36debf7653e95a855b4fedacc19027cf2e01960fc0b6d55ef2ffbffbcb455690"
+hash = "9ba9429afe373ac3b955325120adfd18d5cb342db0f7e12fb7774839a05c587d"
 metafile = true
 
 [[files]]
@@ -2456,7 +2440,7 @@ metafile = true
 
 [[files]]
 file = "mods/deployer.pw.toml"
-hash = "fd2345d88ba04e8c77351bedd74160d050541af53d0e4afd227d033bdcedbc3c"
+hash = "c4670a77bf106b631d5eaa0338396593a2dcc725b7ff3ee43896b30485f09cc9"
 metafile = true
 
 [[files]]
@@ -2551,17 +2535,17 @@ metafile = true
 
 [[files]]
 file = "mods/entity-model-features.pw.toml"
-hash = "adcd983ec0c4db18922364042bc96ba9db4d2b69abdf2f46b069be775a09ee22"
+hash = "bb0d2b1dc28b9662539d7eec71663c085539f9ca3af289e217ce965d48f06a77"
 metafile = true
 
 [[files]]
 file = "mods/entitytexturefeatures.pw.toml"
-hash = "d4d15ce3e1672fcab304cf971524023e3c099f86d67073921adffb6e2ac0d5d0"
+hash = "b5407b55aaf6beaa5d999680e6728d3bbcc08243692820b7da69cc3ee6a31af0"
 metafile = true
 
 [[files]]
 file = "mods/every-compat.pw.toml"
-hash = "99857db04ebd4c6fedbff4dede7032163f15ecd355699b3a496018e87bb967c5"
+hash = "dda0d08b83516833f21cdb17f9b8589c65f0ad536c0611d83538f6f8ef1b35ae"
 metafile = true
 
 [[files]]
@@ -2646,7 +2630,7 @@ metafile = true
 
 [[files]]
 file = "mods/fusion-connected-textures.pw.toml"
-hash = "ed3ea4a28a0e9c706c4d69a9cec0211caa51883068a9df631c53176fc06a4096"
+hash = "b10ee8581376f3ca0cd8f9f9504af763b2a1bd63e863446c757c04a584f079fd"
 metafile = true
 
 [[files]]
@@ -2776,7 +2760,7 @@ metafile = true
 
 [[files]]
 file = "mods/in-control.pw.toml"
-hash = "d91f17217f22e7baa8fd0ab6c739c200980eab6e02a0a4135d02df2ea0195642"
+hash = "986cced3216e2c6970ef6c1b06dd6dd5cf32e585bc4d3bdfbcdfee3ae43d2e8b"
 metafile = true
 
 [[files]]
@@ -2811,7 +2795,7 @@ metafile = true
 
 [[files]]
 file = "mods/jei-multiblocks.pw.toml"
-hash = "2649d9273df4a10cceeec5ca5d051a929df04f13d46d5418e8c2f226628219bb"
+hash = "f6fe493b8dcf437ad91e0dcc0889715b90b495b2558e7506eaaaf6d69bfedd05"
 metafile = true
 
 [[files]]
@@ -2866,7 +2850,7 @@ metafile = true
 
 [[files]]
 file = "mods/ldlib.pw.toml"
-hash = "18bb860ec8bf2a8d7c6e621fc3cdbfad3c628590ec2f8d509c136ce14d89543f"
+hash = "b7eeb89c3a76e17f95989ad03277e84dc5f9cde3b1f5a645dd20aa473c70c97d"
 metafile = true
 
 [[files]]
@@ -2875,13 +2859,8 @@ hash = "583a335211bc3a21bb379394344b67d64bffea421e7f7942c254903e1d607814"
 metafile = true
 
 [[files]]
-file = "mods/legionary.pw.toml"
-hash = "65d2ca0c7dfe6f735be0236dce59d53f3b05b0cbb012054c9bb94ea0f75acc22"
-metafile = true
-
-[[files]]
 file = "mods/lets-do-foundation.pw.toml"
-hash = "eede425f26764e520d80d6d76f132b450eab91b1c3ac642b62f2e613444a3818"
+hash = "a5fe53a23602cdc809da62b0c273ab87f7c58c09cab98d9bffad387e3aca91e9"
 metafile = true
 
 [[files]]
@@ -2951,7 +2930,7 @@ metafile = true
 
 [[files]]
 file = "mods/mini-boss-boss-bars.pw.toml"
-hash = "6fb5c7f315ca6791561b16e2cb28e56bfd28eeb9dd189bd91175edf766f29a31"
+hash = "2c090ccdbcdd5eabb0eeb7e52819a98bf78e35dbc2a3be29d07d0cb775157dcd"
 metafile = true
 
 [[files]]
@@ -2976,7 +2955,7 @@ metafile = true
 
 [[files]]
 file = "mods/modonomicon.pw.toml"
-hash = "baffe975cc50a52d106aa2449dc539f000b339419f5527d85b7fc840efaf9cc1"
+hash = "12040990e5ee7698cebfc33cd6caf17937711534dc888031c730b4d09eda4d0a"
 metafile = true
 
 [[files]]
@@ -2991,7 +2970,7 @@ metafile = true
 
 [[files]]
 file = "mods/moonlight.pw.toml"
-hash = "bfd585d193a73549fd3276833f477a2405a2da45c8764f9ca38c6d3bc65a6b79"
+hash = "90d85a64c76220e48595775dc736d62e25a1525f79202e56f688862e7d34c5fb"
 metafile = true
 
 [[files]]
@@ -3016,7 +2995,7 @@ metafile = true
 
 [[files]]
 file = "mods/mossylib.pw.toml"
-hash = "6709b0b597696d356d737a21a1daaaff04dff783b4cd3d48dc9859466716f79d"
+hash = "fa922beaaa2ad54c05a819a6798b664bad0342f6bea8b752ab43ddb9b60de8d5"
 metafile = true
 
 [[files]]
@@ -3051,7 +3030,7 @@ metafile = true
 
 [[files]]
 file = "mods/myotus-lib.pw.toml"
-hash = "99d2c0db4de0b9558307c2452b7c775db2c63a5a61c0487b5298fac254d2ecd7"
+hash = "69fd81f2cb5f07b073ac316d29d8bb5174ab18d563742dca9fdaae18ac6575bf"
 metafile = true
 
 [[files]]
@@ -3071,7 +3050,7 @@ metafile = true
 
 [[files]]
 file = "mods/neoecoae.pw.toml"
-hash = "9ced212be5124b217f8ef61db930e5eb8e7a6e9af961bcc196627c3459a9ce54"
+hash = "bda8581e772f9b0b78d538bf9080e4cef47773f3f0f5be38a01f39197afe0c10"
 metafile = true
 
 [[files]]
@@ -3081,7 +3060,7 @@ metafile = true
 
 [[files]]
 file = "mods/not-enough-animations.pw.toml"
-hash = "fd84fcf376910b659fdfbcc2401aa545400b0d7c65834eb2fe22bae3a3c921c2"
+hash = "bd9f244c4ae7f088bc66811cbacfeb8e9d75eeaf1b61e2b0f696a11d49936b85"
 metafile = true
 
 [[files]]
@@ -3186,7 +3165,7 @@ metafile = true
 
 [[files]]
 file = "mods/player-animation-library.pw.toml"
-hash = "b58d160c5d2f7405e8e334f574c79138dcfcf80144d6e2b591d2c4748118553d"
+hash = "652ffdf99802d5de1dbf8a82c2d86dc95fe56cf8d6fd51642feb7a17d21e4e3a"
 metafile = true
 
 [[files]]
@@ -3296,12 +3275,12 @@ metafile = true
 
 [[files]]
 file = "mods/reliable-recipes.pw.toml"
-hash = "c7fd0b4ce21df64a841482004924bba6dd2f854b0373f89484ecdb5d3cece9b3"
+hash = "d45dc5828952ea353f9812f83fc815a09d9a61c0079081459f628b79cfed0c08"
 metafile = true
 
 [[files]]
 file = "mods/reliable-remover.pw.toml"
-hash = "8b0e53246b0d0770bfcc26d7f0283309bf0b5d8b2e9470475ed005c8e6a118eb"
+hash = "b792cbce45c41c44dc9fe922fd374f73c9625b3207b64963c3d65331f64ac765"
 metafile = true
 
 [[files]]
@@ -3346,7 +3325,7 @@ metafile = true
 
 [[files]]
 file = "mods/retrorama.pw.toml"
-hash = "cb0a41891907a43d1fa5d23fb594ba64e60129d4048b2028e4ae472556c071b6"
+hash = "9f9a9903cdbe62e30cb0aa0ccf03172263e13611408da455d7d3a77c815852bb"
 metafile = true
 
 [[files]]

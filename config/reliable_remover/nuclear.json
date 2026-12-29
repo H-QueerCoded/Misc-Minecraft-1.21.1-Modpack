@@ -1,0 +1,6 @@
+[
+    {
+        "action": "remove",
+        "items": ["sta:fluorite_ore", "sta:zirconium_ore"]
+    }
+]

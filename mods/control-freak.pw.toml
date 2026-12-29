@@ -1,13 +1,13 @@
 name = "Control Freak"
-filename = "control_freak-neoforge-1.21.1-1.3.0.jar"
+filename = "control_freak-neoforge-1.21.1-1.3.1.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/fhh8bEQn/versions/Fi5rpl9R/control_freak-neoforge-1.21.1-1.3.0.jar"
+url = "https://cdn.modrinth.com/data/fhh8bEQn/versions/XpwiJCPF/control_freak-neoforge-1.21.1-1.3.1.jar"
 hash-format = "sha512"
-hash = "2cdb96b45447c0b182e8eeaf2ed7675731a4440ac367373b97bc4832f31e6bffe86a7fc9fdb7660ffe8c08c7dffc833d407b7cbe13ce59b3260057bb099bfabf"
+hash = "46c139eb311effef45da9f6cc6cee2141ab29f6a10a6f8d699c3582f9b52d4de5bf9aa2f9a442dea35c61af5ccfcfd6c1c9f53e69876b8ff1b8477c4eb219b78"
 
 [update]
 [update.modrinth]
 mod-id = "fhh8bEQn"
-version = "Fi5rpl9R"
+version = "XpwiJCPF"
