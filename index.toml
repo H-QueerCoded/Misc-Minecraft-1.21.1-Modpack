@@ -3520,8 +3520,8 @@ hash = "afddeef4bb73abc822c164360cb6c45d9e44157f3d43ac2adfd6650d895a9911"
 metafile = true
 
 [[files]]
-file = "mods/tmrv-updated.pw.toml"
-hash = "925f66c4a11e59a86cd61c99d388a5655f57be74a3be95d33080514a3ff308db"
+file = "mods/tmrv.pw.toml"
+hash = "40f7d1c072b54e11492e7774835901d4f5d757b01cac54947657695f580afd3a"
 metafile = true
 
 [[files]]
