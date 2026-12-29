@@ -1,0 +1,68 @@
+{
+  "enableIncrementalPathfinding": true,
+  "incrementalPathfindingNodeBudget": 300,
+  "eggmorphTotalTicks": 1200.0,
+  "infectionMinTicks": 2400,
+  "infectionMaxTicks": 6000,
+  "maxHiveStructureBlocks": 4000,
+  "hiveBlocksPerSwing": 4,
+  "hiveTicksBetweenSwings": 2,
+  "hiveDepth": 44,
+  "hiveTargetEggs": 4,
+  "hiveEggsPerXenomorph": 1,
+  "hiveTargetPopulation": 8,
+  "hiveHostSearchRange": 48,
+  "enableAcidBlockBreaking": true,
+  "enableAcidItemBreaking": true,
+  "acidDestroySpeedMultiplier": 3,
+  "itemConfigs": {
+    "disableInfectionScannerTimeOutput": false,
+    "infectionScannerSoundVolume": 0.4
+  },
+  "blockConfigs": {
+    "enableResinBlockTicking": true,
+    "enableSmokeResinBurning": true
+  },
+  "entityConfigs": {
+    "ovomorphConfigs": {
+      "ovomorphHealth": 10.0,
+      "ovomorphArmor": 1.0,
+      "ovomorphArmorToughness": 0.0,
+      "ovomorphKnockbackRes": 0.0,
+      "ovomorphSearchRange": 6.0
+    },
+    "facehuggerConfigs": {
+      "facehuggerHealth": 20.0,
+      "facehuggerArmor": 1.0,
+      "facehuggerArmorToughness": 0.0,
+      "facehuggerKnockbackRes": 0.0,
+      "facehuggerAttachMaxTicks": 1200.0
+    },
+    "chestbursterConfigs": {
+      "chestbursterHealth": 30.0,
+      "chestbursterArmor": 1.0,
+      "chestbursterArmorToughness": 0.0,
+      "chestbursterKnockbackRes": 0.0,
+      "chestbursterFoodGrowthValue": 10.0
+    },
+    "xenomorphConfigs": {
+      "xenoHealth": 100.0,
+      "xenoArmor": 10.0,
+      "xenoArmorToughness": 3.0,
+      "xenoKnockbackRes": 1.0,
+      "xenoAttackDamage": 6.0,
+      "xenoHostileRange": 32.0,
+      "xenoExecuteChance": 0.25,
+      "xenoCarryToResinChance": 0.08,
+      "enableXenomorphItemSlap": false
+    },
+    "runnerConfigs": {
+      "runnerHealth": 100.0,
+      "runnerArmor": 10.0,
+      "runnerArmorToughness": 3.0,
+      "runnerKnockbackRes": 1.0,
+      "runnerAttackDamage": 6.0,
+      "runnerHostileRange": 32.0
+    }
+  }
+}

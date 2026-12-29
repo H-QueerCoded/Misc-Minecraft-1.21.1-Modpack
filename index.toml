@@ -409,6 +409,10 @@ file = "config/oritech-startup.toml"
 hash = "eb5b17c2b17acc99383268c8a74a8c2601bd94fcbf60b6583104ab9e53b2950a"
 
 [[files]]
+file = "config/ovomorphosis.json"
+hash = "30f796eb6a3487a44d3cbfa3186b0853fdf961f11aae5a104c475fb0ff4b53b0"
+
+[[files]]
 file = "config/productivebees-server.toml"
 hash = "46c2ceafd884b76238353c9eddb7a85f5bfd6ce664d615ae06bd003b7eb931bd"
 
@@ -3137,7 +3141,7 @@ metafile = true
 
 [[files]]
 file = "mods/ovomorphosis.pw.toml"
-hash = "7c2d5e71f9cab7d0c76451da66530990c0f6834f01850e6c39f9a5393705fcda"
+hash = "0e48da553c336aa96ce220e6f96342cda871dc8b66cb4aee497bc23cd6ce8f7e"
 metafile = true
 
 [[files]]
