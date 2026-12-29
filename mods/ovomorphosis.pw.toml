@@ -1,0 +1,13 @@
+name = "Ovomorphosis"
+filename = "ovomorphosis-neoforge-1.21.1-1.1.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/IR4ZQziX/versions/IGxgVyDQ/ovomorphosis-neoforge-1.21.1-1.1.2.jar"
+hash-format = "sha512"
+hash = "f883a466250761a9b28aab1be1dfe0e3561c60a1fb227b00d34b856aa0a5c79ca75a1ae59da0399b55615e8436bf1e7cec151bf2ce36a046e1bf97a26b999fdc"
+
+[update]
+[update.modrinth]
+mod-id = "IR4ZQziX"
+version = "IGxgVyDQ"
