@@ -218,7 +218,7 @@ hash = "dc0aadfc6e629d2044081da3f8aedc4785efd23cbd78da1dc26cc90183c96fc2"
 
 [[files]]
 file = "config/everycomp-entries.toml"
-hash = "a16e98dcfe8ccd79a05cbf714f7e10675e4a2cff589dd98d30c53324479ac4e8"
+hash = "12bd9e22f15697d504162a148e664de17da5e61e9e4bca21088413ac8bd17434"
 
 [[files]]
 file = "config/experience_obliterator.json"
@@ -418,7 +418,7 @@ hash = "8bddb5b165a483b32ae500bf42501474fd0084115664221c5fb578540b1155ae"
 
 [[files]]
 file = "config/quark-common.toml"
-hash = "f10fb7f4796a4823e4999bea1ed890fa0a630e5aa9b1ad1b4d5af9b63e98f42b"
+hash = "44493706a2aee3b20ef25647908c43dd74b069712ad00d295e572e3100ab0aa9"
 
 [[files]]
 file = "config/reachbehind-server.toml"
@@ -446,11 +446,19 @@ hash = "929969b16f7b07c7ce1b85f46746de201da48b6372d9c1605c5d8b7eddc4f233"
 
 [[files]]
 file = "config/reliable_remover/mods.json"
-hash = "54b155c9785f658bbac4eecccd5b5ff14ca03dc53655a43fd8f0cd4aeca21bbc"
+hash = "40ab5194e94e377ff584ca81fdf082f39e7f6815a03b717057ac22492a314dc1"
+
+[[files]]
+file = "config/reliable_remover/nuclear.json"
+hash = "42fb8bdb6fab322d2cbbc40a7cebe435782b28ef93acc752a3e46cfd1184a50b"
+
+[[files]]
+file = "config/reliable_remover/tools.json"
+hash = "0e2175042cab85b496390ab5e42672d3db20a80b5594cfb46666690899f8fa33"
 
 [[files]]
 file = "config/reliable_remover/wood.json"
-hash = "4f5b847583895026a7da7af28ec1287e3593ec51c6c649d4da0fae8712df3fa5"
+hash = "c5ffb873bfca3ef6b7f9f3c53c03baa55e34a58934a80c48d21c8b1b2b8966d4"
 
 [[files]]
 file = "config/reliable_replacer/end.json"
@@ -573,6 +581,10 @@ file = "config/witherreincarnated/common.toml"
 hash = "7a7d8a05baff160c978e50e235b5a2d634ed16ee837d859834364b8ec775ebdb"
 
 [[files]]
+file = "config/woodworks-common.toml"
+hash = "1ee1fd658de489c7e2367197c6c829e3de5095eab952f44ebc9889c481a61a69"
+
+[[files]]
 file = "config/yosbr/config/MouseTweaks.cfg"
 hash = "4069ce1a439d8c37453c1b1e9f2037e0942674c7e48723a39b37eab245792ad4"
 
@@ -606,7 +618,7 @@ hash = "f5594f107cc37a50cd83d7371d3fb417366e50a2827e20ab0635a4676c924c18"
 
 [[files]]
 file = "config/yosbr/config/modulation.json"
-hash = "8642fd83d4c24f1f8bf973fd42d25d5fa5ec6ebf8a03166a814a371ff59367de"
+hash = "84385f1aa23672b6dc3c51bb1e7a597312300a8b6981bfdbceff35e0ca4632e1"
 
 [[files]]
 file = "config/yosbr/config/obe.json"
@@ -3616,6 +3628,11 @@ metafile = true
 [[files]]
 file = "mods/wither-reincarnated.pw.toml"
 hash = "4c763ea5adfeb8f39d057c499ae5ace236c2e3691e2f48a38461aaf73983ea53"
+metafile = true
+
+[[files]]
+file = "mods/woodworks.pw.toml"
+hash = "9b4762398a869c1a2ccd2977a10f102f4fa272fda660c73ccae0ab19f90f1160"
 metafile = true
 
 [[files]]

@@ -44,6 +44,12 @@
 			mahogany = true
 			saxaul = true
 
+		[types.wood_type.createdieselgenerators]
+			chip_wood = false
+
+		[types.wood_type.caverns_and_chasms]
+			azalea = true
+
 		[types.leaves_type.windswept]
 			holly = true
 			chestnut = true
@@ -126,7 +132,7 @@
 			gingerbread = false
 
 		[types.stone_type.modestmasonry]
-			cement = true
+			cement = false
 
 		[types.stone_type.create]
 			limestone = true
@@ -189,6 +195,12 @@
 			chert = true
 			kaolin = false
 
+		[types.stone_type.caverns_and_chasms]
+			sugilite = true
+			cylindrite = true
+			cassiterite = true
+			rhyolite = true
+
 		[types.cake.vanilladelight]
 			carrot_cake = true
 			honey_cake = true
@@ -221,9 +233,16 @@
 			magenta_paper_lantern = true
 			pink_paper_lantern = true
 
-		[types.lantern.legionary]
-			golden_lantern = true
-			golden_soul_lantern = true
+		[types.lantern.caverns_and_chasms]
+			cupric_lantern = true
+			copper_lantern = true
+			exposed_copper_lantern = true
+			weathered_copper_lantern = true
+			oxidized_copper_lantern = true
+			waxed_copper_lantern = true
+			waxed_exposed_copper_lantern = true
+			waxed_weathered_copper_lantern = true
+			waxed_oxidized_copper_lantern = true
 
 		[entries.wood_type.farmersdelight]
 			cabinet = true
@@ -231,8 +250,8 @@
 		[entries.wood_type.quark]
 			vertical_planks = true
 			post = true
-			trapped_chest = true
-			bookshelf = true
+			trapped_chest = false
+			bookshelf = false
 			chest = true
 			stripped_post = true
 			ladder = true
@@ -271,12 +290,23 @@
 			desk_chair = true
 			grandfather_clock = true
 
-		[entries.wood_type.copperagebackport]
-			shelf = true
+		[entries.wood_type.woodworks]
+			trapped_chest = false
+			boards = true
+			chest = false
+			closet = false
+			beehive = true
+			bookshelf = true
+			chiseled_bookshelf = true
+			trapped_closet = false
+			ladder = false
 
 		[entries.leaves_type.quark]
 			hedge = true
 			leaf_carpet = false
+
+		[entries.leaves_type.woodworks]
+			leaf_pile = false
 
 		[entries.stone_type.quark]
 			polished_vertical_slab = false

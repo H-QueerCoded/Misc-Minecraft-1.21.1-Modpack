@@ -11,6 +11,6 @@
     },
     {
         "action": "remove",
-        "items": ["goety:pine_boat", "goety:pine_chest_boat", "goety:pine_planks", "goety:pine_fence_gate", "goety:pine_leaves", "goety:pine_log", "goety:stripped_pine_log", "goety:pine_wood", "goety:stripped_pine_wood", "goety:pine_stairs", "goety:pine_pressure_plate", "goety:pine_trapdoor", "goety:pine_button", "goety:pine_door", "goety:pine_bookshelf", "goety:pine_hanging_sign", "goety:pine_chest", "goety:trapped_pine_chest", "goety:pine_sapling", "goety:pine_sign"]
+        "items": ["goety:pine_boat", "goety:pine_chest_boat", "goety:pine_planks", "goety:pine_fence_gate", "goety:pine_leaves", "goety:pine_log", "goety:stripped_pine_log", "goety:pine_wood", "goety:stripped_pine_wood", "goety:pine_stairs", "goety:pine_pressure_plate", "goety:pine_trapdoor", "goety:pine_button", "goety:pine_door", "goety:pine_bookshelf", "goety:pine_hanging_sign", "goety:pine_chest", "goety:trapped_pine_chest", "goety:pine_sapling", "goety:pine_sign", "woodworks:sawmill", "productivebees:advanced_quark_blossom_beehive", "productivebees:advanced_quark_azalea_beehive", "productivebees:expansion_box_quark_azalea", "productivebees:expansion_box_quark_blossom"]
     }
 ]

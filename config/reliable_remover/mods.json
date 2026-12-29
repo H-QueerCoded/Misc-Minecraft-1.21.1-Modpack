@@ -1,6 +1,6 @@
 [
     {
         "action": "remove",
-        "mod": "myotus"
+        "mods": ["myotus", "modulation"]
     }
 ]
