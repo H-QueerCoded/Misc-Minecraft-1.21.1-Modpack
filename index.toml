@@ -3630,6 +3630,11 @@ hash = "9b4762398a869c1a2ccd2977a10f102f4fa272fda660c73ccae0ab19f90f1160"
 metafile = true
 
 [[files]]
+file = "mods/workshop-for-handsome-adventurer.pw.toml"
+hash = "4e7be023ea35ad0f284993dbd576184f42793de06da6b352c7bc893ff5773443"
+metafile = true
+
+[[files]]
 file = "mods/yacl.pw.toml"
 hash = "539f362e9e192cf3b2813e0dfdfc51a5e6814129c6e82a9733842529beea6242"
 metafile = true
