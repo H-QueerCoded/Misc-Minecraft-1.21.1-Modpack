@@ -2170,7 +2170,7 @@ metafile = true
 
 [[files]]
 file = "mods/bns-chiseled-enchanting.pw.toml"
-hash = "6a0f58a08c3784cc67a375dff0446aa83a1e2a75bde0a342aa3cd62547f27263"
+hash = "26d5e7ee09ad8715a0ad4697d5f2868fa70a6f2c8910582219415e102773d683"
 metafile = true
 
 [[files]]
@@ -2506,11 +2506,6 @@ metafile = true
 [[files]]
 file = "mods/emi.pw.toml"
 hash = "67bb77eae0b644960be3b1074178ceb5d54facbb42f326981b9d94625238a54a"
-metafile = true
-
-[[files]]
-file = "mods/enchantment-library-standalone.pw.toml"
-hash = "dba50a64df0a868a2795df0a0617daf0b2c5fe1204e681cee8d85ff9d8052dd2"
 metafile = true
 
 [[files]]
