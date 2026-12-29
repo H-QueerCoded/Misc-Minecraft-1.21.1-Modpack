@@ -3266,6 +3266,11 @@ hash = "c3bc016853749a6e910c720e31c002c981dfd7e1f462f78db95f4abd1ab63f9e"
 metafile = true
 
 [[files]]
+file = "mods/refined-mod-compat.pw.toml"
+hash = "8dda7f7f8284cfb637e2f5c79d0f4715813edf05f084d19fc9d0f8e4313d3db9"
+metafile = true
+
+[[files]]
 file = "mods/reimagined-trims.pw.toml"
 hash = "f05a09c3f9c0245888c5ebddc87e334943004d78973eb6bbc3146e97a6234f32"
 metafile = true
