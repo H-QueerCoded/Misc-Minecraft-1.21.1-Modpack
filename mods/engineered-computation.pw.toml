@@ -3,11 +3,11 @@ filename = "engineered_computation-2.1.jar"
 side = "both"
 
 [download]
-hash-format = "sha1"
-hash = "0f2d9a98d671c37325a14ef47442cacee8fac45a"
-mode = "metadata:curseforge"
+url = "https://cdn.modrinth.com/data/w1HRrE5g/versions/ANb2dsT2/engineered_computation-2.1.jar"
+hash-format = "sha512"
+hash = "703dee025fd49f1dd6910f2ef579d20ceaf54635044c197e17f6b509869998a0eb4f653224b9670653e45b41824c1def96b95678b65a7ec82697f53ab94bcbb2"
 
 [update]
-[update.curseforge]
-file-id = 10694603
-project-id = 1733770
+[update.modrinth]
+mod-id = "w1HRrE5g"
+version = "ANb2dsT2"

@@ -2615,7 +2615,7 @@ metafile = true
 
 [[files]]
 file = "mods/engineered-computation.pw.toml"
-hash = "1efb1867a7fa1d242d2f5b15e490dd6a82558ec6414c8633666b798639128b19"
+hash = "2884c6b3e25f679d72b3a35cf0b243e185da18d11a015493f620312d9d971097"
 metafile = true
 
 [[files]]
