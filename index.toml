@@ -1999,11 +1999,6 @@ file = "kubejs/startup_scripts/sulfurs.js"
 hash = "5f6e18bc40ac2e957007afabb08b58d20f4c359d9733ef74ca9de52da9e21c8f"
 
 [[files]]
-file = "mods/0pack2reload.pw.toml"
-hash = "05609721e7b08d0bd8f29296c68dd0927148a15f315970d629c1fca3f375e7f0"
-metafile = true
-
-[[files]]
 file = "mods/accessible-step.pw.toml"
 hash = "0a29963989ee266df0d14affbab7b080e48e1d03630c242edd3e32e19ced44eb"
 metafile = true
