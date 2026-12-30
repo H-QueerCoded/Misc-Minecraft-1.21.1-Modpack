@@ -9,7 +9,7 @@ hash = "10aefe6d3943358fc9312fe7d599ae6e9465175f5c284d3aa5856ca15587e65f"
 
 [versions]
 minecraft = "1.21.1"
-neoforge = "21.1.268"
+neoforge = "21.1.269"
 
 [options]
 datapack-folder = "datapacks"
