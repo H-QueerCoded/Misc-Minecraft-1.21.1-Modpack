@@ -5,6 +5,6 @@
 	#Generate fluorite deposits.
 	fluorite = false
 	#Generate zirconium deposits.
-	zirconium = false
+	zirconium = true
 	#Generate large pegmatite deposits with granite bands and scattered uranium ore.
 	pegmatite = true

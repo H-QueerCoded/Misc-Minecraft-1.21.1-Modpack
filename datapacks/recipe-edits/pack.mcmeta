@@ -98,8 +98,8 @@
         "path": "recipe/smelting/zirconium_ingot.*"
       },
       {
-        "namespace": "sta",
-        "path": "recipe/blasting/zirconium_ingot_from_raw_zirconium"
+      	"namespace": "alloyed",
+      	"path": "recipe/(forging|mechanical_crafting|mixing)/.*"
       }
     ]
   }

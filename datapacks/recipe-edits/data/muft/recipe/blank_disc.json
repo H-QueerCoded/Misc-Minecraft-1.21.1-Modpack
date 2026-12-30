@@ -10,9 +10,8 @@
     }
   },
   "pattern": [
-    " G ",
-    "GPG",
-    " G "
+    "P",
+    "G"
   ],
   "result": {
     "count": 1,

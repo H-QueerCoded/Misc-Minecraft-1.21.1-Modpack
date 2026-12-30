@@ -1,0 +1,6 @@
+[
+    {
+        "action": "remove",
+        "items": ["woodworks:sawmill", "alloyed:forge"]
+    }
+]

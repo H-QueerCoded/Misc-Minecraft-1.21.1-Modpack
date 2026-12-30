@@ -6,7 +6,7 @@ hash = "7ddb79a2c30485cf2f8ae3c641b6cc48d4a75c7752010ec16f8b0a22b4ea9ae6"
 
 [[files]]
 file = "config/advancementdisable.toml"
-hash = "f762f914749392156d59f310b641929307de2f6c2238be90f112b06c1549e1b1"
+hash = "1e04b0a045147f86c56bb130de07c20625ca60b9c8927a6d59c0826184c5b9fc"
 
 [[files]]
 file = "config/ae2-common.toml"
@@ -433,6 +433,10 @@ file = "config/reliable_backpacks.json"
 hash = "e4c429c30f11555ab87a28043d0d3a42521301c57081aeb340fecc34392700ea"
 
 [[files]]
+file = "config/reliable_remover/crafting_methods.json"
+hash = "17b20c7146de864179e76e93765c802beb4576a0e67bbde79d8164229684a0c2"
+
+[[files]]
 file = "config/reliable_remover/diesel.json"
 hash = "5e6b372bb06e3648d2ea4254dc4f5994fb4ec2d2f12335cf47033d0f2f476669"
 
@@ -449,16 +453,16 @@ file = "config/reliable_remover/mods.json"
 hash = "40ab5194e94e377ff584ca81fdf082f39e7f6815a03b717057ac22492a314dc1"
 
 [[files]]
-file = "config/reliable_remover/nuclear.json"
-hash = "42fb8bdb6fab322d2cbbc40a7cebe435782b28ef93acc752a3e46cfd1184a50b"
+file = "config/reliable_remover/steel.json"
+hash = "234cdf240c45bc30ab92f65667c4a0f3e6161743d6f92db04ecbabf5c4559374"
 
 [[files]]
 file = "config/reliable_remover/tools.json"
-hash = "0e2175042cab85b496390ab5e42672d3db20a80b5594cfb46666690899f8fa33"
+hash = "9fdfa520c2c01dcc350d421079be13b2c599c9cf3e847ed3800ca97f228b6d46"
 
 [[files]]
 file = "config/reliable_remover/wood.json"
-hash = "c5ffb873bfca3ef6b7f9f3c53c03baa55e34a58934a80c48d21c8b1b2b8966d4"
+hash = "3f9b8460bf59fcb4d80121046fb3203556ea1d7fc7a1eab397d8473875430104"
 
 [[files]]
 file = "config/reliable_replacer/end.json"
@@ -514,7 +518,7 @@ hash = "51dc96d32f25dc7f10f7137975ec229051a2be05b618dfe1bd2277cd0c3f4f4b"
 
 [[files]]
 file = "config/sta-worldgen.toml"
-hash = "5be6821ec6dbf4816c2f4bfae8e436d36799a162fee7fee1dbc18bb03108bb5f"
+hash = "e8055e74ba67ff97961f52afe767099f12919a096e42f6934da1de8cbdfe83f7"
 
 [[files]]
 file = "config/stoneworks-common.toml"
@@ -984,7 +988,11 @@ hash = "37435fbc516f3c875f675b01073631cae07a8a15520783bf192c94f27180c1d7"
 
 [[files]]
 file = "datapacks/recipe-edits/data/alexsmobs/recipe/shield_of_the_deep.json"
-hash = "a862850e488cbefc69dc4a1b9b23fcde372b0ca9b85f50d9d8b6043a650d8d07"
+hash = "2e5f8761144a5eccf482143d76591f2faa848d6b25c371f116757dc4aff3bf53"
+
+[[files]]
+file = "datapacks/recipe-edits/data/alexsmobs/recipe/skelewag_sword.json"
+hash = "297e2155ce0aa16105e5220704d4cad94dbb52eddde4bea68ed361d40c22c7ec"
 
 [[files]]
 file = "datapacks/recipe-edits/data/alexsmobs/tags/entity_type/giant_squid_targets.json"
@@ -993,6 +1001,18 @@ hash = "4faf3f63e3aefffdcbd302c0897f9564fe567a04b23e040dc8eaf4cf1173fe64"
 [[files]]
 file = "datapacks/recipe-edits/data/alexsmobs/tags/entity_type/mimic_octopus_fears.json"
 hash = "e10c7f16134283d2399f6e8f8316f5f45f3b2ef9ae4f0510d71c52c2a92d17ef"
+
+[[files]]
+file = "datapacks/recipe-edits/data/alloyed/recipe/crafting/copper_knife.json"
+hash = "da75f863b03a6b379e55b5c8ff47e6ccd509012d5e86c2b3f9f9ef54d29f9833"
+
+[[files]]
+file = "datapacks/recipe-edits/data/alloyed/recipe/crafting/locked_steel_door.json"
+hash = "aecf392d55d413b00535e8956e8a2c7ce3a9fab3001054aedb606e5d1e7fc336"
+
+[[files]]
+file = "datapacks/recipe-edits/data/alloyed/recipe/crafting/steel_knife.json"
+hash = "01c76eb129d31f302d072ab55d595f3c0813b2343e3b8da319955d2db376011f"
 
 [[files]]
 file = "datapacks/recipe-edits/data/c/tags/fluid/crude_oil.json"
@@ -1175,6 +1195,10 @@ file = "datapacks/recipe-edits/data/hephaestus/recipe/smeltery/casting/basin/bra
 hash = "f0df2f140c63104c669c16e1caa44dd0f187db795e54882156e113a28277e63b"
 
 [[files]]
+file = "datapacks/recipe-edits/data/hephaestus/recipe/smeltery/casting/basin/bronze/block_cast.json"
+hash = "a881f84019f73f7f2bd0d72c0c7a4b62ef1544e930a5277e21b5fd2fcb05f140"
+
+[[files]]
 file = "datapacks/recipe-edits/data/hephaestus/recipe/smeltery/casting/basin/constantan/block_cast.json"
 hash = "1cc99df0c41437147fb99db813bb7720d35e4afd32519412185efa940c87f789"
 
@@ -1237,6 +1261,14 @@ hash = "c4d1bc2ee404273bfbd22a49995c14a5ca5b328bf98d304f4429053789a78eda"
 [[files]]
 file = "datapacks/recipe-edits/data/hephaestus/recipe/smeltery/casting/table/brass/plate_cast.json"
 hash = "10d3b8483cf3a5d2014033d4a8d474d2c1f71543cc48c118c1f33d91511bd2f2"
+
+[[files]]
+file = "datapacks/recipe-edits/data/hephaestus/recipe/smeltery/casting/table/bronze/ingot_cast.json"
+hash = "d58185b7349eecf0e4a5789e436b856a03759a4ea3804957629f4e379bd47e8e"
+
+[[files]]
+file = "datapacks/recipe-edits/data/hephaestus/recipe/smeltery/casting/table/bronze/nugget_cast.json"
+hash = "d0dbb2acd1aec4e701f3c60f46b35ead53e624c419506999b2a5bed11c0146fe"
 
 [[files]]
 file = "datapacks/recipe-edits/data/hephaestus/recipe/smeltery/casting/table/constantan/ingot_cast.json"
@@ -1405,6 +1437,18 @@ hash = "08c859016dc0d2d8a2983130935be9d3b328b8fac2c1477b024efcd7641ac9c2"
 [[files]]
 file = "datapacks/recipe-edits/data/hephaestus/recipe/smeltery/melting/brass/plate.json"
 hash = "9fe8cf98ff852d37515735e54e849d8bc93a9ef6828e5fbc0db8c9aebfdb9027"
+
+[[files]]
+file = "datapacks/recipe-edits/data/hephaestus/recipe/smeltery/melting/bronze/block.json"
+hash = "cc74d7bd6dc4b52cf90cb8a46fb968a99f9fbabc252dcc892cd8f70454073642"
+
+[[files]]
+file = "datapacks/recipe-edits/data/hephaestus/recipe/smeltery/melting/bronze/ingot.json"
+hash = "99e20c540abe85aa56cb51fa73d96cdb6c07128201a6e67a1686a1388cc830f5"
+
+[[files]]
+file = "datapacks/recipe-edits/data/hephaestus/recipe/smeltery/melting/bronze/nugget.json"
+hash = "dfa52b38a85f9105b89ff1eca1d1e569368f9e5d83c3cf4079e0fea9dcf7e4a2"
 
 [[files]]
 file = "datapacks/recipe-edits/data/hephaestus/recipe/smeltery/melting/constantan/block.json"
@@ -1716,7 +1760,7 @@ hash = "3e857ab8fdd5e3689ed8a7f0e89450f78432873d814920f9ce8ddff947a097f3"
 
 [[files]]
 file = "datapacks/recipe-edits/data/muft/recipe/blank_disc.json"
-hash = "2435764b925e26a55c61d277308108d8b4d8ed4d93d75a80fee8ced4bc3257bc"
+hash = "5f6829f3c5f85856583551a0d4dac6d6a29e50ee7432a5ac48ef82ca62a83b9e"
 
 [[files]]
 file = "datapacks/recipe-edits/data/natures_delight/recipe/cooking/cocada.json"
@@ -1944,7 +1988,7 @@ hash = "74af4096272deb83b3abe82a97d9d70e41a33c9f9671979725b920c72a2851c9"
 
 [[files]]
 file = "datapacks/recipe-edits/pack.mcmeta"
-hash = "3ab53928dc5e51ed34745595fe506f08d2bd1cab06bb45141ccb662bb046d879"
+hash = "0c636a1dce54b632b4ca2652d37e764340cc98487da56b37d50c800001c6f385"
 
 [[files]]
 file = "kubejs/server_scripts/theurgy.js"
@@ -2347,6 +2391,11 @@ metafile = true
 [[files]]
 file = "mods/create-accessories-compat.pw.toml"
 hash = "f590495e4172232ee17436ca97e530fb6fe9c62a2fc3abad91eda799edefcb07"
+metafile = true
+
+[[files]]
+file = "mods/create-alloyed.pw.toml"
+hash = "d8ce3658ec0bcc86df8204e85706504f5a5866b1284be908039ff01b18e85e20"
 metafile = true
 
 [[files]]

@@ -1,16 +1,19 @@
 {
   "type": "minecraft:crafting_shaped",
   "pattern": [
-    "TTT",
+    "SSS",
     "PHP",
     "TPT"
   ],
   "key": {
     "T": {
-      "item": "friendsandfoes:barnacle_tooth"
+      "item": "unusualfishmod:lobster_spike"
+    },
+    "S": {
+      "item": "unusualfishmod:ripper_tooth"
     },
     "P": {
-      "item": "minecraft:prismarine_bricks"
+      "item": "nautec:chitin_plate"
     },
     "H": {
       "item": "minecraft:heart_of_the_sea"

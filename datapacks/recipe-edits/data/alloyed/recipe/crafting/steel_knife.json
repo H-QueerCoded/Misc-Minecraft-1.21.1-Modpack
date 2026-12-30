@@ -1,0 +1,19 @@
+{
+  "key": {
+    "m": {
+      "tag": "c:ingots/steel"
+    },
+    "s": {
+      "item": "minecraft:stick"
+    }
+  },
+  "pattern": [
+    "m",
+    "s"
+  ],
+  "result": {
+    "id": "alloyed:steel_knife"
+  },
+  "category": "equipment",
+  "type": "minecraft:crafting_shaped"
+}

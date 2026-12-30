@@ -1,0 +1,6 @@
+[
+    {
+        "action": "remove",
+        "items": ["alloyed:steel_door", "alloyed:steel_trapdoor", "alloyed:steel_ladder"]
+    }
+]
