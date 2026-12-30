@@ -112,7 +112,7 @@
 	"More Potted Plants" = true
 	"Nether Brick Fence Gate" = true
 	"Rainbow Lamps" = false
-	"Raw Metal Bricks" = true
+	"Raw Metal Bricks" = false
 	Rope = false
 	"Shear Vines" = true
 	Shingles = true
@@ -435,7 +435,7 @@
 		"Add To Wandering Trader Forced" = true
 		"Add To Wandering Trader Generic" = false
 		"Add To Wandering Trader Rare" = false
-		"Draw Hud" = true
+		"Df Hud" = true
 		"Hud On Top" = false
 
 	[tools.pickarang]
