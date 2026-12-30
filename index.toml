@@ -593,6 +593,10 @@ file = "config/woodworks-common.toml"
 hash = "1ee1fd658de489c7e2367197c6c829e3de5095eab952f44ebc9889c481a61a69"
 
 [[files]]
+file = "config/workshop/special-server.toml"
+hash = "fdaae17d0c140bb76b1096d85eecac40846d3699b98d5fcf8a31b4b5972e760c"
+
+[[files]]
 file = "config/yosbr/config/MouseTweaks.cfg"
 hash = "4069ce1a439d8c37453c1b1e9f2037e0942674c7e48723a39b37eab245792ad4"
 
@@ -639,6 +643,10 @@ hash = "7bbf3438c6fa899bf322432d57298a4d3e6fc122af11d7a03ef72eaf638e2d9d"
 [[files]]
 file = "config/yosbr/config/lambdynlights.toml"
 hash = "f5594f107cc37a50cd83d7371d3fb417366e50a2827e20ab0635a4676c924c18"
+
+[[files]]
+file = "config/yosbr/config/lmft.json"
+hash = "adf033fbaab1635ff69880952817366a1abe84ff586504abc29ac96f13454f91"
 
 [[files]]
 file = "config/yosbr/config/modulation.json"
