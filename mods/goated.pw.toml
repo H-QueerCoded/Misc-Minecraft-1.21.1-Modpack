@@ -1,0 +1,13 @@
+name = "You've Goat to be Kidding Me"
+filename = "goated-1.21-1.4.7-neoforge.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/L7dBwZPX/versions/ciyBvc0h/goated-1.21-1.4.7-neoforge.jar"
+hash-format = "sha512"
+hash = "b90e753a194f664a19f5bd6742ccfe2d4db6e63e2d782c7317cef187e8851c008e1af793d647e0666e87dffacf96aca80bca1cf4d71b68bb96298ece56b76d9e"
+
+[update]
+[update.modrinth]
+mod-id = "L7dBwZPX"
+version = "ciyBvc0h"

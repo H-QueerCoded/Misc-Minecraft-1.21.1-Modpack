@@ -2749,6 +2749,11 @@ hash = "6bc3b96615f522db24a452d0f23681861890a967ee026819672ebbd02f5719e9"
 metafile = true
 
 [[files]]
+file = "mods/goated.pw.toml"
+hash = "9d55d38cf898e76604c60b5f681edc6c0ecc62c48eab8971ffc6ecf873404dab"
+metafile = true
+
+[[files]]
 file = "mods/goety-hostility.pw.toml"
 hash = "84b6e648a15a3a730217b0f35035239766a8338c00769b3e9c61ecaba5b1f487"
 metafile = true
