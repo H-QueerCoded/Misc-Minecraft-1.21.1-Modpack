@@ -113,11 +113,11 @@
 	"Nether Brick Fence Gate" = true
 	"Rainbow Lamps" = false
 	"Raw Metal Bricks" = true
-	Rope = true
+	Rope = false
 	"Shear Vines" = true
 	Shingles = true
 	"Soul Sandstone" = true
-	Stools = true
+	Stools = false
 	"Sturdy Stone" = true
 	Thatch = true
 	"Variant Bookshelves" = true
@@ -174,7 +174,7 @@
 		"Enable Auto Crawl" = true
 
 	[building.industrial_palette]
-		"Enable Iron Plates" = true
+		"Enable Iron Plates" = false
 		"Enable Iron Ladder" = true
 
 	[building.japanese_palette]
