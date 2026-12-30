@@ -334,7 +334,7 @@
 	"Ancient Tomes" = true
 	"Beacon Redirection" = true
 	"Bottled Cloud" = false
-	"Color Runes" = true
+	"Color Runes" = false
 	"Endermosh Music Disc" = true
 	"Parrot Eggs" = true
 	"Pathfinder Maps" = false
