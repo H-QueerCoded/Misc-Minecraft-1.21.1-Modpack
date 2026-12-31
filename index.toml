@@ -3805,7 +3805,7 @@ metafile = true
 
 [[files]]
 file = "resourcepacks/derps-every-compat-texture-changes-that-are-yummy-yum-yum.pw.toml"
-hash = "ce26f0fa591cb847ace5f2cc5c8cc8e86bf25eb96142ac967a549caa4fc24f4f"
+hash = "67a29c314d2290a76bae06e0a65b38db2e31a6e33000f02e3bea084d7ba5502c"
 metafile = true
 
 [[files]]
@@ -3845,7 +3845,7 @@ metafile = true
 
 [[files]]
 file = "resourcepacks/polylight.pw.toml"
-hash = "ff0c78c7994a14981deb7caeb3d7d91527e6e77febe2267f3036727c25eb1260"
+hash = "c5967d4cb8d0ce155b707a3a44f37fe2fca263ec57df4ad5f4a451172bba02dd"
 metafile = true
 
 [[files]]

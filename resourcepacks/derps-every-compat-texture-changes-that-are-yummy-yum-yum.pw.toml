@@ -3,11 +3,11 @@ filename = "DerpWood.zip"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/bht1LWst/versions/iOAC6xgz/DerpWood.zip"
+url = "https://cdn.modrinth.com/data/bht1LWst/versions/5TAP6yIo/DerpWood.zip"
 hash-format = "sha512"
-hash = "c53ae428155f191ce32a30d9219a730d8547d5334d57d9a7de8a26fe1fbde7a85aa95a5332ecb47d291e9550f51c445ab094e8ae334920739dd76fc706290c63"
+hash = "8fefc758fe4f0015ce31e9dba6737a7c4ded5ff448a30bf28422bf333fb17828c1e1aa63a524105e9f725668aaf0771d32c951e714fa50b803cf51cf4b1bdc26"
 
 [update]
 [update.modrinth]
 mod-id = "bht1LWst"
-version = "iOAC6xgz"
+version = "5TAP6yIo"
