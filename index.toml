@@ -414,7 +414,7 @@ hash = "8bddb5b165a483b32ae500bf42501474fd0084115664221c5fb578540b1155ae"
 
 [[files]]
 file = "config/quark-common.toml"
-hash = "c2b28d36d277caf9b9913b5d1e0a7aab2668d2295f0bbaace4e202a92bc0bcb6"
+hash = "d2925bf0cef514b49f50193b5cb4bb25a7ae29e285cfb0842e36d8a9c2262c20"
 
 [[files]]
 file = "config/reachbehind-server.toml"
@@ -2834,7 +2834,7 @@ metafile = true
 
 [[files]]
 file = "mods/guide-shelf.pw.toml"
-hash = "5bc3c73fedd3fa50055626bec3c725ef6ac137218e78076b1211c086f58d26b1"
+hash = "a023834e742b5921ce9c63b9d639bb87c582c679057e8bf851bee45a19b2b302"
 metafile = true
 
 [[files]]
@@ -3124,7 +3124,7 @@ metafile = true
 
 [[files]]
 file = "mods/moonlight.pw.toml"
-hash = "90d85a64c76220e48595775dc736d62e25a1525f79202e56f688862e7d34c5fb"
+hash = "e654daa4fd477318e947ab15c921a27123f5350dff00ee2ee8b65e6af0ca7d88"
 metafile = true
 
 [[files]]
@@ -3199,7 +3199,7 @@ metafile = true
 
 [[files]]
 file = "mods/neoecoae.pw.toml"
-hash = "bda8581e772f9b0b78d538bf9080e4cef47773f3f0f5be38a01f39197afe0c10"
+hash = "0eda03ef808c79d8091441451a98d1daf967176fab211179e730d300733d4086"
 metafile = true
 
 [[files]]
@@ -3364,7 +3364,7 @@ metafile = true
 
 [[files]]
 file = "mods/quark.pw.toml"
-hash = "2c1577c64d948f556eb46f00cd1a541559cfe4bb20906fde8c3edf10d28844d8"
+hash = "04d0324d14cf86460fe90d51037434396e2c9dd9625cf1b8385e91cc358c5db8"
 metafile = true
 
 [[files]]
