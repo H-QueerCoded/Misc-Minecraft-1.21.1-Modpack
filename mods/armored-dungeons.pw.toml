@@ -1,6 +1,7 @@
 name = "Armored Dungeons"
 filename = "ArmoredDungeons-1.7.2-McNeoForge1.21.1.jar"
 side = "both"
+pin = true
 
 [download]
 url = "https://cdn.modrinth.com/data/NGBHbJzQ/versions/BT9E9xoH/ArmoredDungeons-1.7.2-McNeoForge1.21.1.jar"

@@ -470,7 +470,7 @@ hash = "e4c429c30f11555ab87a28043d0d3a42521301c57081aeb340fecc34392700ea"
 
 [[files]]
 file = "config/reliable_recipes/theurgy.json"
-hash = "6a375193a9562639928497878f0fc3785bec8317c5acc5ed1469dd8da399a679"
+hash = "cf0be2e5d2c8295cd5351460e7298536092be0681ca4c895ac12383fdcce9436"
 
 [[files]]
 file = "config/reliable_remover/crafting_methods.json"
@@ -2195,7 +2195,7 @@ metafile = true
 
 [[files]]
 file = "mods/armored-dungeons.pw.toml"
-hash = "abc2e64484fc42694c74a94a2a93e1b3b739f04a5486c460dd01c85dd57ecc66"
+hash = "97e5780021744c12cbd8ee8b67cfe89c82fa1a3e43fb7e32451cb763a2ef2538"
 metafile = true
 
 [[files]]

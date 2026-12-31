@@ -4,13 +4,16 @@
     "mod": "theurgy",
     "type": "/minecraft:crafting_.*/",
     "target": "#c:ingots/copper",
+    "not": {
+      "output": "theurgy:copper_wire"
+    },
     "replacement": ["#c:ingots/bronze"]
   },
   {
     "action": "replace_input",
     "mod": "theurgy",
     "type": "/minecraft:crafting_.*/",
-    "target": "minecraft:copper_block",
+    "target": "#c:storage_blocks/copper",
     "replacement": ["#c:storage_blocks/bronze"]
   }
 ]
