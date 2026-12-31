@@ -1,0 +1,16 @@
+[ 
+ {
+    "action": "replace_input",
+    "mod": "theurgy",
+    "type": "/minecraft:crafting_.*/",
+    "target": "#c:ingots/copper",
+    "replacement": ["#c:ingots/bronze"]
+  },
+  {
+    "action": "replace_input",
+    "mod": "theurgy",
+    "type": "/minecraft:crafting_.*/",
+    "target": "minecraft:copper_block",
+    "replacement": ["#c:storage_blocks/bronze"]
+  }
+]

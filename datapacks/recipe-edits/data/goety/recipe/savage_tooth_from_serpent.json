@@ -1,0 +1,11 @@
+{
+  "type": "goety:cursed_infuser_recipes",
+  "ingredient": {
+    "item": "alexsmobs:bone_serpent_tooth"
+  },
+  "result": {
+    "id": "goety:savage_tooth",
+    "count": 1
+  },
+  "cookingTime": 60
+}
