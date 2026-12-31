@@ -2389,7 +2389,7 @@ metafile = true
 
 [[files]]
 file = "mods/compact-f3-plus.pw.toml"
-hash = "0b83e7b4bb05be5c251a58af68e70ca084e82ded8aa7459e043c38450d9ed046"
+hash = "e635406de68091a9c80d0c33f9deec7221ce65f11b674afd8ab82049825c079e"
 metafile = true
 
 [[files]]
