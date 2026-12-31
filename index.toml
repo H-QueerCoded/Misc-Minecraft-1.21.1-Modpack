@@ -250,7 +250,7 @@ hash = "277c83d6894273f2f8df1dfa7ad18c25eb7e568eb283e3ce2b486f39b419f5f6"
 
 [[files]]
 file = "config/guide_shelf-common.toml"
-hash = "749ce128d14f20a87d98b7898796aa9098ce32d804b23e3290bab2644109cf18"
+hash = "2154f1cf5ff8e6c7146b02a2fde39ca1e0881fbc4f3ff0121b82f67c8187efb6"
 
 [[files]]
 file = "config/halcyon.toml"
