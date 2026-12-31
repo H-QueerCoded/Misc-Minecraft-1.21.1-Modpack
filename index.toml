@@ -461,12 +461,8 @@ file = "config/reliable_advancements_edits/data/neoecoae/advancement/eco/integra
 hash = "0f38bd2a0da493e3035e25f908a44a2bbf1581596cb826f151a0263fab0ecf2c"
 
 [[files]]
-file = "config/reliable_advancements_edits/pack.mcmeta"
-hash = "ae752656479e4c4a5ac6dbabc4727f479dc237b1bbfd5034d7b931b975545592"
-
-[[files]]
 file = "config/reliable_advancements_edits/tabs.json"
-hash = "57663924ddd46a6b8118df08fedcb7f266bb90a54fe624bfe4f0cd8de66e7a26"
+hash = "042066cdcf5b4593d068f06cffc1600fcbc2e123a7b1ea2dc14d28bac84b2390"
 
 [[files]]
 file = "config/reliable_backpacks.json"
