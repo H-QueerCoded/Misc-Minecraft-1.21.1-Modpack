@@ -1,0 +1,13 @@
+name = "Saddle Backport"
+filename = "Saddle-Crafting-Backport-1.0.1.zip"
+side = "server"
+
+[download]
+url = "https://cdn.modrinth.com/data/NF5MRD2M/versions/RegZ4gGq/Saddle-Crafting-Backport-1.0.1.zip"
+hash-format = "sha512"
+hash = "41016c0ef843c57dad8125adccd8e84ebdd88d206a7617d1a9e38b06fd1ed5cad4627b03b7a3549e474ab4a5d147f4f822a7279737edb1c0f3ec60d02466195b"
+
+[update]
+[update.modrinth]
+mod-id = "NF5MRD2M"
+version = "RegZ4gGq"

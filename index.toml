@@ -2051,6 +2051,11 @@ file = "datapacks/recipe-edits/pack.mcmeta"
 hash = "0c636a1dce54b632b4ca2652d37e764340cc98487da56b37d50c800001c6f385"
 
 [[files]]
+file = "datapacks/saddle-crafting-backport.pw.toml"
+hash = "67c8adb2795fcfe1a60c48b1211f4964f651614db0d063278d4ee2f7c395b370"
+metafile = true
+
+[[files]]
 file = "kubejs/server_scripts/theurgy.js"
 hash = "2dde4f0c2bc8365b4b7d982e212d380c7146cfa18d241dd56a32b6295f72dcf5"
 
