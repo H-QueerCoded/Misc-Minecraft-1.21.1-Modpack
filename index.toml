@@ -518,7 +518,7 @@ hash = "3a06e656323ddfd8221469c3aebf0849e65638aa886d71ceb4cbf9e023b9787d"
 
 [[files]]
 file = "config/resourcepackoverrides.json"
-hash = "4b3d97eb99de50d48ae1e01eb49b87072289a8e91c441f6ee3658c112cd007b2"
+hash = "196bc76d73a1c8778122f8dc0e1880eee65c915eed773cbe833dee4c9b7601fe"
 
 [[files]]
 file = "config/sawmill-common.toml"
