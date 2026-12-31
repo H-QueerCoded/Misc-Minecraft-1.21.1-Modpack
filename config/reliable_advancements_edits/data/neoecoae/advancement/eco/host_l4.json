@@ -1,0 +1,40 @@
+{
+  "criteria": {
+    "obtained": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "neoecoae:storage_system_l4",
+              "neoecoae:computation_system_l4",
+              "neoecoae:crafting_system_l4"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "obtained"
+    ]
+  ],
+  "display": {
+    "announce_to_chat": false,
+    "icon": {
+      "id": "neoecoae:storage_system_l4",
+      "count": 1
+    },
+    "title": {
+      "translate": "advancement.neoecoae.eco.host_l4.title"
+    },
+    "description": {
+      "translate": "advancement.neoecoae.eco.host_l4.description"
+    }
+  },
+  "parent": "neoecoae:eco/energized_crystal_lightning",
+  "parents": [
+    "neoecoae:eco/energized_crystal_lightning"
+  ]
+}

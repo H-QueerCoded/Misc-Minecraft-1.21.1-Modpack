@@ -1,0 +1,35 @@
+{
+  "criteria": {
+    "end_stove": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "ends_delight:end_stove"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "end_stove"
+    ]
+  ],
+  "display": {
+    "icon": {
+      "id": "ends_delight:end_stove",
+      "count": 1
+    },
+    "title": {
+      "translate": "ends_delight.advancement.the_end_chef"
+    },
+    "description": {
+      "translate": "ends_delight.advancement.the_end_chef.desc"
+    }
+  },
+  "parent": "farmersdelight:main/root",
+  "parents": [
+    "farmersdelight:main/root"
+  ]
+}

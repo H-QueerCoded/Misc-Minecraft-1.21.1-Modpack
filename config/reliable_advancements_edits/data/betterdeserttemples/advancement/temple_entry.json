@@ -1,0 +1,37 @@
+{
+  "criteria": {
+    "in_better_desert_temple": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "predicate": {
+              "location": {
+                "structures": "betterdeserttemples:desert_temple"
+              }
+            },
+            "entity": "this",
+            "condition": "minecraft:entity_properties"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "in_better_desert_temple"
+    ]
+  ],
+  "display": {
+    "icon": {
+      "id": "minecraft:golden_sword"
+    },
+    "title": "An Ancient Tomb",
+    "description": "Discover a Better Desert Temple",
+    "frame": "task"
+  },
+  "parent": "minecraft:adventure/root",
+  "parents": [
+    "minecraft:adventure/root"
+  ]
+}

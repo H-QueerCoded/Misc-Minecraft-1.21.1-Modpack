@@ -1,0 +1,30 @@
+{
+  "criteria": {
+    "lightning": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "lightning"
+    ]
+  ],
+  "parent": "neoecoae:eco/root",
+  "display": {
+    "announce_to_chat": false,
+    "icon": {
+      "id": "neoecoae:energized_crystal",
+      "count": 1
+    },
+    "title": {
+      "translate": "advancement.neoecoae.eco.energized_crystal_lightning.title"
+    },
+    "description": {
+      "translate": "advancement.neoecoae.eco.energized_crystal_lightning.description"
+    }
+  },
+  "parents": [
+    "neoecoae:eco/root",
+    "ae2:main/root"
+  ]
+}

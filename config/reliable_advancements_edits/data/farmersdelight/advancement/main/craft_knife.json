@@ -1,0 +1,32 @@
+{
+  "criteria": {
+    "knife_tag": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#c:tools/knife"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "knife_tag"
+    ]
+  ],
+  "sends_telemetry_event": true,
+  "parent": "farmersdelight:main/root",
+  "display": {
+    "icon": {
+      "id": "farmersdelight:flint_knife"
+    },
+    "title": "Hunt and Gather",
+    "description": "Craft a Knife to scavenge extra goods from plants and animals",
+    "frame": "task"
+  },
+  "parents": [
+    "farmersdelight:main/root"
+  ]
+}

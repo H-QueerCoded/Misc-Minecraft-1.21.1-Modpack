@@ -5,10 +5,6 @@ file = "config/accessories_compat.json5"
 hash = "7ddb79a2c30485cf2f8ae3c641b6cc48d4a75c7752010ec16f8b0a22b4ea9ae6"
 
 [[files]]
-file = "config/advancementdisable.toml"
-hash = "1e04b0a045147f86c56bb130de07c20625ca60b9c8927a6d59c0826184c5b9fc"
-
-[[files]]
 file = "config/ae2-common.toml"
 hash = "0b13fbe2bd57729f040dc9574e6fc826b30b8bfc75da69d244440a9fdd8477c7"
 
@@ -427,6 +423,50 @@ hash = "6eb82ddff4f940703b4c9a6d65ab226ccfefb92f108cd4d1c4b06faf10b0681c"
 [[files]]
 file = "config/rearm/config.toml"
 hash = "2907dbb6e9d7d9c094427e47f9ff3d731b2313d59a68fd5bf4415c6b69964bdb"
+
+[[files]]
+file = "config/reliable_advancements_edits/data/betterdeserttemples/advancement/temple_entry.json"
+hash = "c97bbd8503a5d94237c093fd9991d1674f8e447cc6955a37671315a70fe748ca"
+
+[[files]]
+file = "config/reliable_advancements_edits/data/ends_delight/advancement/get_non_hatchable_dragon_egg.json"
+hash = "d50f02a795a16d2caae43b9eef6008ab5f73eae490b25e272c8de84565ad9f73"
+
+[[files]]
+file = "config/reliable_advancements_edits/data/ends_delight/advancement/the_end_chef.json"
+hash = "0c09066bd32401b28f9502176d9d8f2e4093b786600d089fed92c06f40b9692d"
+
+[[files]]
+file = "config/reliable_advancements_edits/data/farmersdelight/advancement/main/craft_knife.json"
+hash = "f4929e8ea78cfd20b249933d24e228f575ab17e47df1c73f86c3433673338a2c"
+
+[[files]]
+file = "config/reliable_advancements_edits/data/lingua_mundi/advancement/grant_book.json"
+hash = "e7a846509ec006215490a688dbef635138302fdec3f3cac1d8671fa90dc73d98"
+
+[[files]]
+file = "config/reliable_advancements_edits/data/mutantmonsters/advancement/gunpowder_spice.json"
+hash = "3babea73234c064fbd65ea84c16f047e9a8223ae03c8c1d569b7968112e91ae6"
+
+[[files]]
+file = "config/reliable_advancements_edits/data/neoecoae/advancement/eco/energized_crystal_lightning.json"
+hash = "209bd31619740a1f4e31a7026bb0a2543bb5527bb0a97e2ea51b89a7965eba78"
+
+[[files]]
+file = "config/reliable_advancements_edits/data/neoecoae/advancement/eco/host_l4.json"
+hash = "5eff54e254cb961300976052d85e6a09a0b364eb5ca086cda006a57931c20cfc"
+
+[[files]]
+file = "config/reliable_advancements_edits/data/neoecoae/advancement/eco/integrated_working_station.json"
+hash = "0f38bd2a0da493e3035e25f908a44a2bbf1581596cb826f151a0263fab0ecf2c"
+
+[[files]]
+file = "config/reliable_advancements_edits/pack.mcmeta"
+hash = "ae752656479e4c4a5ac6dbabc4727f479dc237b1bbfd5034d7b931b975545592"
+
+[[files]]
+file = "config/reliable_advancements_edits/tabs.json"
+hash = "57663924ddd46a6b8118df08fedcb7f266bb90a54fe624bfe4f0cd8de66e7a26"
 
 [[files]]
 file = "config/reliable_backpacks.json"
@@ -2019,11 +2059,6 @@ metafile = true
 [[files]]
 file = "mods/accessories.pw.toml"
 hash = "2017362c793d95887d38b3353abb7c77f212175e82ed848296575ea0e466b7d7"
-metafile = true
-
-[[files]]
-file = "mods/advancementdisable.pw.toml"
-hash = "897ed6b60a4d27591a3373b5cec0e355136b29f47f4b92c0c472c4fca5c61f61"
 metafile = true
 
 [[files]]

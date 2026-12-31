@@ -1,0 +1,37 @@
+{
+  "criteria": {
+    "obtained": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "neoecoae:integrated_working_station"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "obtained"
+    ]
+  ],
+  "parent": "neoecoae:eco/root",
+  "display": {
+    "announce_to_chat": false,
+    "icon": {
+      "id": "neoecoae:integrated_working_station",
+      "count": 1
+    },
+    "title": {
+      "translate": "advancement.neoecoae.eco.integrated_working_station.title"
+    },
+    "description": {
+      "translate": "advancement.neoecoae.eco.integrated_working_station.description"
+    }
+  },
+  "parents": [
+    "neoecoae:eco/root",
+    "neoecoae:eco/energized_crystal_lightning"
+  ]
+}

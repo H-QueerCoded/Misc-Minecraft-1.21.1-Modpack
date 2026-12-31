@@ -1,0 +1,34 @@
+{
+  "criteria": {
+    "obtained_chemical_x": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "predicates": {
+              "minecraft:potion_contents": "mutantmonsters:chemical_x"
+            }
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "obtained_chemical_x"
+    ]
+  ],
+  "sends_telemetry_event": true,
+  "parent": "minecraft:husbandry/root",
+  "display": {
+    "icon": {
+      "id": "minecraft:gunpowder"
+    },
+    "title": "Gunpowder, spice...",
+    "description": "...and everything nice. Obtain a potion of Chemical X.",
+    "frame": "task"
+  },
+  "parents": [
+    "minecraft:husbandry/root"
+  ]
+}

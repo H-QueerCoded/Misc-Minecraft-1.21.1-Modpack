@@ -1,0 +1,31 @@
+{
+  "criteria": {
+    "non_hatchable_dragon_egg": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "ends_delight:non_hatchable_dragon_egg"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "non_hatchable_dragon_egg"
+    ]
+  ],
+  "parent": "ends_delight:the_end_chef",
+  "display": {
+    "frame": "goal",
+    "icon": {
+      "id": "ends_delight:non_hatchable_dragon_egg"
+    },
+    "title": "It\u0027s Time to Cook Dragon Egg!",
+    "description": "Get Non Hatchable Dragon Egg"
+  },
+  "parents": [
+    "ends_delight:the_end_chef"
+  ]
+}

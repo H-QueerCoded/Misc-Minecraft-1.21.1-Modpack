@@ -1,0 +1,2802 @@
+{
+  "version": 1,
+  "tabs": {
+    "minecraft:story/root": {
+      "background": "minecraft:textures/gui/advancements/backgrounds/stone.png",
+      "index": 0,
+      "roots": [
+        "minecraft:story/root",
+        "alloyed:bronze_ingot",
+        "alloyed:steel_ingot",
+        "alloyed:bronze_instruments"
+      ],
+      "positions": {
+        "minecraft:story/obtain_armor": [
+          128,
+          175
+        ],
+        "minecraft:story/lava_bucket": [
+          128,
+          148
+        ],
+        "quark:content/instamine_deepslate": [
+          256,
+          108
+        ],
+        "minecraft:story/deflect_arrow": [
+          160,
+          175
+        ],
+        "minecraft:story/iron_tools": [
+          128,
+          81
+        ],
+        "minecraft:story/mine_stone": [
+          32,
+          64
+        ],
+        "halcyon:acquire_copper": [
+          96,
+          0
+        ],
+        "minecraft:story/enter_the_nether": [
+          192,
+          148
+        ],
+        "oreganized:story/lead_to_dust": [
+          32,
+          37
+        ],
+        "minecraft:story/upgrade_tools": [
+          64,
+          64
+        ],
+        "alloyed:bronze_ingot": [
+          192,
+          40
+        ],
+        "quark:content/influence": [
+          224,
+          81
+        ],
+        "minecraft:story/cure_zombie_villager": [
+          224,
+          135
+        ],
+        "minecraft:story/form_obsidian": [
+          160,
+          148
+        ],
+        "oreganized:story/melting_point": [
+          96,
+          54
+        ],
+        "minecraft:story/smelt_iron": [
+          96,
+          128
+        ],
+        "minecraft:story/shiny_gear": [
+          192,
+          121
+        ],
+        "oreganized:story/profound_brain_damage": [
+          128,
+          27
+        ],
+        "minecraft:story/enchant_item": [
+          192,
+          94
+        ],
+        "minecraft:story/follow_ender_eye": [
+          224,
+          162
+        ],
+        "alloyed:steel_ingot": [
+          192,
+          67
+        ],
+        "alloyed:forge": [
+          160,
+          54
+        ],
+        "alloyed:bronze_instruments": [
+          224,
+          40
+        ],
+        "oreganized:story/like_the_romans": [
+          96,
+          27
+        ],
+        "minecraft:story/mine_diamond": [
+          160,
+          108
+        ],
+        "quark:content/overlevel_enchant": [
+          224,
+          108
+        ],
+        "oreganized:story/disc_smith": [
+          128,
+          54
+        ],
+        "minecraft:story/root": [
+          0,
+          50
+        ],
+        "minecraft:story/enter_the_end": [
+          256,
+          162
+        ]
+      }
+    },
+    "minecraft:husbandry/root": {
+      "background": "minecraft:textures/gui/advancements/backgrounds/husbandry.png",
+      "index": 2,
+      "roots": [
+        "minecraft:husbandry/root"
+      ],
+      "positions": {
+        "caverns_and_chasms:husbandry/obtain_ancient_hoes": [
+          96,
+          324
+        ],
+        "minecraft:husbandry/allay_deliver_item_to_player": [
+          32,
+          27
+        ],
+        "minecraft:husbandry/froglights": [
+          96,
+          432
+        ],
+        "oreganized:husbandry/thermal_shock": [
+          64,
+          378
+        ],
+        "minecraft:husbandry/repair_wolf_armor": [
+          64,
+          567
+        ],
+        "minecraft:husbandry/ride_a_boat_with_a_goat": [
+          32,
+          317
+        ],
+        "minecraft:husbandry/tame_an_animal": [
+          32,
+          526
+        ],
+        "minecraft:husbandry/make_a_sign_glow": [
+          32,
+          189
+        ],
+        "oreganized:husbandry/shake_it_off": [
+          32,
+          378
+        ],
+        "minecraft:husbandry/leash_all_frog_variants": [
+          64,
+          432
+        ],
+        "minecraft:husbandry/whole_pack": [
+          64,
+          594
+        ],
+        "caverns_and_chasms:husbandry/obtain_bone_flute": [
+          64,
+          513
+        ],
+        "minecraft:husbandry/fishy_business": [
+          32,
+          162
+        ],
+        "goated:husbandry/breed_a_geep": [
+          64,
+          135
+        ],
+        "minecraft:husbandry/remove_wolf_armor": [
+          64,
+          540
+        ],
+        "minecraft:husbandry/bred_all_animals": [
+          64,
+          108
+        ],
+        "caverns_and_chasms:husbandry/kill_guardian_with_rat": [
+          128,
+          513
+        ],
+        "quark:content/mine_fed_toretoise": [
+          64,
+          0
+        ],
+        "caverns_and_chasms:husbandry/kill_with_rat": [
+          96,
+          513
+        ],
+        "minecraft:husbandry/tactical_fishing": [
+          64,
+          162
+        ],
+        "minecraft:husbandry/feed_snifflet": [
+          64,
+          216
+        ],
+        "minecraft:husbandry/silk_touch_nest": [
+          32,
+          405
+        ],
+        "minecraft:husbandry/tadpole_in_a_bucket": [
+          32,
+          432
+        ],
+        "minecraft:husbandry/wax_off": [
+          96,
+          351
+        ],
+        "quark:content/shiba_help": [
+          64,
+          459
+        ],
+        "quark:content/pat_potato": [
+          64,
+          270
+        ],
+        "minecraft:husbandry/obtain_sniffer_egg": [
+          32,
+          216
+        ],
+        "quark:content/crab_in_a_bucket": [
+          96,
+          148
+        ],
+        "minecraft:husbandry/obtain_netherite_hoe": [
+          64,
+          324
+        ],
+        "quark:content/mine_toretoise": [
+          32,
+          0
+        ],
+        "minecraft:husbandry/plant_any_sniffer_seed": [
+          96,
+          216
+        ],
+        "minecraft:husbandry/plant_seed": [
+          32,
+          283
+        ],
+        "minecraft:husbandry/axolotl_in_a_bucket": [
+          96,
+          175
+        ],
+        "quark:content/ancient_apple_overlevel": [
+          64,
+          243
+        ],
+        "minecraft:husbandry/wax_on": [
+          64,
+          351
+        ],
+        "minecraft:husbandry/balanced_diet": [
+          64,
+          297
+        ],
+        "minecraft:husbandry/root": [
+          0,
+          263
+        ],
+        "minecraft:husbandry/safely_harvest_honey": [
+          32,
+          351
+        ],
+        "minecraft:husbandry/kill_axolotl_target": [
+          128,
+          189
+        ],
+        "quark:content/throw_parrot_egg": [
+          64,
+          81
+        ],
+        "quark:content/poison_baby": [
+          64,
+          54
+        ],
+        "dracolotl:dracolotl_bucket_get": [
+          128,
+          162
+        ],
+        "minecraft:husbandry/breed_an_animal": [
+          32,
+          94
+        ],
+        "minecraft:husbandry/complete_catalogue": [
+          64,
+          486
+        ],
+        "mutantmonsters:gunpowder_spice": [
+          32,
+          -48
+        ],
+        "mutantmonsters:spider_pig_spider_pig": [
+          64,
+          -32
+        ],
+        "mutantmonsters:frosty_the_snow_golem": [
+          64,
+          -62
+        ]
+      }
+    },
+    "alexsmobs:alexsmobs/root": {
+      "background": "alexsmobs:textures/advancement_background.png",
+      "index": 5,
+      "deleted": true,
+      "roots": [
+        "alexsmobs:alexsmobs/root"
+      ]
+    },
+    "create_connected:root": {
+      "background": "create:textures/gui/advancements.png",
+      "index": 5,
+      "deleted": true,
+      "roots": [
+        "create_connected:root"
+      ]
+    },
+    "furniture:furniture/root": {
+      "background": "furniture:textures/block/curtain_red_middle.png",
+      "index": 5,
+      "deleted": true,
+      "roots": [
+        "furniture:furniture/root"
+      ]
+    },
+    "luckyswardrobe:self_expression": {
+      "background": "minecraft:textures/gui/advancements/backgrounds/stone.png",
+      "index": 5,
+      "deleted": true,
+      "roots": [
+        "luckyswardrobe:self_expression"
+      ]
+    },
+    "railways:root": {
+      "background": "railways:textures/gui/advancements.png",
+      "index": 5,
+      "deleted": true,
+      "roots": [
+        "railways:root"
+      ]
+    },
+    "betterdeserttemples:root": {
+      "background": "minecraft:textures/block/sandstone.png",
+      "index": 5,
+      "deleted": true,
+      "roots": [
+        "betterdeserttemples:root",
+        "betterdeserttemples:temple_entry"
+      ],
+      "positions": {
+        "betterdeserttemples:temple_entry": [
+          32,
+          0
+        ],
+        "betterdeserttemples:temple_clear": [
+          64,
+          0
+        ],
+        "betterdeserttemples:root": [
+          0,
+          0
+        ]
+      }
+    },
+    "minecraft:adventure/root": {
+      "background": "minecraft:textures/gui/advancements/backgrounds/adventure.png",
+      "index": 1,
+      "roots": [
+        "minecraft:adventure/root"
+      ],
+      "positions": {
+        "caverns_and_chasms:adventure/break_item_atoning": [
+          64,
+          0
+        ],
+        "artifacts:chest_slayer": [
+          64,
+          1323
+        ],
+        "caverns_and_chasms:adventure/tune_a_fish": [
+          96,
+          1134
+        ],
+        "caverns_and_chasms:adventure/open_large_storage_duct": [
+          64,
+          162
+        ],
+        "minecraft:adventure/trim_with_all_exclusive_armor_patterns": [
+          64,
+          1242
+        ],
+        "minecraft:adventure/very_very_frightening": [
+          96,
+          432
+        ],
+        "minecraft:adventure/minecraft_trials_edition": [
+          32,
+          648
+        ],
+        "caverns_and_chasms:adventure/ricochet_hit": [
+          64,
+          216
+        ],
+        "minecraft:adventure/lightning_rod_with_villager_no_fire": [
+          64,
+          1026
+        ],
+        "caverns_and_chasms:adventure/copy_music_disc": [
+          96,
+          40
+        ],
+        "minecraft:adventure/craft_decorated_pot_using_only_sherds": [
+          64,
+          864
+        ],
+        "minecraft:adventure/kill_mob_near_sculk_catalyst": [
+          64,
+          351
+        ],
+        "caverns_and_chasms:adventure/hatch_saddled_grazer": [
+          64,
+          135
+        ],
+        "natures_spirit:adventure/collect_all_flowers": [
+          64,
+          918
+        ],
+        "minecraft:adventure/fall_from_world_height": [
+          32,
+          135
+        ],
+        "minecraft:adventure/overoverkill": [
+          128,
+          567
+        ],
+        "minecraft:adventure/sniper_duel": [
+          96,
+          405
+        ],
+        "caverns_and_chasms:adventure/dont_move": [
+          64,
+          243
+        ],
+        "minecraft:adventure/bullseye": [
+          96,
+          351
+        ],
+        "ovomorphosis:facehugged": [
+          96,
+          918
+        ],
+        "oreganized:adventure/demoted": [
+          96,
+          837
+        ],
+        "ovomorphosis:chest_burst": [
+          96,
+          864
+        ],
+        "ovomorphosis:eggmorphed": [
+          96,
+          891
+        ],
+        "minecraft:adventure/boss_ominous": [
+          96,
+          567
+        ],
+        "minecraft:adventure/two_birds_one_arrow": [
+          64,
+          810
+        ],
+        "minecraft:adventure/whos_the_pillager_now": [
+          64,
+          837
+        ],
+        "caverns_and_chasms:adventure/summon_copper_golem": [
+          64,
+          1080
+        ],
+        "minecraft:adventure/walk_on_powder_snow_with_leather_boots": [
+          64,
+          999
+        ],
+        "minecraft:adventure/salvage_sherd": [
+          32,
+          864
+        ],
+        "caverns_and_chasms:husbandry/obtain_turquoise": [
+          32,
+          1363
+        ],
+        "caverns_and_chasms:adventure/thunderstruck": [
+          64,
+          1107
+        ],
+        "minecraft:adventure/scraping_through": [
+          64,
+          648
+        ],
+        "minecraft:adventure/shoot_arrow": [
+          64,
+          378
+        ],
+        "minecraft:adventure/lighten_up": [
+          64,
+          594
+        ],
+        "minecraft:adventure/arbalistic": [
+          64,
+          783
+        ],
+        "minecraft:adventure/under_lock_and_key": [
+          64,
+          702
+        ],
+        "minecraft:adventure/revaulting": [
+          96,
+          702
+        ],
+        "minecraft:adventure/summon_iron_golem": [
+          64,
+          1161
+        ],
+        "caverns_and_chasms:adventure/ricochet_hit_yourself": [
+          96,
+          216
+        ],
+        "caverns_and_chasms:adventure/repair_pants_with_zirconia": [
+          96,
+          67
+        ],
+        "minecraft:adventure/avoid_vibration": [
+          32,
+          27
+        ],
+        "minecraft:adventure/sleep_in_bed": [
+          32,
+          945
+        ],
+        "natures_spirit:adventure/kaolin_kill": [
+          64,
+          270
+        ],
+        "minecraft:adventure/root": [
+          0,
+          695
+        ],
+        "minecraft:adventure/kill_all_mobs": [
+          64,
+          297
+        ],
+        "minecraft:adventure/voluntary_exile": [
+          32,
+          1269
+        ],
+        "minecraft:adventure/spyglass_at_parrot": [
+          64,
+          1053
+        ],
+        "minecraft:adventure/vertical_trial_chambers": [
+          64,
+          729
+        ],
+        "artifacts:adventurous_eater": [
+          64,
+          1296
+        ],
+        "minecraft:adventure/totem_of_undying": [
+          64,
+          459
+        ],
+        "caverns_and_chasms:adventure/find_monolith": [
+          32,
+          162
+        ],
+        "artifacts:amateur_archaeologist": [
+          32,
+          1309
+        ],
+        "caverns_and_chasms:adventure/half_court": [
+          64,
+          108
+        ],
+        "caverns_and_chasms:adventure/kill_bat_with_vampirism": [
+          64,
+          324
+        ],
+        "minecraft:adventure/kill_a_mob": [
+          32,
+          378
+        ],
+        "minecraft:adventure/brush_armadillo": [
+          32,
+          81
+        ],
+        "minecraft:adventure/adventuring_time": [
+          64,
+          891
+        ],
+        "caverns_and_chasms:adventure/atone_item": [
+          32,
+          0
+        ],
+        "quark:content/get_own_head": [
+          64,
+          513
+        ],
+        "natures_spirit:adventure/shoot_coconut": [
+          96,
+          378
+        ],
+        "minecraft:adventure/spyglass_at_dragon": [
+          128,
+          1053
+        ],
+        "caverns_and_chasms:husbandry/use_unicorn_horn": [
+          64,
+          1350
+        ],
+        "quark:content/tatami_gaeshi": [
+          32,
+          1336
+        ],
+        "minecraft:adventure/trade_at_world_height": [
+          64,
+          1188
+        ],
+        "minecraft:adventure/play_jukebox_in_meadows": [
+          64,
+          945
+        ],
+        "minecraft:adventure/hero_of_the_village": [
+          64,
+          1269
+        ],
+        "minecraft:adventure/boss": [
+          64,
+          567
+        ],
+        "minecraft:adventure/read_power_of_chiseled_bookshelf": [
+          32,
+          837
+        ],
+        "quark:content/get_forgotten_hat": [
+          64,
+          486
+        ],
+        "caverns_and_chasms:adventure/use_tuning_fork": [
+          64,
+          1134
+        ],
+        "caverns_and_chasms:adventure/dismantle_item": [
+          64,
+          1215
+        ],
+        "minecraft:nether/use_lodestone": [
+          32,
+          1390
+        ],
+        "minecraft:adventure/trade": [
+          32,
+          1174
+        ],
+        "minecraft:adventure/spyglass_at_ghast": [
+          96,
+          1053
+        ],
+        "minecraft:adventure/trim_with_any_armor_pattern": [
+          32,
+          1228
+        ],
+        "caverns_and_chasms:adventure/repair_with_zirconia": [
+          64,
+          54
+        ],
+        "minecraft:adventure/trial_safehouse": [
+          64,
+          675
+        ],
+        "caverns_and_chasms:nether/equip_monocle": [
+          64,
+          1377
+        ],
+        "minecraft:adventure/throw_trident": [
+          64,
+          432
+        ],
+        "caverns_and_chasms:adventure/smelt_copper": [
+          32,
+          1080
+        ],
+        "caverns_and_chasms:adventure/ricochet_bullseye": [
+          64,
+          189
+        ],
+        "minecraft:adventure/crafters_crafting_crafters": [
+          32,
+          108
+        ],
+        "natures_spirit:adventure/sandy_forage": [
+          64,
+          972
+        ],
+        "minecraft:adventure/honey_block_slide": [
+          32,
+          270
+        ],
+        "minecraft:adventure/ol_betsy": [
+          32,
+          810
+        ],
+        "caverns_and_chasms:adventure/bejeweled_anvil_repair": [
+          32,
+          54
+        ],
+        "minecraft:adventure/luck_potion": [
+          64,
+          621
+        ],
+        "minecraft:adventure/blowback": [
+          64,
+          540
+        ],
+        "minecraft:adventure/who_needs_rockets": [
+          64,
+          756
+        ]
+      }
+    },
+    "clutterbestiary:bestiary/root": {
+      "background": "minecraft:textures/gui/advancements/backgrounds/husbandry.png",
+      "index": 5,
+      "deleted": true,
+      "roots": [
+        "clutterbestiary:bestiary/root"
+      ]
+    },
+    "ends_delight:root": {
+      "background": "minecraft:textures/block/end_stone_bricks.png",
+      "index": 5,
+      "deleted": true,
+      "roots": [
+        "ends_delight:root"
+      ],
+      "positions": {
+        "ends_delight:root": [
+          0,
+          74
+        ],
+        "ends_delight:get_levitation_buff_by_consuming_dish": [
+          64,
+          189
+        ],
+        "ends_delight:get_bubble_tea": [
+          64,
+          108
+        ],
+        "ends_delight:get_assorted_salad": [
+          64,
+          81
+        ],
+        "ends_delight:get_dragon_tooth_knife": [
+          64,
+          27
+        ],
+        "ends_delight:get_chorus_flower_tea": [
+          64,
+          135
+        ],
+        "ends_delight:get_dragon_leg_with_sauce": [
+          64,
+          162
+        ],
+        "ends_delight:the_end_chef": [
+          32,
+          135
+        ],
+        "ends_delight:dragon_egg_shell_feast": [
+          64,
+          54
+        ],
+        "ends_delight:consume_enderman_gristle": [
+          64,
+          0
+        ],
+        "ends_delight:get_non_hatchable_dragon_egg": [
+          32,
+          54
+        ],
+        "ends_delight:get_knife": [
+          32,
+          13
+        ]
+      }
+    },
+    "farmersdelight:main/root": {
+      "background": "minecraft:textures/block/bricks.png",
+      "index": 5,
+      "roots": [
+        "farmersdelight:main/root",
+        "ends_delight:get_knife",
+        "ends_delight:the_end_chef",
+        "ends_delight:consume_enderman_gristle",
+        "ends_delight:get_dragon_tooth_knife"
+      ],
+      "positions": {
+        "farmersdelight:main/place_cooking_pot": [
+          64,
+          189
+        ],
+        "farmersdelight:main/get_rich_soil": [
+          128,
+          27
+        ],
+        "farmersdelight:main/place_skillet": [
+          96,
+          216
+        ],
+        "farmersdelight:main/get_mushroom_colony": [
+          64,
+          108
+        ],
+        "farmersdelight:main/obtain_netherite_knife": [
+          96,
+          81
+        ],
+        "farmersdelight:main/plant_rice": [
+          64,
+          162
+        ],
+        "farmersdelight:main/get_ham": [
+          64,
+          0
+        ],
+        "farmersdelight:main/root": [
+          0,
+          148
+        ],
+        "farmersdelight:main/master_chef": [
+          160,
+          189
+        ],
+        "farmersdelight:main/use_cutting_board": [
+          64,
+          81
+        ],
+        "farmersdelight:main/hit_raider_with_rotten_tomato": [
+          96,
+          135
+        ],
+        "culturaldelights:main/beanstalk": [
+          32,
+          13
+        ],
+        "farmersdelight:main/get_fd_seed": [
+          32,
+          135
+        ],
+        "farmersdelight:main/place_organic_compost": [
+          96,
+          27
+        ],
+        "farmersdelight:main/use_skillet": [
+          64,
+          216
+        ],
+        "farmersdelight:main/eat_nourishing_food": [
+          96,
+          189
+        ],
+        "farmersdelight:main/place_campfire": [
+          32,
+          202
+        ],
+        "culturaldelights:main/intoxication": [
+          64,
+          297
+        ],
+        "farmersdelight:main/harvest_straw": [
+          64,
+          27
+        ],
+        "farmersdelight:main/place_feast": [
+          128,
+          189
+        ],
+        "culturaldelights:main/salt": [
+          64,
+          54
+        ],
+        "culturaldelights:main/acid": [
+          64,
+          243
+        ],
+        "culturaldelights:main/pickle": [
+          64,
+          324
+        ],
+        "culturaldelights:main/vat": [
+          32,
+          283
+        ],
+        "culturaldelights:main/cheesy": [
+          64,
+          270
+        ],
+        "culturaldelights:main/max_intoxication": [
+          96,
+          297
+        ],
+        "farmersdelight:main/plant_all_crops": [
+          96,
+          162
+        ],
+        "farmersdelight:main/harvest_ropelogged_tomato": [
+          64,
+          135
+        ],
+        "ends_delight:get_levitation_buff_by_consuming_dish": [
+          64,
+          424
+        ],
+        "ends_delight:get_bubble_tea": [
+          96,
+          445
+        ],
+        "ends_delight:get_assorted_salad": [
+          63,
+          361
+        ],
+        "ends_delight:get_dragon_tooth_knife": [
+          96,
+          364
+        ],
+        "ends_delight:get_chorus_flower_tea": [
+          96,
+          472
+        ],
+        "ends_delight:get_dragon_leg_with_sauce": [
+          96,
+          499
+        ],
+        "ends_delight:the_end_chef": [
+          32,
+          392
+        ],
+        "ends_delight:dragon_egg_shell_feast": [
+          96,
+          392
+        ],
+        "ends_delight:consume_enderman_gristle": [
+          96,
+          337
+        ],
+        "ends_delight:get_non_hatchable_dragon_egg": [
+          64,
+          392
+        ],
+        "ends_delight:root": [
+          32,
+          411
+        ],
+        "ends_delight:get_knife": [
+          64,
+          351
+        ],
+        "farmersdelight:main/craft_knife": [
+          32,
+          40
+        ]
+      }
+    },
+    "neoecoae:eco/root": {
+      "background": "neoecoae:textures/gui/advancements/background.png",
+      "index": 5,
+      "deleted": true,
+      "roots": [
+        "neoecoae:eco/root"
+      ],
+      "positions": {
+        "neoecoae:eco/root": [
+          0,
+          27
+        ],
+        "neoecoae:eco/infinite_component": [
+          128,
+          27
+        ],
+        "neoecoae:eco/host_l6": [
+          64,
+          27
+        ],
+        "neoecoae:eco/host_l4": [
+          32,
+          27
+        ],
+        "neoecoae:eco/host_l9": [
+          96,
+          27
+        ]
+      }
+    },
+    "ae2:main/root": {
+      "background": "ae2:textures/block/sky_stone_brick.png",
+      "index": 5,
+      "roots": [
+        "ae2:main/root",
+        "neoecoae:eco/host_l4",
+        "neoecoae:eco/energized_crystal_lightning",
+        "neoecoae:eco/integrated_working_station"
+      ],
+      "positions": {
+        "ae2:main/charger": [
+          32,
+          67
+        ],
+        "ae2:main/crafting_cpu": [
+          160,
+          108
+        ],
+        "ae2:main/recursive": [
+          192,
+          81
+        ],
+        "ae2:main/facade": [
+          160,
+          0
+        ],
+        "ae2:main/network3": [
+          224,
+          27
+        ],
+        "ae2:main/network2": [
+          192,
+          27
+        ],
+        "ae2:main/storage_bus": [
+          160,
+          81
+        ],
+        "ae2:main/qnb": [
+          192,
+          54
+        ],
+        "ae2:main/crafting_terminal": [
+          96,
+          108
+        ],
+        "ae2:main/ioport": [
+          128,
+          148
+        ],
+        "ae2:main/spatial_ioport": [
+          160,
+          148
+        ],
+        "ae2:main/glass_cable": [
+          128,
+          40
+        ],
+        "ae2:main/spatial_explorer": [
+          192,
+          148
+        ],
+        "ae2:main/growth_accelerator": [
+          128,
+          67
+        ],
+        "ae2:main/p2p": [
+          160,
+          54
+        ],
+        "ae2:main/root": [
+          0,
+          101
+        ],
+        "ae2:main/pattern_encoding_terminal": [
+          128,
+          108
+        ],
+        "ae2:main/storage_cell": [
+          96,
+          162
+        ],
+        "ae2:main/network_tool": [
+          96,
+          135
+        ],
+        "ae2:main/presses": [
+          32,
+          135
+        ],
+        "ae2:main/controller": [
+          64,
+          135
+        ],
+        "ae2:main/portable_cell": [
+          128,
+          175
+        ],
+        "neoecoae:eco/root": [
+          32,
+          27
+        ],
+        "neoecoae:eco/infinite_component": [
+          160,
+          219
+        ],
+        "neoecoae:eco/host_l6": [
+          96,
+          219
+        ],
+        "neoecoae:eco/host_l4": [
+          64,
+          219
+        ],
+        "neoecoae:eco/host_l9": [
+          128,
+          219
+        ],
+        "ae2:main/network1": [
+          160,
+          27
+        ],
+        "ae2:main/fluix": [
+          96,
+          54
+        ],
+        "ae2:main/compass": [
+          64,
+          81
+        ],
+        "ae2:main/charged_quartz": [
+          64,
+          54
+        ],
+        "neoecoae:eco/energized_crystal_lightning": [
+          32,
+          187
+        ],
+        "neoecoae:eco/large_integrated_formed": [
+          96,
+          187
+        ],
+        "neoecoae:eco/integrated_working_station": [
+          64,
+          187
+        ]
+      }
+    },
+    "mutantmonsters:root": {
+      "background": "minecraft:textures/gui/advancements/backgrounds/stone.png",
+      "index": 5,
+      "deleted": true,
+      "roots": [
+        "mutantmonsters:root"
+      ],
+      "positions": {
+        "mutantmonsters:gunpowder_spice": [
+          32,
+          40
+        ],
+        "mutantmonsters:root": [
+          0,
+          47
+        ],
+        "mutantmonsters:hulk_smash": [
+          64,
+          0
+        ],
+        "mutantmonsters:burn_zombie_burn": [
+          32,
+          0
+        ],
+        "mutantmonsters:no_bones_about_it": [
+          32,
+          67
+        ],
+        "mutantmonsters:you_da_bomby": [
+          32,
+          94
+        ],
+        "mutantmonsters:frosty_the_snow_golem": [
+          64,
+          27
+        ],
+        "mutantmonsters:spider_pig_spider_pig": [
+          64,
+          54
+        ]
+      }
+    },
+    "minecraft:end/root": {
+      "background": "minecraft:textures/gui/advancements/backgrounds/end.png",
+      "index": 4,
+      "roots": [
+        "minecraft:end/root"
+      ],
+      "positions": {
+        "the_beyond:the_beyond/geyser": [
+          96,
+          391
+        ],
+        "enderscape:unlock_end_vault": [
+          128,
+          108
+        ],
+        "enderscape:rustle_bucket": [
+          96,
+          148
+        ],
+        "nova_structures:end/find_end_lighthouse": [
+          64,
+          499
+        ],
+        "minecraft:end/kill_dragon": [
+          32,
+          361
+        ],
+        "the_beyond:the_beyond/rake_nacre": [
+          128,
+          256
+        ],
+        "the_beyond:the_beyond/sacred_passage": [
+          128,
+          445
+        ],
+        "the_beyond:the_beyond/tame_bauble": [
+          128,
+          310
+        ],
+        "the_beyond:the_beyond/casting": [
+          128,
+          391
+        ],
+        "the_beyond:the_beyond/fill_projector": [
+          224,
+          378
+        ],
+        "the_beyond:the_beyond/befriend_lantern": [
+          96,
+          175
+        ],
+        "the_beyond:the_beyond/freeze": [
+          160,
+          391
+        ],
+        "the_beyond:the_beyond/pass_the_torch": [
+          160,
+          202
+        ],
+        "the_beyond:the_beyond/create_bauble": [
+          160,
+          229
+        ],
+        "minecraft:end/dragon_egg": [
+          64,
+          195
+        ],
+        "nova_structures:end/kill_phantom_boss": [
+          96,
+          472
+        ],
+        "the_beyond:the_beyond/snapshot": [
+          192,
+          391
+        ],
+        "minecraft:end/levitate": [
+          128,
+          81
+        ],
+        "the_beyond:the_beyond/memory_full": [
+          224,
+          405
+        ],
+        "enderscape:transdimensional": [
+          192,
+          27
+        ],
+        "enderscape:long_distance": [
+          160,
+          27
+        ],
+        "the_beyond:the_beyond/memories_returned": [
+          160,
+          445
+        ],
+        "enderscape:glide_onto_drifter": [
+          160,
+          0
+        ],
+        "enderscape:explore_end": [
+          96,
+          121
+        ],
+        "enderscape:bottle_drift_jelly": [
+          96,
+          0
+        ],
+        "enderscape:drift_leggings": [
+          128,
+          0
+        ],
+        "the_beyond:the_beyond/complete_refuge": [
+          160,
+          418
+        ],
+        "the_beyond:the_beyond/discover_projection": [
+          256,
+          378
+        ],
+        "the_beyond:the_beyond/wax_trinket": [
+          160,
+          324
+        ],
+        "minecraft:end/find_end_city": [
+          96,
+          94
+        ],
+        "minecraft:end/enter_end_gateway": [
+          64,
+          222
+        ],
+        "the_beyond:the_beyond/gift_enadrake": [
+          96,
+          418
+        ],
+        "the_beyond:the_beyond/gift_rare_enadrake": [
+          128,
+          418
+        ],
+        "the_beyond:the_beyond/as_above": [
+          224,
+          445
+        ],
+        "the_beyond:the_beyond/strip_mirror": [
+          128,
+          283
+        ],
+        "nova_structures:end/find_end_castle": [
+          64,
+          472
+        ],
+        "minecraft:end/elytra": [
+          160,
+          108
+        ],
+        "the_beyond:the_beyond/bucket_trinket": [
+          160,
+          297
+        ],
+        "the_beyond:the_beyond/so_below": [
+          192,
+          445
+        ],
+        "minecraft:end/dragon_breath": [
+          64,
+          168
+        ],
+        "the_beyond:the_beyond/use_refuge": [
+          192,
+          418
+        ],
+        "minecraft:end/root": [
+          0,
+          361
+        ],
+        "the_beyond:the_beyond/brush_lantern": [
+          128,
+          162
+        ],
+        "the_beyond:the_beyond/full_power_magnet": [
+          96,
+          364
+        ],
+        "the_beyond:the_beyond/defying_the_void": [
+          192,
+          202
+        ],
+        "enderscape:craft_nebulite": [
+          96,
+          40
+        ],
+        "enderscape:mirror_teleport": [
+          128,
+          27
+        ],
+        "enderscape:pull_item_with_attractor": [
+          128,
+          54
+        ],
+        "the_beyond:the_beyond/collect_pearl": [
+          96,
+          270
+        ],
+        "the_beyond:the_beyond/discover_all_projection": [
+          288,
+          378
+        ],
+        "the_beyond:the_beyond/walk_the_rope": [
+          128,
+          337
+        ],
+        "the_beyond:the_beyond/select_trinket": [
+          192,
+          297
+        ],
+        "the_beyond:the_beyond/offering_remembered": [
+          96,
+          445
+        ],
+        "the_beyond:the_beyond/encounter_stalker": [
+          96,
+          337
+        ],
+        "the_beyond:the_beyond/ectoplasmic_ignition": [
+          128,
+          189
+        ],
+        "the_beyond:the_beyond/ectoplasmic_ignition_2": [
+          160,
+          175
+        ],
+        "the_beyond:the_beyond/clinamen": [
+          128,
+          229
+        ]
+      }
+    },
+    "lingua_mundi:grant_book": {
+      "background": "minecraft:textures/block/stripped_spruce_log.png",
+      "index": 5,
+      "roots": [
+        "lingua_mundi:grant_book"
+      ],
+      "positions": {
+        "lingua_mundi:grant_book": [
+          0,
+          81
+        ],
+        "lingua_mundi:master_discovery": [
+          96,
+          27
+        ],
+        "lingua_mundi:all_errors": [
+          64,
+          0
+        ],
+        "lingua_mundi:discovering_spells": [
+          32,
+          27
+        ],
+        "lingua_mundi:experienced_discovery": [
+          64,
+          27
+        ],
+        "lingua_mundi:an_error": [
+          32,
+          0
+        ],
+        "lingua_mundi:first_spell": [
+          96,
+          135
+        ],
+        "lingua_mundi:slate": [
+          64,
+          54
+        ],
+        "lingua_mundi:witness_lightning": [
+          32,
+          162
+        ],
+        "lingua_mundi:drafting_table": [
+          32,
+          54
+        ],
+        "lingua_mundi:leave_overworld": [
+          32,
+          108
+        ],
+        "lingua_mundi:gemcutter": [
+          32,
+          81
+        ],
+        "lingua_mundi:stavecrafter": [
+          32,
+          135
+        ],
+        "lingua_mundi:casting_staff": [
+          64,
+          135
+        ]
+      }
+    },
+    "e2s2:eess_root": {}
+  },
+  "deleted_advancements": {
+    "alloyed:forge": {
+      "owner": "reliable_advancements:standalone",
+      "tab": "minecraft:story/root",
+      "title": "{\"translate\":\"advancements.alloyed.forge.title\"}",
+      "icon": "alloyed:forge"
+    },
+    "alloyed:bronze_ingot": {
+      "owner": "reliable_advancements:standalone",
+      "tab": "minecraft:story/root",
+      "title": "{\"translate\":\"advancements.alloyed.bronze_ingot.title\"}",
+      "icon": "alloyed:bronze_ingot"
+    },
+    "alloyed:bronze_instruments": {
+      "owner": "reliable_advancements:standalone",
+      "tab": "minecraft:story/root",
+      "title": "{\"translate\":\"advancements.alloyed.bronze_instruments.title\"}",
+      "icon": "alloyed:bronze_bell"
+    },
+    "alloyed:steel_ingot": {
+      "owner": "reliable_advancements:standalone",
+      "tab": "minecraft:story/root",
+      "title": "{\"translate\":\"advancements.alloyed.steel_ingot.title\"}",
+      "icon": "alloyed:steel_ingot"
+    },
+    "alexsmobs:alexsmobs/root": {
+      "owner": "alexsmobs:alexsmobs/root",
+      "tab": "alexsmobs:alexsmobs/root",
+      "title": "{\"translate\":\"advancements.alexsmobs.root.title\"}",
+      "icon": "alexsmobs:animal_dictionary"
+    },
+    "alexsmobs:alexsmobs/straddler": {
+      "owner": "alexsmobs:alexsmobs/root",
+      "tab": "alexsmobs:alexsmobs/root",
+      "title": "{\"translate\":\"advancements.alexsmobs.straddler.title\"}",
+      "icon": "alexsmobs:tab_icon"
+    },
+    "alexsmobs:alexsmobs/skreecher": {
+      "owner": "alexsmobs:alexsmobs/root",
+      "tab": "alexsmobs:alexsmobs/root",
+      "title": "{\"translate\":\"advancements.alexsmobs.skreecher.title\"}",
+      "icon": "alexsmobs:tab_icon"
+    },
+    "alexsmobs:alexsmobs/froststalker_kill": {
+      "owner": "alexsmobs:alexsmobs/root",
+      "tab": "alexsmobs:alexsmobs/root",
+      "title": "{\"translate\":\"advancements.alexsmobs.froststalker_kill.title\"}",
+      "icon": "alexsmobs:froststalker_horn"
+    },
+    "alexsmobs:alexsmobs/kangaroo": {
+      "owner": "alexsmobs:alexsmobs/root",
+      "tab": "alexsmobs:alexsmobs/root",
+      "title": "{\"translate\":\"advancements.alexsmobs.kangaroo.title\"}",
+      "icon": "alexsmobs:tab_icon"
+    },
+    "alexsmobs:alexsmobs/underminer": {
+      "owner": "alexsmobs:alexsmobs/root",
+      "tab": "alexsmobs:alexsmobs/root",
+      "title": "{\"translate\":\"advancements.alexsmobs.underminer.title\"}",
+      "icon": "alexsmobs:tab_icon"
+    },
+    "alexsmobs:alexsmobs/rattlesnake": {
+      "owner": "alexsmobs:alexsmobs/root",
+      "tab": "alexsmobs:alexsmobs/root",
+      "title": "{\"translate\":\"advancements.alexsmobs.rattlesnake.title\"}",
+      "icon": "alexsmobs:tab_icon"
+    },
+    "alexsmobs:alexsmobs/tarantula_hawk": {
+      "owner": "alexsmobs:alexsmobs/root",
+      "tab": "alexsmobs:alexsmobs/root",
+      "title": "{\"translate\":\"advancements.alexsmobs.tarantula_hawk.title\"}",
+      "icon": "alexsmobs:tab_icon"
+    },
+    "alexsmobs:alexsmobs/sculk_boomer": {
+      "owner": "alexsmobs:alexsmobs/root",
+      "tab": "alexsmobs:alexsmobs/root",
+      "title": "{\"translate\":\"advancements.alexsmobs.sculk_boomer.title\"}",
+      "icon": "alexsmobs:sculk_boomer"
+    },
+    "alexsmobs:alexsmobs/grizzly_bear": {
+      "owner": "alexsmobs:alexsmobs/root",
+      "tab": "alexsmobs:alexsmobs/root",
+      "title": "{\"translate\":\"advancements.alexsmobs.grizzly_bear.title\"}",
+      "icon": "alexsmobs:tab_icon"
+    },
+    "alexsmobs:alexsmobs/laviathan_spyglass": {
+      "owner": "alexsmobs:alexsmobs/root",
+      "tab": "alexsmobs:alexsmobs/root",
+      "title": "{\"translate\":\"advancements.alexsmobs.laviathan_spyglass.title\"}",
+      "icon": "minecraft:spyglass"
+    },
+    "alexsmobs:alexsmobs/acacia_blossom": {
+      "owner": "alexsmobs:alexsmobs/root",
+      "tab": "alexsmobs:alexsmobs/root",
+      "title": "{\"translate\":\"advancements.alexsmobs.acacia_blossom.title\"}",
+      "icon": "alexsmobs:acacia_blossom"
+    },
+    "alexsmobs:alexsmobs/enderiophage": {
+      "owner": "alexsmobs:alexsmobs/root",
+      "tab": "alexsmobs:alexsmobs/root",
+      "title": "{\"translate\":\"advancements.alexsmobs.enderiophage.title\"}",
+      "icon": "alexsmobs:tab_icon"
+    },
+    "alexsmobs:alexsmobs/ender_flu": {
+      "owner": "alexsmobs:alexsmobs/root",
+      "tab": "alexsmobs:alexsmobs/root",
+      "title": "{\"translate\":\"advancements.alexsmobs.ender_flu.title\"}",
+      "icon": "citadel:effect_item"
+    },
+    "alexsmobs:alexsmobs/capsid": {
+      "owner": "alexsmobs:alexsmobs/root",
+      "tab": "alexsmobs:alexsmobs/root",
+      "title": "{\"translate\":\"advancements.alexsmobs.capsid.title\"}",
+      "icon": "alexsmobs:capsid"
+    },
+    "alexsmobs:alexsmobs/crocodile": {
+      "owner": "alexsmobs:alexsmobs/root",
+      "tab": "alexsmobs:alexsmobs/root",
+      "title": "{\"translate\":\"advancements.alexsmobs.crocodile.title\"}",
+      "icon": "alexsmobs:tab_icon"
+    },
+    "alexsmobs:alexsmobs/tame_grizzly_bear": {
+      "owner": "alexsmobs:alexsmobs/root",
+      "tab": "alexsmobs:alexsmobs/root",
+      "title": "{\"translate\":\"advancements.alexsmobs.tame_grizzly_bear.title\"}",
+      "icon": "minecraft:salmon"
+    },
+    "alexsmobs:alexsmobs/skunk": {
+      "owner": "alexsmobs:alexsmobs/root",
+      "tab": "alexsmobs:alexsmobs/root",
+      "title": "{\"translate\":\"advancements.alexsmobs.skunk.title\"}",
+      "icon": "alexsmobs:tab_icon"
+    },
+    "alexsmobs:alexsmobs/tame_tarantula_hawk": {
+      "owner": "alexsmobs:alexsmobs/root",
+      "tab": "alexsmobs:alexsmobs/root",
+      "title": "{\"translate\":\"advancements.alexsmobs.tame_tarantula_hawk.title\"}",
+      "icon": "minecraft:spider_eye"
+    },
+    "alexsmobs:alexsmobs/tame_bald_eagle": {
+      "owner": "alexsmobs:alexsmobs/root",
+      "tab": "alexsmobs:alexsmobs/root",
+      "title": "{\"translate\":\"advancements.alexsmobs.tame_bald_eagle.title\"}",
+      "icon": "alexsmobs:tab_icon"
+    },
+    "alexsmobs:alexsmobs/sunbird_blessing": {
+      "owner": "alexsmobs:alexsmobs/root",
+      "tab": "alexsmobs:alexsmobs/root",
+      "title": "{\"translate\":\"advancements.alexsmobs.sunbird_blessing.title\"}",
+      "icon": "alexsmobs:tab_icon"
+    },
+    "alexsmobs:alexsmobs/mysterious_worm": {
+      "owner": "alexsmobs:alexsmobs/root",
+      "tab": "alexsmobs:alexsmobs/root",
+      "title": "{\"translate\":\"advancements.alexsmobs.mysterious_worm.title\"}",
+      "icon": "alexsmobs:mysterious_worm"
+    },
+    "alexsmobs:alexsmobs/seagull_steal": {
+      "owner": "alexsmobs:alexsmobs/root",
+      "tab": "alexsmobs:alexsmobs/root",
+      "title": "{\"translate\":\"advancements.alexsmobs.seagull_steal.title\"}",
+      "icon": "alexsmobs:tab_icon"
+    },
+    "alexsmobs:alexsmobs/banana": {
+      "owner": "alexsmobs:alexsmobs/root",
+      "tab": "alexsmobs:alexsmobs/root",
+      "title": "{\"translate\":\"advancements.alexsmobs.banana.title\"}",
+      "icon": "alexsmobs:banana"
+    },
+    "alexsmobs:alexsmobs/tame_capuchin": {
+      "owner": "alexsmobs:alexsmobs/root",
+      "tab": "alexsmobs:alexsmobs/root",
+      "title": "{\"translate\":\"advancements.alexsmobs.tame_capuchin_monkey.title\"}",
+      "icon": "alexsmobs:tab_icon"
+    },
+    "alexsmobs:alexsmobs/emu": {
+      "owner": "alexsmobs:alexsmobs/root",
+      "tab": "alexsmobs:alexsmobs/root",
+      "title": "{\"translate\":\"advancements.alexsmobs.emu.title\"}",
+      "icon": "alexsmobs:tab_icon"
+    },
+    "alexsmobs:alexsmobs/soul_vulture": {
+      "owner": "alexsmobs:alexsmobs/root",
+      "tab": "alexsmobs:alexsmobs/root",
+      "title": "{\"translate\":\"advancements.alexsmobs.soul_vulture.title\"}",
+      "icon": "alexsmobs:tab_icon"
+    },
+    "alexsmobs:alexsmobs/guster": {
+      "owner": "alexsmobs:alexsmobs/root",
+      "tab": "alexsmobs:alexsmobs/root",
+      "title": "{\"translate\":\"advancements.alexsmobs.guster.title\"}",
+      "icon": "alexsmobs:tab_icon"
+    },
+    "alexsmobs:alexsmobs/breed_hummingbird": {
+      "owner": "alexsmobs:alexsmobs/root",
+      "tab": "alexsmobs:alexsmobs/root",
+      "title": "{\"translate\":\"advancements.alexsmobs.breed_hummingbird.title\"}",
+      "icon": "alexsmobs:tab_icon"
+    },
+    "alexsmobs:alexsmobs/soul_heart": {
+      "owner": "alexsmobs:alexsmobs/root",
+      "tab": "alexsmobs:alexsmobs/root",
+      "title": "{\"translate\":\"advancements.alexsmobs.soul_heart.title\"}",
+      "icon": "alexsmobs:soul_heart"
+    },
+    "alexsmobs:alexsmobs/save_cachalot_whale": {
+      "owner": "alexsmobs:alexsmobs/root",
+      "tab": "alexsmobs:alexsmobs/root",
+      "title": "{\"translate\":\"advancements.alexsmobs.save_cachalot_whale.title\"}",
+      "icon": "alexsmobs:tab_icon"
+    },
+    "alexsmobs:alexsmobs/stomp_leafcutter_anthill": {
+      "owner": "alexsmobs:alexsmobs/root",
+      "tab": "alexsmobs:alexsmobs/root",
+      "title": "{\"translate\":\"advancements.alexsmobs.stomp_leafcutter_anthill.title\"}",
+      "icon": "alexsmobs:tab_icon"
+    },
+    "alexsmobs:alexsmobs/tigers_blessing": {
+      "owner": "alexsmobs:alexsmobs/root",
+      "tab": "alexsmobs:alexsmobs/root",
+      "title": "{\"translate\":\"advancements.alexsmobs.tigers_blessing.title\"}",
+      "icon": "alexsmobs:tab_icon"
+    },
+    "alexsmobs:alexsmobs/rainbow_jelly": {
+      "owner": "alexsmobs:alexsmobs/root",
+      "tab": "alexsmobs:alexsmobs/root",
+      "title": "{\"translate\":\"advancements.alexsmobs.rainbow_jelly.title\"}",
+      "icon": "alexsmobs:tab_icon"
+    },
+    "alexsmobs:alexsmobs/void_worm_summon": {
+      "owner": "alexsmobs:alexsmobs/root",
+      "tab": "alexsmobs:alexsmobs/root",
+      "title": "{\"translate\":\"advancements.alexsmobs.void_worm_summon.title\"}",
+      "icon": "alexsmobs:tab_icon"
+    },
+    "alexsmobs:alexsmobs/skelewag": {
+      "owner": "alexsmobs:alexsmobs/root",
+      "tab": "alexsmobs:alexsmobs/root",
+      "title": "{\"translate\":\"advancements.alexsmobs.skelewag.title\"}",
+      "icon": "alexsmobs:tab_icon"
+    },
+    "alexsmobs:alexsmobs/tame_gorilla": {
+      "owner": "alexsmobs:alexsmobs/root",
+      "tab": "alexsmobs:alexsmobs/root",
+      "title": "{\"translate\":\"advancements.alexsmobs.tame_gorilla.title\"}",
+      "icon": "alexsmobs:tab_icon"
+    },
+    "alexsmobs:alexsmobs/orcas_might": {
+      "owner": "alexsmobs:alexsmobs/root",
+      "tab": "alexsmobs:alexsmobs/root",
+      "title": "{\"translate\":\"advancements.alexsmobs.orcas_might.title\"}",
+      "icon": "alexsmobs:tab_icon"
+    },
+    "alexsmobs:alexsmobs/banana_slug": {
+      "owner": "alexsmobs:alexsmobs/root",
+      "tab": "alexsmobs:alexsmobs/root",
+      "title": "{\"translate\":\"advancements.alexsmobs.banana_slug.title\"}",
+      "icon": "alexsmobs:tab_icon"
+    },
+    "alexsmobs:alexsmobs/maned_wolf_apple": {
+      "owner": "alexsmobs:alexsmobs/root",
+      "tab": "alexsmobs:alexsmobs/root",
+      "title": "{\"translate\":\"advancements.alexsmobs.maned_wolf_apple.title\"}",
+      "icon": "alexsmobs:tab_icon"
+    },
+    "alexsmobs:alexsmobs/gongylidia": {
+      "owner": "alexsmobs:alexsmobs/root",
+      "tab": "alexsmobs:alexsmobs/root",
+      "title": "{\"translate\":\"advancements.alexsmobs.gongylidia.title\"}",
+      "icon": "alexsmobs:gongylidia"
+    },
+    "alexsmobs:alexsmobs/tame_elephant": {
+      "owner": "alexsmobs:alexsmobs/root",
+      "tab": "alexsmobs:alexsmobs/root",
+      "title": "{\"translate\":\"advancements.alexsmobs.tame_elephant.title\"}",
+      "icon": "alexsmobs:tab_icon"
+    },
+    "alexsmobs:alexsmobs/lost_tentacle": {
+      "owner": "alexsmobs:alexsmobs/root",
+      "tab": "alexsmobs:alexsmobs/root",
+      "title": "{\"translate\":\"advancements.alexsmobs.lost_tentacle.title\"}",
+      "icon": "alexsmobs:lost_tentacle"
+    },
+    "alexsmobs:alexsmobs/froststalker_helmet": {
+      "owner": "alexsmobs:alexsmobs/root",
+      "tab": "alexsmobs:alexsmobs/root",
+      "title": "{\"translate\":\"advancements.alexsmobs.froststalker_helmet.title\"}",
+      "icon": "alexsmobs:froststalker_helmet"
+    },
+    "alexsmobs:alexsmobs/hummingbird_feeder": {
+      "owner": "alexsmobs:alexsmobs/root",
+      "tab": "alexsmobs:alexsmobs/root",
+      "title": "{\"translate\":\"advancements.alexsmobs.hummingbird_feeder.title\"}",
+      "icon": "alexsmobs:hummingbird_feeder"
+    },
+    "alexsmobs:alexsmobs/bison_spyglass": {
+      "owner": "alexsmobs:alexsmobs/root",
+      "tab": "alexsmobs:alexsmobs/root",
+      "title": "{\"translate\":\"advancements.alexsmobs.bison_spyglass.title\"}",
+      "icon": "alexsmobs:tab_icon"
+    },
+    "alexsmobs:alexsmobs/ghostly_pickaxe": {
+      "owner": "alexsmobs:alexsmobs/root",
+      "tab": "alexsmobs:alexsmobs/root",
+      "title": "{\"translate\":\"advancements.alexsmobs.ghostly_pickaxe.title\"}",
+      "icon": "alexsmobs:ghostly_pickaxe"
+    },
+    "alexsmobs:alexsmobs/crimson_mosquito": {
+      "owner": "alexsmobs:alexsmobs/root",
+      "tab": "alexsmobs:alexsmobs/root",
+      "title": "{\"translate\":\"advancements.alexsmobs.crimson_mosquito.title\"}",
+      "icon": "alexsmobs:tab_icon"
+    },
+    "alexsmobs:alexsmobs/leafcutter_ant_pupa": {
+      "owner": "alexsmobs:alexsmobs/root",
+      "tab": "alexsmobs:alexsmobs/root",
+      "title": "{\"translate\":\"advancements.alexsmobs.leafcutter_ant_pupa.title\"}",
+      "icon": "alexsmobs:leafcutter_ant_pupa"
+    },
+    "alexsmobs:alexsmobs/rocky_roller": {
+      "owner": "alexsmobs:alexsmobs/root",
+      "tab": "alexsmobs:alexsmobs/root",
+      "title": "{\"translate\":\"advancements.alexsmobs.rocky_roller.title\"}",
+      "icon": "alexsmobs:tab_icon"
+    },
+    "alexsmobs:alexsmobs/skelewag_skull": {
+      "owner": "alexsmobs:alexsmobs/root",
+      "tab": "alexsmobs:alexsmobs/root",
+      "title": "{\"translate\":\"advancements.alexsmobs.skelewag_skull.title\"}",
+      "icon": "citadel:fancy_item"
+    },
+    "alexsmobs:alexsmobs/tame_mantis_shrimp": {
+      "owner": "alexsmobs:alexsmobs/root",
+      "tab": "alexsmobs:alexsmobs/root",
+      "title": "{\"translate\":\"advancements.alexsmobs.tame_mantis_shrimp.title\"}",
+      "icon": "alexsmobs:tab_icon"
+    },
+    "alexsmobs:alexsmobs/maraca": {
+      "owner": "alexsmobs:alexsmobs/root",
+      "tab": "alexsmobs:alexsmobs/root",
+      "title": "{\"translate\":\"advancements.alexsmobs.maraca.title\"}",
+      "icon": "alexsmobs:maraca"
+    },
+    "alexsmobs:alexsmobs/enderiophage_rocket": {
+      "owner": "alexsmobs:alexsmobs/root",
+      "tab": "alexsmobs:alexsmobs/root",
+      "title": "{\"translate\":\"advancements.alexsmobs.enderiophage_rocket.title\"}",
+      "icon": "alexsmobs:enderiophage_rocket"
+    },
+    "alexsmobs:alexsmobs/murmur": {
+      "owner": "alexsmobs:alexsmobs/root",
+      "tab": "alexsmobs:alexsmobs/root",
+      "title": "{\"translate\":\"advancements.alexsmobs.murmur.title\"}",
+      "icon": "alexsmobs:tab_icon"
+    },
+    "alexsmobs:alexsmobs/tame_flutter": {
+      "owner": "alexsmobs:alexsmobs/root",
+      "tab": "alexsmobs:alexsmobs/root",
+      "title": "{\"translate\":\"advancements.alexsmobs.tame_flutter.title\"}",
+      "icon": "alexsmobs:tab_icon"
+    },
+    "alexsmobs:alexsmobs/crimson_mosquito_sick": {
+      "owner": "alexsmobs:alexsmobs/root",
+      "tab": "alexsmobs:alexsmobs/root",
+      "title": "{\"translate\":\"advancements.alexsmobs.crimson_mosquito_sick.title\"}",
+      "icon": "citadel:fancy_item"
+    },
+    "alexsmobs:alexsmobs/elephant_swag": {
+      "owner": "alexsmobs:alexsmobs/root",
+      "tab": "alexsmobs:alexsmobs/root",
+      "title": "{\"translate\":\"advancements.alexsmobs.elephant_swag.title\"}",
+      "icon": "alexsmobs:tab_icon"
+    },
+    "alexsmobs:alexsmobs/stink_bottle": {
+      "owner": "alexsmobs:alexsmobs/root",
+      "tab": "alexsmobs:alexsmobs/root",
+      "title": "{\"translate\":\"advancements.alexsmobs.stink_bottle.title\"}",
+      "icon": "alexsmobs:stink_bottle"
+    },
+    "alexsmobs:alexsmobs/warped_mosco_kill": {
+      "owner": "alexsmobs:alexsmobs/root",
+      "tab": "alexsmobs:alexsmobs/root",
+      "title": "{\"translate\":\"advancements.alexsmobs.warped_mosco_kill.title\"}",
+      "icon": "alexsmobs:tab_icon"
+    },
+    "alexsmobs:alexsmobs/stradpole_feed": {
+      "owner": "alexsmobs:alexsmobs/root",
+      "tab": "alexsmobs:alexsmobs/root",
+      "title": "{\"translate\":\"advancements.alexsmobs.stradpole_feed.title\"}",
+      "icon": "alexsmobs:tab_icon"
+    },
+    "alexsmobs:alexsmobs/breed_froststalker": {
+      "owner": "alexsmobs:alexsmobs/root",
+      "tab": "alexsmobs:alexsmobs/root",
+      "title": "{\"translate\":\"advancements.alexsmobs.breed_froststalker.title\"}",
+      "icon": "alexsmobs:tab_icon"
+    },
+    "alexsmobs:alexsmobs/straddleboard": {
+      "owner": "alexsmobs:alexsmobs/root",
+      "tab": "alexsmobs:alexsmobs/root",
+      "title": "{\"translate\":\"advancements.alexsmobs.straddleboard.title\"}",
+      "icon": "alexsmobs:straddleboard"
+    },
+    "alexsmobs:alexsmobs/gustmaker": {
+      "owner": "alexsmobs:alexsmobs/root",
+      "tab": "alexsmobs:alexsmobs/root",
+      "title": "{\"translate\":\"advancements.alexsmobs.gustmaker.title\"}",
+      "icon": "alexsmobs:gustmaker"
+    },
+    "alexsmobs:alexsmobs/straddle_saddle": {
+      "owner": "alexsmobs:alexsmobs/root",
+      "tab": "alexsmobs:alexsmobs/root",
+      "title": "{\"translate\":\"advancements.alexsmobs.straddle_saddle.title\"}",
+      "icon": "alexsmobs:straddle_saddle"
+    },
+    "alexsmobs:alexsmobs/emu_dodge": {
+      "owner": "alexsmobs:alexsmobs/root",
+      "tab": "alexsmobs:alexsmobs/root",
+      "title": "{\"translate\":\"advancements.alexsmobs.emu_dodge.title\"}",
+      "icon": "minecraft:blue_banner"
+    },
+    "alexsmobs:alexsmobs/tame_elephant_tusked": {
+      "owner": "alexsmobs:alexsmobs/root",
+      "tab": "alexsmobs:alexsmobs/root",
+      "title": "{\"translate\":\"advancements.alexsmobs.tame_elephant_tusked.title\"}",
+      "icon": "alexsmobs:tab_icon"
+    },
+    "alexsmobs:alexsmobs/blood_sprayer": {
+      "owner": "alexsmobs:alexsmobs/root",
+      "tab": "alexsmobs:alexsmobs/root",
+      "title": "{\"translate\":\"advancements.alexsmobs.blood_sprayer.title\"}",
+      "icon": "alexsmobs:blood_sprayer"
+    },
+    "alexsmobs:alexsmobs/rocky_shell": {
+      "owner": "alexsmobs:alexsmobs/root",
+      "tab": "alexsmobs:alexsmobs/root",
+      "title": "{\"translate\":\"advancements.alexsmobs.rocky_shell.title\"}",
+      "icon": "alexsmobs:rocky_shell"
+    },
+    "alexsmobs:alexsmobs/rainbow_glass": {
+      "owner": "alexsmobs:alexsmobs/root",
+      "tab": "alexsmobs:alexsmobs/root",
+      "title": "{\"translate\":\"advancements.alexsmobs.rainbow_glass.title\"}",
+      "icon": "alexsmobs:rainbow_glass"
+    },
+    "alexsmobs:alexsmobs/pocket_sand": {
+      "owner": "alexsmobs:alexsmobs/root",
+      "tab": "alexsmobs:alexsmobs/root",
+      "title": "{\"translate\":\"advancements.alexsmobs.pocket_sand.title\"}",
+      "icon": "citadel:fancy_item"
+    },
+    "alexsmobs:alexsmobs/breed_crocodile": {
+      "owner": "alexsmobs:alexsmobs/root",
+      "tab": "alexsmobs:alexsmobs/root",
+      "title": "{\"translate\":\"advancements.alexsmobs.breed_crocodile.title\"}",
+      "icon": "alexsmobs:crocodile_egg"
+    },
+    "alexsmobs:alexsmobs/laviathan_four_passengers": {
+      "owner": "alexsmobs:alexsmobs/root",
+      "tab": "alexsmobs:alexsmobs/root",
+      "title": "{\"translate\":\"advancements.alexsmobs.laviathan_four_passengers.title\"}",
+      "icon": "alexsmobs:tab_icon"
+    },
+    "alexsmobs:alexsmobs/mantis_shrimp_bucket": {
+      "owner": "alexsmobs:alexsmobs/root",
+      "tab": "alexsmobs:alexsmobs/root",
+      "title": "{\"translate\":\"advancements.alexsmobs.mantis_shrimp_bucket.title\"}",
+      "icon": "minecraft:water_bucket"
+    },
+    "alexsmobs:alexsmobs/cosmic_cod": {
+      "owner": "alexsmobs:alexsmobs/root",
+      "tab": "alexsmobs:alexsmobs/root",
+      "title": "{\"translate\":\"advancements.alexsmobs.cosmic_cod.title\"}",
+      "icon": "alexsmobs:cosmic_cod"
+    },
+    "alexsmobs:alexsmobs/falconry_glove": {
+      "owner": "alexsmobs:alexsmobs/root",
+      "tab": "alexsmobs:alexsmobs/root",
+      "title": "{\"translate\":\"advancements.alexsmobs.falconry_glove.title\"}",
+      "icon": "citadel:fancy_item"
+    },
+    "alexsmobs:alexsmobs/alligator_snapping_turtle": {
+      "owner": "alexsmobs:alexsmobs/root",
+      "tab": "alexsmobs:alexsmobs/root",
+      "title": "{\"translate\":\"advancements.alexsmobs.alligator_snapping_turtle.title\"}",
+      "icon": "alexsmobs:tab_icon"
+    },
+    "alexsmobs:alexsmobs/crimson_mosquito_larva": {
+      "owner": "alexsmobs:alexsmobs/root",
+      "tab": "alexsmobs:alexsmobs/root",
+      "title": "{\"translate\":\"advancements.alexsmobs.crimson_mosquito_larva.title\"}",
+      "icon": "alexsmobs:mosquito_larva"
+    },
+    "alexsmobs:alexsmobs/echolocator": {
+      "owner": "alexsmobs:alexsmobs/root",
+      "tab": "alexsmobs:alexsmobs/root",
+      "title": "{\"translate\":\"advancements.alexsmobs.echolocator.title\"}",
+      "icon": "alexsmobs:echolocator"
+    },
+    "alexsmobs:alexsmobs/squid_grapple": {
+      "owner": "alexsmobs:alexsmobs/root",
+      "tab": "alexsmobs:alexsmobs/root",
+      "title": "{\"translate\":\"advancements.alexsmobs.squid_grapple.title\"}",
+      "icon": "alexsmobs:squid_grapple"
+    },
+    "alexsmobs:alexsmobs/spectre": {
+      "owner": "alexsmobs:alexsmobs/root",
+      "tab": "alexsmobs:alexsmobs/root",
+      "title": "{\"translate\":\"advancements.alexsmobs.spectre.title\"}",
+      "icon": "alexsmobs:tab_icon"
+    },
+    "alexsmobs:alexsmobs/sopa_de_macaco": {
+      "owner": "alexsmobs:alexsmobs/root",
+      "tab": "alexsmobs:alexsmobs/root",
+      "title": "{\"translate\":\"advancements.alexsmobs.sopa_de_macaco.title\"}",
+      "icon": "citadel:fancy_item"
+    },
+    "alexsmobs:alexsmobs/tame_cosmaw": {
+      "owner": "alexsmobs:alexsmobs/root",
+      "tab": "alexsmobs:alexsmobs/root",
+      "title": "{\"translate\":\"advancements.alexsmobs.tame_cosmaw.title\"}",
+      "icon": "alexsmobs:tab_icon"
+    },
+    "alexsmobs:alexsmobs/void_worm_split": {
+      "owner": "alexsmobs:alexsmobs/root",
+      "tab": "alexsmobs:alexsmobs/root",
+      "title": "{\"translate\":\"advancements.alexsmobs.void_worm_split.title\"}",
+      "icon": "alexsmobs:void_worm_eye"
+    },
+    "alexsmobs:alexsmobs/la_cucaracha": {
+      "owner": "alexsmobs:alexsmobs/root",
+      "tab": "alexsmobs:alexsmobs/root",
+      "title": "{\"translate\":\"advancements.alexsmobs.la_cucaracha.title\"}",
+      "icon": "alexsmobs:tab_icon"
+    },
+    "alexsmobs:alexsmobs/breed_anteater": {
+      "owner": "alexsmobs:alexsmobs/root",
+      "tab": "alexsmobs:alexsmobs/root",
+      "title": "{\"translate\":\"advancements.alexsmobs.breed_anteater.title\"}",
+      "icon": "alexsmobs:tab_icon"
+    },
+    "alexsmobs:alexsmobs/void_worm_kill": {
+      "owner": "alexsmobs:alexsmobs/root",
+      "tab": "alexsmobs:alexsmobs/root",
+      "title": "{\"translate\":\"advancements.alexsmobs.void_worm_kill.title\"}",
+      "icon": "alexsmobs:void_worm_beak"
+    },
+    "alexsmobs:alexsmobs/stink_ray": {
+      "owner": "alexsmobs:alexsmobs/root",
+      "tab": "alexsmobs:alexsmobs/root",
+      "title": "{\"translate\":\"advancements.alexsmobs.stink_ray.title\"}",
+      "icon": "alexsmobs:stink_ray"
+    },
+    "alexsmobs:alexsmobs/spiked_scute": {
+      "owner": "alexsmobs:alexsmobs/root",
+      "tab": "alexsmobs:alexsmobs/root",
+      "title": "{\"translate\":\"advancements.alexsmobs.spiked_scute.title\"}",
+      "icon": "alexsmobs:spiked_scute"
+    },
+    "alexsmobs:alexsmobs/fish_bones": {
+      "owner": "alexsmobs:alexsmobs/root",
+      "tab": "alexsmobs:alexsmobs/root",
+      "title": "{\"translate\":\"advancements.alexsmobs.fish_bones.title\"}",
+      "icon": "alexsmobs:fish_bones"
+    },
+    "alexsmobs:alexsmobs/novelty_hat": {
+      "owner": "alexsmobs:alexsmobs/root",
+      "tab": "alexsmobs:alexsmobs/root",
+      "title": "{\"translate\":\"advancements.alexsmobs.novelty_hat.title\"}",
+      "icon": "citadel:fancy_item"
+    },
+    "alexsmobs:alexsmobs/hemolymph_blaster": {
+      "owner": "alexsmobs:alexsmobs/root",
+      "tab": "alexsmobs:alexsmobs/root",
+      "title": "{\"translate\":\"advancements.alexsmobs.hemolymph_blaster.title\"}",
+      "icon": "citadel:fancy_item"
+    },
+    "alexsmobs:alexsmobs/rocky_chestplate": {
+      "owner": "alexsmobs:alexsmobs/root",
+      "tab": "alexsmobs:alexsmobs/root",
+      "title": "{\"translate\":\"advancements.alexsmobs.rocky_chestplate.title\"}",
+      "icon": "alexsmobs:rocky_chestplate"
+    },
+    "alexsmobs:alexsmobs/tame_warped_toad": {
+      "owner": "alexsmobs:alexsmobs/root",
+      "tab": "alexsmobs:alexsmobs/root",
+      "title": "{\"translate\":\"advancements.alexsmobs.tame_warped_toad.title\"}",
+      "icon": "alexsmobs:tab_icon"
+    },
+    "alexsmobs:alexsmobs/endolocator": {
+      "owner": "alexsmobs:alexsmobs/root",
+      "tab": "alexsmobs:alexsmobs/root",
+      "title": "{\"translate\":\"advancements.alexsmobs.endolocator.title\"}",
+      "icon": "alexsmobs:endolocator"
+    },
+    "alexsmobs:alexsmobs/spiked_turtle_shell": {
+      "owner": "alexsmobs:alexsmobs/root",
+      "tab": "alexsmobs:alexsmobs/root",
+      "title": "{\"translate\":\"advancements.alexsmobs.spiked_turtle_shell.title\"}",
+      "icon": "alexsmobs:spiked_turtle_shell"
+    },
+    "alexsmobs:alexsmobs/crocodile_chestplate": {
+      "owner": "alexsmobs:alexsmobs/root",
+      "tab": "alexsmobs:alexsmobs/root",
+      "title": "{\"translate\":\"advancements.alexsmobs.crocodile_chestplate.title\"}",
+      "icon": "alexsmobs:crocodile_chestplate"
+    },
+    "alexsmobs:alexsmobs/falconry_hood": {
+      "owner": "alexsmobs:alexsmobs/root",
+      "tab": "alexsmobs:alexsmobs/root",
+      "title": "{\"translate\":\"advancements.alexsmobs.falconry_hood.title\"}",
+      "icon": "alexsmobs:falconry_hood"
+    },
+    "alexsmobs:alexsmobs/strange_fish_finder": {
+      "owner": "alexsmobs:alexsmobs/root",
+      "tab": "alexsmobs:alexsmobs/root",
+      "title": "{\"translate\":\"advancements.alexsmobs.strange_fish_finder.title\"}",
+      "icon": "alexsmobs:pupfish_locator"
+    },
+    "alexsmobs:alexsmobs/dimensional_carver": {
+      "owner": "alexsmobs:alexsmobs/root",
+      "tab": "alexsmobs:alexsmobs/root",
+      "title": "{\"translate\":\"advancements.alexsmobs.dimensional_carver.title\"}",
+      "icon": "citadel:fancy_item"
+    },
+    "alexsmobs:alexsmobs/bald_eagle_challenge": {
+      "owner": "alexsmobs:alexsmobs/root",
+      "tab": "alexsmobs:alexsmobs/root",
+      "title": "{\"translate\":\"advancements.alexsmobs.bald_eagle_challenge.title\"}",
+      "icon": "alexsmobs:tab_icon"
+    },
+    "alexsmobs:alexsmobs/devils_hole_pupfish_bucket": {
+      "owner": "alexsmobs:alexsmobs/root",
+      "tab": "alexsmobs:alexsmobs/root",
+      "title": "{\"translate\":\"advancements.alexsmobs.devils_hole_pupfish_bucket.title\"}",
+      "icon": "alexsmobs:tab_icon"
+    },
+    "alexsmobs:alexsmobs/shattered_dimensional_carver": {
+      "owner": "alexsmobs:alexsmobs/root",
+      "tab": "alexsmobs:alexsmobs/root",
+      "title": "{\"translate\":\"advancements.alexsmobs.shattered_dimensional_carver.title\"}",
+      "icon": "alexsmobs:shattered_dimensional_carver"
+    },
+    "alexsmobs:alexsmobs/farseer": {
+      "owner": "alexsmobs:alexsmobs/root",
+      "tab": "alexsmobs:alexsmobs/root",
+      "title": "{\"translate\":\"advancements.alexsmobs.farseer.title\"}",
+      "icon": "alexsmobs:tab_icon"
+    },
+    "alexsmobs:alexsmobs/transmutation_table": {
+      "owner": "alexsmobs:alexsmobs/root",
+      "tab": "alexsmobs:alexsmobs/root",
+      "title": "{\"translate\":\"advancements.alexsmobs.transmutation_table.title\"}",
+      "icon": "alexsmobs:transmutation_table"
+    },
+    "alexsmobs:alexsmobs/transmute_1000_items": {
+      "owner": "alexsmobs:alexsmobs/root",
+      "tab": "alexsmobs:alexsmobs/root",
+      "title": "{\"translate\":\"advancements.alexsmobs.transmute_1000_items.title\"}",
+      "icon": "alexsmobs:transmutation_table"
+    },
+    "create_connected:root": {
+      "owner": "create_connected:root",
+      "tab": "create_connected:root",
+      "title": "{\"translate\":\"advancement.create_connected.root\"}",
+      "icon": "create_connected:parallel_gearbox"
+    },
+    "create_connected:overpowered_brake_0": {
+      "owner": "create_connected:root",
+      "tab": "create_connected:root",
+      "title": "{\"translate\":\"advancement.create_connected.overpowered_brake_0\"}",
+      "icon": "create_connected:brake"
+    },
+    "create_connected:kinetic_battery": {
+      "owner": "create_connected:root",
+      "tab": "create_connected:root",
+      "title": "{\"translate\":\"advancement.create_connected.kinetic_battery\"}",
+      "icon": "create_connected:kinetic_battery"
+    },
+    "create_connected:brass_gearbox": {
+      "owner": "create_connected:root",
+      "tab": "create_connected:root",
+      "title": "{\"translate\":\"advancement.create_connected.brass_gearbox\"}",
+      "icon": "create_connected:brass_gearbox"
+    },
+    "create_connected:control_chip": {
+      "owner": "create_connected:root",
+      "tab": "create_connected:root",
+      "title": "{\"translate\":\"advancement.create_connected.control_chip\"}",
+      "icon": "create_connected:control_chip"
+    },
+    "create_connected:shear_pin": {
+      "owner": "create_connected:root",
+      "tab": "create_connected:root",
+      "title": "{\"translate\":\"advancement.create_connected.shear_pin\"}",
+      "icon": "create_connected:shear_pin"
+    },
+    "create_connected:sequenced_pulse_generator": {
+      "owner": "create_connected:root",
+      "tab": "create_connected:root",
+      "title": "{\"translate\":\"advancement.create_connected.sequenced_pulse_generator\"}",
+      "icon": "create_connected:sequenced_pulse_generator"
+    },
+    "create_connected:pulse_generator_infinite_loop": {
+      "owner": "create_connected:root",
+      "tab": "create_connected:root",
+      "title": "{\"translate\":\"advancement.create_connected.pulse_generator_infinite_loop\"}",
+      "icon": "create_connected:incomplete_control_chip"
+    },
+    "create_connected:overstress_clutch": {
+      "owner": "create_connected:root",
+      "tab": "create_connected:root",
+      "title": "{\"translate\":\"advancement.create_connected.overstress_clutch\"}",
+      "icon": "create_connected:overstress_clutch"
+    },
+    "furniture:furniture/root": {
+      "owner": "furniture:furniture/root",
+      "tab": "furniture:furniture/root",
+      "title": "{\"translate\":\"advancement.furniture.root\"}",
+      "icon": "furniture:sofa_red"
+    },
+    "furniture:furniture/pells_broken": {
+      "owner": "furniture:furniture/root",
+      "tab": "furniture:furniture/root",
+      "title": "{\"translate\":\"advancement.furniture.pells_broken\"}",
+      "icon": "furniture:pells"
+    },
+    "furniture:furniture/interior_designer": {
+      "owner": "furniture:furniture/root",
+      "tab": "furniture:furniture/root",
+      "title": "{\"translate\":\"advancement.furniture.interior_designer\"}",
+      "icon": "furniture:oak_dresser"
+    },
+    "furniture:furniture/gramophone": {
+      "owner": "furniture:furniture/root",
+      "tab": "furniture:furniture/root",
+      "title": "{\"translate\":\"advancement.furniture.gramophone\"}",
+      "icon": "furniture:gramophone"
+    },
+    "furniture:furniture/sit": {
+      "owner": "furniture:furniture/root",
+      "tab": "furniture:furniture/root",
+      "title": "{\"translate\":\"advancement.furniture.sit\"}",
+      "icon": "furniture:oak_desk_chair"
+    },
+    "furniture:furniture/pells_wool": {
+      "owner": "furniture:furniture/root",
+      "tab": "furniture:furniture/root",
+      "title": "{\"translate\":\"advancement.furniture.pells_wool\"}",
+      "icon": "minecraft:pink_wool"
+    },
+    "furniture:furniture/wardrobe": {
+      "owner": "furniture:furniture/root",
+      "tab": "furniture:furniture/root",
+      "title": "{\"translate\":\"advancement.furniture.wardrobe\"}",
+      "icon": "furniture:oak_wardrobe"
+    },
+    "furniture:furniture/cash_register": {
+      "owner": "furniture:furniture/root",
+      "tab": "furniture:furniture/root",
+      "title": "{\"translate\":\"advancement.furniture.cash_register\"}",
+      "icon": "furniture:cash_register"
+    },
+    "furniture:furniture/stargazer": {
+      "owner": "furniture:furniture/root",
+      "tab": "furniture:furniture/root",
+      "title": "{\"translate\":\"advancement.furniture.stargazer\"}",
+      "icon": "furniture:telescope"
+    },
+    "furniture:furniture/grandfather_clock": {
+      "owner": "furniture:furniture/root",
+      "tab": "furniture:furniture/root",
+      "title": "{\"translate\":\"advancement.furniture.grandfather_clock\"}",
+      "icon": "furniture:oak_grandfather_clock"
+    },
+    "furniture:furniture/bin": {
+      "owner": "furniture:furniture/root",
+      "tab": "furniture:furniture/root",
+      "title": "{\"translate\":\"advancement.furniture.bin\"}",
+      "icon": "furniture:bin"
+    },
+    "furniture:furniture/fish_tank": {
+      "owner": "furniture:furniture/root",
+      "tab": "furniture:furniture/root",
+      "title": "{\"translate\":\"advancement.furniture.fish_tank\"}",
+      "icon": "minecraft:tropical_fish"
+    },
+    "furniture:furniture/bin_flies": {
+      "owner": "furniture:furniture/root",
+      "tab": "furniture:furniture/root",
+      "title": "{\"translate\":\"advancement.furniture.bin_flies\"}",
+      "icon": "furniture:trash_bag"
+    },
+    "furniture:furniture/shooting_star": {
+      "owner": "furniture:furniture/root",
+      "tab": "furniture:furniture/root",
+      "title": "{\"translate\":\"advancement.furniture.shooting_star\"}",
+      "icon": "furniture:telescope"
+    },
+    "luckyswardrobe:self_expression": {
+      "owner": "luckyswardrobe:self_expression",
+      "tab": "luckyswardrobe:self_expression",
+      "title": "{\"translate\":\"advancement.luckysarmory.selfExpression.title\"}",
+      "icon": "luckyswardrobe:hat"
+    },
+    "railways:root": {
+      "owner": "railways:root",
+      "tab": "railways:root",
+      "title": "{\"translate\":\"advancement.railways.root\"}",
+      "icon": "railways:handcar"
+    },
+    "railways:strange_tea": {
+      "owner": "railways:root",
+      "tab": "railways:root",
+      "title": "{\"translate\":\"advancement.railways.strange_tea\"}",
+      "icon": "create:builders_tea"
+    },
+    "betterdeserttemples:root": {
+      "owner": "betterdeserttemples:root",
+      "tab": "betterdeserttemples:root",
+      "title": "{\"translate\":\"betterdeserttemples.advancements.root.title\",\"fallback\":\"YUNG\u0027s Better Desert Temples\"}",
+      "icon": "minecraft:chiseled_sandstone"
+    },
+    "clutterbestiary:bestiary/root": {
+      "owner": "clutterbestiary:bestiary/root",
+      "tab": "clutterbestiary:bestiary/root",
+      "title": "{\"translate\":\"advancements.bestiary.root.title\"}",
+      "icon": "clutterbestiary:mossbloom_spawn_egg"
+    },
+    "clutterbestiary:bestiary/dam_good_work": {
+      "owner": "clutterbestiary:bestiary/root",
+      "tab": "clutterbestiary:bestiary/root",
+      "title": "{\"translate\":\"advancements.bestiary.dam_good_work.title\"}",
+      "icon": "minecraft:stripped_oak_log"
+    },
+    "clutterbestiary:bestiary/special_delivery": {
+      "owner": "clutterbestiary:bestiary/root",
+      "tab": "clutterbestiary:bestiary/root",
+      "title": "{\"translate\":\"advancements.bestiary.special_delivery.title\"}",
+      "icon": "minecraft:chorus_flower"
+    },
+    "clutterbestiary:bestiary/flutter_collector": {
+      "owner": "clutterbestiary:bestiary/root",
+      "tab": "clutterbestiary:bestiary/root",
+      "title": "{\"translate\":\"advancements.bestiary.flutter_collector.title\"}",
+      "icon": "clutterbestiary:butterfly_in_a_bottle"
+    },
+    "clutterbestiary:bestiary/melon_friends": {
+      "owner": "clutterbestiary:bestiary/root",
+      "tab": "clutterbestiary:bestiary/root",
+      "title": "{\"translate\":\"advancements.bestiary.melon_friends.title\"}",
+      "icon": "clutterbestiary:capybara_spawn_egg"
+    },
+    "clutterbestiary:bestiary/boop": {
+      "owner": "clutterbestiary:bestiary/root",
+      "tab": "clutterbestiary:bestiary/root",
+      "title": "{\"translate\":\"advancements.bestiary.boop.title\"}",
+      "icon": "clutterbestiary:booplet_spawn_egg"
+    },
+    "clutterbestiary:bestiary/happy_feet": {
+      "owner": "clutterbestiary:bestiary/root",
+      "tab": "clutterbestiary:bestiary/root",
+      "title": "{\"translate\":\"advancements.bestiary.happy_feet.title\"}",
+      "icon": "clutterbestiary:emperor_penguin_spawn_egg"
+    },
+    "clutterbestiary:bestiary/pack_rat": {
+      "owner": "clutterbestiary:bestiary/root",
+      "tab": "clutterbestiary:bestiary/root",
+      "title": "{\"translate\":\"advancements.bestiary.pack_rat.title\"}",
+      "icon": "minecraft:chest"
+    },
+    "clutterbestiary:bestiary/stoatally_yours": {
+      "owner": "clutterbestiary:bestiary/root",
+      "tab": "clutterbestiary:bestiary/root",
+      "title": "{\"translate\":\"advancements.bestiary.stoatally_yours.title\"}",
+      "icon": "clutterbestiary:stoat_spawn_egg"
+    },
+    "clutterbestiary:bestiary/fishy_business": {
+      "owner": "clutterbestiary:bestiary/root",
+      "tab": "clutterbestiary:bestiary/root",
+      "title": "{\"translate\":\"advancements.bestiary.fishy_business.title\"}",
+      "icon": "clutterbestiary:koi_bucket"
+    },
+    "clutterbestiary:bestiary/seriously_all_of_them": {
+      "owner": "clutterbestiary:bestiary/root",
+      "tab": "clutterbestiary:bestiary/root",
+      "title": "{\"translate\":\"advancements.bestiary.seriously_all_of_them.title\"}",
+      "icon": "minecraft:nether_star"
+    },
+    "clutterbestiary:bestiary/three_course_meal": {
+      "owner": "clutterbestiary:bestiary/root",
+      "tab": "clutterbestiary:bestiary/root",
+      "title": "{\"translate\":\"advancements.bestiary.three_course_meal.title\"}",
+      "icon": "clutterbestiary:red_panda_spawn_egg"
+    },
+    "clutterbestiary:bestiary/fish_slap": {
+      "owner": "clutterbestiary:bestiary/root",
+      "tab": "clutterbestiary:bestiary/root",
+      "title": "{\"translate\":\"advancements.bestiary.fish_slap.title\"}",
+      "icon": "clutterbestiary:arrowfish"
+    },
+    "clutterbestiary:bestiary/hot_hot_hot": {
+      "owner": "clutterbestiary:bestiary/root",
+      "tab": "clutterbestiary:bestiary/root",
+      "title": "{\"translate\":\"advancements.bestiary.hot_hot_hot.title\"}",
+      "icon": "clutterbestiary:ember_tortoise_spawn_egg"
+    },
+    "clutterbestiary:bestiary/large_egg_small_bird": {
+      "owner": "clutterbestiary:bestiary/root",
+      "tab": "clutterbestiary:bestiary/root",
+      "title": "{\"translate\":\"advancements.bestiary.large_egg_small_bird.title\"}",
+      "icon": "clutterbestiary:kiwi_bird_egg"
+    },
+    "clutterbestiary:bestiary/knock_on_wood": {
+      "owner": "clutterbestiary:bestiary/root",
+      "tab": "clutterbestiary:bestiary/root",
+      "title": "{\"translate\":\"advancements.bestiary.knock_on_wood.title\"}",
+      "icon": "clutterbestiary:woodpecker_spawn_egg"
+    },
+    "clutterbestiary:bestiary/busy_beaver": {
+      "owner": "clutterbestiary:bestiary/root",
+      "tab": "clutterbestiary:bestiary/root",
+      "title": "{\"translate\":\"advancements.bestiary.busy_beaver.title\"}",
+      "icon": "clutterbestiary:beaver_spawn_egg"
+    },
+    "clutterbestiary:bestiary/that_stings": {
+      "owner": "clutterbestiary:bestiary/root",
+      "tab": "clutterbestiary:bestiary/root",
+      "title": "{\"translate\":\"advancements.bestiary.that_stings.title\"}",
+      "icon": "minecraft:slime_ball"
+    },
+    "clutterbestiary:bestiary/a_croc_of_trust": {
+      "owner": "clutterbestiary:bestiary/root",
+      "tab": "clutterbestiary:bestiary/root",
+      "title": "{\"translate\":\"advancements.bestiary.a_croc_of_trust.title\"}",
+      "icon": "clutterbestiary:crocodile_spawn_egg"
+    },
+    "clutterbestiary:bestiary/large_bird_small_egg": {
+      "owner": "clutterbestiary:bestiary/root",
+      "tab": "clutterbestiary:bestiary/root",
+      "title": "{\"translate\":\"advancements.bestiary.large_bird_small_egg.title\"}",
+      "icon": "clutterbestiary:emperor_penguin_egg"
+    },
+    "clutterbestiary:bestiary/makes_sense": {
+      "owner": "clutterbestiary:bestiary/root",
+      "tab": "clutterbestiary:bestiary/root",
+      "title": "{\"translate\":\"advancements.bestiary.makes_sense.title\"}",
+      "icon": "clutterbestiary:chorus_echofin_bucket"
+    },
+    "clutterbestiary:bestiary/pearl_of_the_pond": {
+      "owner": "clutterbestiary:bestiary/root",
+      "tab": "clutterbestiary:bestiary/root",
+      "title": "{\"translate\":\"advancements.bestiary.pearl_of_the_pond.title\"}",
+      "icon": "clutterbestiary:koi_bucket"
+    },
+    "clutterbestiary:bestiary/stoat_of_affairs": {
+      "owner": "clutterbestiary:bestiary/root",
+      "tab": "clutterbestiary:bestiary/root",
+      "title": "{\"translate\":\"advancements.bestiary.stoat_of_affairs.title\"}",
+      "icon": "minecraft:rabbit"
+    },
+    "clutterbestiary:bestiary/gotta_catch_em_all": {
+      "owner": "clutterbestiary:bestiary/root",
+      "tab": "clutterbestiary:bestiary/root",
+      "title": "{\"translate\":\"advancements.bestiary.gotta_catch_em_all.title\"}",
+      "icon": "clutterbestiary:jellyfish_bucket"
+    },
+    "ends_delight:get_dragon_leg_with_sauce": {
+      "owner": "reliable_advancements:standalone",
+      "tab": "farmersdelight:main/root",
+      "title": "{\"translate\":\"ends_delight.advancement.get_dragon_leg_with_sauce\"}",
+      "icon": "ends_delight:dragon_leg_with_sauce"
+    },
+    "ends_delight:get_chorus_flower_tea": {
+      "owner": "reliable_advancements:standalone",
+      "tab": "farmersdelight:main/root",
+      "title": "{\"translate\":\"ends_delight.advancement.get_chorus_flower_tea\"}",
+      "icon": "ends_delight:chorus_flower_tea"
+    },
+    "ends_delight:get_bubble_tea": {
+      "owner": "reliable_advancements:standalone",
+      "tab": "farmersdelight:main/root",
+      "title": "{\"translate\":\"ends_delight.advancement.get_bubble_tea\"}",
+      "icon": "ends_delight:bubble_tea"
+    },
+    "ends_delight:root": {
+      "owner": "reliable_advancements:standalone",
+      "tab": "farmersdelight:main/root",
+      "title": "\"End\u0027s Delight\"",
+      "icon": "ends_delight:bubble_tea"
+    },
+    "ends_delight:get_knife": {
+      "owner": "reliable_advancements:standalone",
+      "tab": "farmersdelight:main/root",
+      "title": "{\"translate\":\"ends_delight.advancement.get_knife\"}",
+      "icon": "ends_delight:end_stone_knife"
+    },
+    "ends_delight:consume_enderman_gristle": {
+      "owner": "reliable_advancements:standalone",
+      "tab": "farmersdelight:main/root",
+      "title": "{\"translate\":\"ends_delight.advancement.consume_enderman_gristle\"}",
+      "icon": "ends_delight:enderman_gristle"
+    },
+    "ends_delight:get_dragon_tooth_knife": {
+      "owner": "reliable_advancements:standalone",
+      "tab": "farmersdelight:main/root",
+      "title": "{\"translate\":\"ends_delight.advancement.get_dragon_tooth_knife\"}",
+      "icon": "ends_delight:dragon_tooth_knife"
+    },
+    "neoecoae:eco/root": {
+      "owner": "reliable_advancements:standalone",
+      "tab": "ae2:main/root",
+      "title": "\"Neo ECO AE Extension\"",
+      "icon": "neoecoae:energized_crystal"
+    },
+    "mutantmonsters:root": {
+      "owner": "mutantmonsters:root",
+      "tab": "mutantmonsters:root",
+      "title": "{\"translate\":\"advancements.mutantmonsters.root.title\"}",
+      "icon": "mutantmonsters:endersoul_hand"
+    },
+    "mutantmonsters:burn_zombie_burn": {
+      "owner": "mutantmonsters:root",
+      "tab": "mutantmonsters:root",
+      "title": "{\"translate\":\"advancements.mutantmonsters.burn_zombie_burn.title\"}",
+      "icon": "minecraft:flint_and_steel"
+    },
+    "mutantmonsters:you_da_bomby": {
+      "owner": "mutantmonsters:root",
+      "tab": "mutantmonsters:root",
+      "title": "{\"translate\":\"advancements.mutantmonsters.you_da_bomby.title\"}",
+      "icon": "minecraft:creeper_head"
+    },
+    "mutantmonsters:hulk_smash": {
+      "owner": "mutantmonsters:root",
+      "tab": "mutantmonsters:root",
+      "title": "{\"translate\":\"advancements.mutantmonsters.hulk_smash.title\"}",
+      "icon": "mutantmonsters:hulk_hammer"
+    },
+    "mutantmonsters:no_bones_about_it": {
+      "owner": "mutantmonsters:root",
+      "tab": "mutantmonsters:root",
+      "title": "{\"translate\":\"advancements.mutantmonsters.no_bones_about_it.title\"}",
+      "icon": "mutantmonsters:mutant_skeleton_skull"
+    },
+    "nova_structures:end/find_end_lighthouse": {
+      "owner": "reliable_advancements:standalone",
+      "tab": "minecraft:end/root",
+      "title": "{\"translate\":\"The Light at the End of the Game\"}",
+      "icon": "minecraft:end_rod"
+    }
+  },
+  "derived_presentation": {
+    "minecraft:end/root": {
+      "title": "The End",
+      "icon": "minecraft:end_stone",
+      "background": "minecraft:textures/gui/advancements/backgrounds/end.png"
+    },
+    "create:root": {
+      "title": "Welcome to Create",
+      "icon": "create:brass_hand",
+      "background": "create:textures/gui/advancements.png"
+    },
+    "e2s2:eess_root": {
+      "title": "sillyyyyy",
+      "icon": "e2s2:relica_greatsword",
+      "background": "e2s2:textures/screens/pale_tile.png"
+    },
+    "electroenergetics:root": {
+      "title": "Create: Electro Energetics",
+      "icon": "electroenergetics:connector",
+      "background": "electroenergetics:textures/gui/advancements.png"
+    },
+    "farmersdelight:main/root": {
+      "title": "Farmer\u0027s Delight",
+      "icon": "farmersdelight:cooking_pot",
+      "background": "minecraft:textures/block/bricks.png"
+    },
+    "goety:goety/root": {
+      "title": "The Dark Arts",
+      "icon": "goety:dark_wand",
+      "background": "goety:textures/block/shade_bricks.png"
+    },
+    "lingua_mundi:grant_book": {
+      "title": "Lingua Mundi",
+      "icon": "lingua_mundi:mana_stone",
+      "background": "minecraft:textures/block/stripped_spruce_log.png"
+    },
+    "neoecoae:eco/root": {
+      "title": "Neo ECO AE Extension",
+      "icon": "neoecoae:energized_crystal",
+      "background": "neoecoae:textures/gui/advancements/background.png"
+    },
+    "species:species/root": {
+      "title": "Species",
+      "icon": "species:tab",
+      "background": "species:textures/gui/advancements/backgrounds/species.png"
+    },
+    "vinery:main/root": {
+      "title": "Welcome to Vinery!",
+      "icon": "vinery:wine_bottle",
+      "background": "vinery:textures/block/dark_cherry_planks.png"
+    },
+    "minecraft:story/root": {
+      "title": "Minecraft",
+      "icon": "minecraft:grass_block",
+      "background": "minecraft:textures/gui/advancements/backgrounds/stone.png"
+    },
+    "ends_delight:root": {
+      "title": "End\u0027s Delight",
+      "icon": "ends_delight:bubble_tea",
+      "background": "minecraft:textures/block/end_stone_bricks.png"
+    },
+    "minecraft:adventure/root": {
+      "title": "Adventure",
+      "icon": "minecraft:map",
+      "background": "minecraft:textures/gui/advancements/backgrounds/adventure.png"
+    },
+    "minecraft:husbandry/root": {
+      "title": "Husbandry",
+      "icon": "minecraft:hay_block",
+      "background": "minecraft:textures/gui/advancements/backgrounds/husbandry.png"
+    },
+    "alexsmobs:alexsmobs/root": {
+      "title": "Alex\u0027s Mobs",
+      "icon": "alexsmobs:animal_dictionary",
+      "background": "alexsmobs:textures/advancement_background.png"
+    },
+    "furniture:furniture/root": {
+      "title": "Home Sweet Home",
+      "icon": "furniture:sofa_red",
+      "background": "furniture:textures/block/curtain_red_middle.png"
+    },
+    "nautec:root": {
+      "title": "NauTec 2",
+      "icon": "nautec:aquatic_catalyst",
+      "background": "nautec:textures/block/polished_prismarine.png"
+    },
+    "minecraft:nether/root": {
+      "title": "Nether",
+      "icon": "minecraft:red_nether_bricks",
+      "background": "minecraft:textures/gui/advancements/backgrounds/nether.png"
+    },
+    "apothic_enchanting:enchanter": {
+      "title": "The Secrets of Enchanting",
+      "icon": "minecraft:enchanting_table",
+      "background": "apothic_enchanting:textures/advancements/bg/apoth.png"
+    },
+    "clutterbestiary:bestiary/root": {
+      "title": "Clutter Bestiary",
+      "icon": "clutterbestiary:mossbloom_spawn_egg",
+      "background": "minecraft:textures/gui/advancements/backgrounds/husbandry.png"
+    },
+    "crossroads:progress/root": {
+      "title": "Crossroads",
+      "icon": "crossroads:omnimeter",
+      "background": "minecraft:textures/gui/advancements/backgrounds/stone.png"
+    },
+    "railways:root": {
+      "title": "Welcome to Steam \u0027n\u0027 Rails",
+      "icon": "railways:handcar",
+      "background": "railways:textures/gui/advancements.png"
+    },
+    "ae2:main/root": {
+      "title": "Applied Energistics",
+      "icon": "ae2:certus_quartz_crystal",
+      "background": "ae2:textures/block/sky_stone_brick.png"
+    },
+    "betterdeserttemples:root": {
+      "title": "YUNG\u0027s Better Desert Temples",
+      "icon": "minecraft:chiseled_sandstone",
+      "background": "minecraft:textures/block/sandstone.png"
+    },
+    "create_connected:root": {
+      "title": "Welcome to Create: Connected",
+      "icon": "create_connected:parallel_gearbox",
+      "background": "create:textures/gui/advancements.png"
+    },
+    "halcyon:halcyon": {
+      "title": "Halcyon",
+      "icon": "halcyon:data_tablet",
+      "background": "halcyon:textures/block/deco/polished_obsidian_bricks.png"
+    },
+    "icys-better-horses:hold_your_horses": {
+      "title": "Hold Your Horses",
+      "icon": "minecraft:saddle",
+      "background": "minecraft:textures/gui/advancements/backgrounds/husbandry.png"
+    },
+    "immersiveengineering:main/main_root": {
+      "title": "Immersive Engineering",
+      "icon": "immersiveengineering:manual",
+      "background": "immersiveengineering:textures/block/wooden_decoration/treated_wood.png"
+    },
+    "immersiveengineering:multiblocks/multiblocks_root": {
+      "title": "Multiblocks",
+      "icon": "immersiveengineering:steel_scaffolding_standard",
+      "background": "immersiveengineering:textures/block/wooden_decoration/treated_wood.png"
+    },
+    "immersiveengineering:tools/tools_root": {
+      "title": "Tools \u0026 Upgrades",
+      "icon": "immersiveengineering:workbench",
+      "background": "immersiveengineering:textures/block/wooden_decoration/treated_wood.png"
+    },
+    "immersivepetroleum:main/root": {
+      "title": "Immersive Petroleum",
+      "icon": "immersivepetroleum:seismic_survey",
+      "background": "immersivepetroleum:textures/block/asphalt.png"
+    },
+    "luckyswardrobe:self_expression": {
+      "title": "Self-Expression",
+      "icon": "luckyswardrobe:hat",
+      "background": "minecraft:textures/gui/advancements/backgrounds/stone.png"
+    },
+    "minecraft:oritech/root": {
+      "title": "Oritech",
+      "icon": "oritech:raw_nickel",
+      "background": "minecraft:textures/gui/advancements/backgrounds/adventure.png"
+    },
+    "mutantmonsters:root": {
+      "title": "Mutant Monsters",
+      "icon": "mutantmonsters:endersoul_hand",
+      "background": "minecraft:textures/gui/advancements/backgrounds/stone.png"
+    },
+    "mycomancy:story/first_mushroom": {
+      "title": "A Curious Growth",
+      "icon": "minecraft:brown_mushroom",
+      "background": "minecraft:textures/block/mycelium_top.png"
+    },
+    "sta:root": {
+      "title": "Split the Atom",
+      "icon": "sta:raw_uranium",
+      "background": "sta:textures/block/steel_casing.png"
+    },
+    "alloyed:bronze_ingot": {
+      "title": "The Other Copper Alloy",
+      "icon": "alloyed:bronze_ingot"
+    },
+    "alloyed:steel_ingot": {
+      "title": "Industrial Iron",
+      "icon": "alloyed:steel_ingot"
+    },
+    "alloyed:bronze_instruments": {
+      "title": "Metallic Music",
+      "icon": "alloyed:bronze_bell"
+    },
+    "betterdeserttemples:temple_entry": {
+      "title": "An Ancient Tomb",
+      "icon": "minecraft:golden_sword"
+    },
+    "ends_delight:get_knife": {
+      "title": "A Bladesmith of The End",
+      "icon": "ends_delight:end_stone_knife"
+    },
+    "ends_delight:the_end_chef": {
+      "title": "Chef of The End",
+      "icon": "ends_delight:end_stove"
+    },
+    "ends_delight:consume_enderman_gristle": {
+      "title": "Leap Upward!",
+      "icon": "ends_delight:enderman_gristle"
+    },
+    "ends_delight:get_dragon_tooth_knife": {
+      "title": "Wonder How Sharp My Knife Is?",
+      "icon": "ends_delight:dragon_tooth_knife"
+    },
+    "neoecoae:eco/energized_crystal_lightning": {
+      "title": "Look, It Sparkles!",
+      "icon": "neoecoae:energized_crystal"
+    },
+    "neoecoae:eco/host_l4": {
+      "title": "Finally Up and Running",
+      "icon": "neoecoae:storage_system_l4"
+    },
+    "neoecoae:eco/integrated_working_station": {
+      "title": "Bringing It All Together",
+      "icon": "neoecoae:integrated_working_station"
+    }
+  }
+}

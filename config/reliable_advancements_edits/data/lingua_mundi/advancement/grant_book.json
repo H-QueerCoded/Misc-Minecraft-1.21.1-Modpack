@@ -1,0 +1,22 @@
+{
+  "criteria": {
+    "tick": {
+      "trigger": "minecraft:tick"
+    }
+  },
+  "requirements": [
+    [
+      "tick"
+    ]
+  ],
+  "sends_telemetry_event": true,
+  "display": {
+    "icon": {
+      "id": "lingua_mundi:mana_stone"
+    },
+    "title": "Lingua Mundi",
+    "description": "You\u0027re a wizard!",
+    "background": "minecraft:textures/block/stripped_spruce_log.png",
+    "frame": "task"
+  }
+}
