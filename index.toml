@@ -2257,6 +2257,11 @@ hash = "416b7f130791397fb2ceb9e89ce3fd0e870f207c8e40b759c069cb58b7544314"
 metafile = true
 
 [[files]]
+file = "mods/asphodel-api.pw.toml"
+hash = "0bbf9e6368be73cdcd9a3d6ff1f9039e90cd224ce8223a94cb8f08dd7ec82649"
+metafile = true
+
+[[files]]
 file = "mods/asyncparticles.pw.toml"
 hash = "f8b26a1979dee8951a69968b278e90943093fd02a0d28d6cde386816142d4181"
 metafile = true
@@ -2792,6 +2797,11 @@ hash = "73360e397134d238ee8fd21d33fd7f9275e9441f74f8f1b6ed92278877c0b9f1"
 metafile = true
 
 [[files]]
+file = "mods/field-guide.pw.toml"
+hash = "73b3ec6b436bd5612517ebeb5de0eb489b5a10245ba05daf2be313e3303ef518"
+metafile = true
+
+[[files]]
 file = "mods/fish-no-stuck.pw.toml"
 hash = "3556c76efbbefffde5e4f7cc32e19e0d3d85576920e7e76eb951ecf22023b077"
 metafile = true
@@ -2934,6 +2944,11 @@ metafile = true
 [[files]]
 file = "mods/immersive-cooking-adoon.pw.toml"
 hash = "09dddbf3278e3fa31b202f1b442994afdfe9dc430a9892bed6da7418fbb728bc"
+metafile = true
+
+[[files]]
+file = "mods/immersive-overlays.pw.toml"
+hash = "ed35222205696d7c7f6e6b43d863becc25ee2fffe3662af616979e5db8d7d2dd"
 metafile = true
 
 [[files]]
@@ -3734,11 +3749,6 @@ metafile = true
 [[files]]
 file = "mods/unusual-fish.pw.toml"
 hash = "b8b37ae172fcdd377ad422ba1bcadc10e2439ee36f66642d689d4d4b571b0904"
-metafile = true
-
-[[files]]
-file = "mods/useful-spyglass.pw.toml"
-hash = "eeef7085e5f1b506bb38320ff2fac86c0c4a412f4100cef33842a1969c37be2b"
 metafile = true
 
 [[files]]

@@ -1,0 +1,13 @@
+name = "Asphodel API"
+filename = "asphodel_api-1.5.7+1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/ZLBHdIxU/versions/oq42YnG3/asphodel_api-1.5.7%2B1.21.1-neoforge.jar"
+hash-format = "sha512"
+hash = "70230924505c3c08b2a7b7199d9fc964f8c4e9799d89d31d2f6850a28f9356dba072bc9736d33358260fc729984bd329f1ab6f1ac93f734501422474469ac8ab"
+
+[update]
+[update.modrinth]
+mod-id = "ZLBHdIxU"
+version = "oq42YnG3"
