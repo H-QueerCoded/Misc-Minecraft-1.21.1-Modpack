@@ -257,6 +257,10 @@ file = "config/gravel_placers-common.toml"
 hash = "fb503960ab9a3d146497e8538f7abdf31e59c6cf59fb84692c921c60bdec23b3"
 
 [[files]]
+file = "config/guardvillagers-common.toml"
+hash = "3c1c17ec6b49d7569adb53c92849ea5a6921f4639b43e47f56e15a1112321dba"
+
+[[files]]
 file = "config/guide_shelf-common.toml"
 hash = "2154f1cf5ff8e6c7146b02a2fde39ca1e0881fbc4f3ff0121b82f67c8187efb6"
 
@@ -2894,6 +2898,16 @@ metafile = true
 [[files]]
 file = "mods/graveless.pw.toml"
 hash = "9cf306f08b8cd212534bf6d4b71133944947b405006b7410dfc1b2ff1b7734db"
+metafile = true
+
+[[files]]
+file = "mods/guard-villagers-automatic-guard-conversion.pw.toml"
+hash = "609630f35d29a4c18bb0df0bb0ea7ec889b2ef3b7a55b540a9ceea2a2597db14"
+metafile = true
+
+[[files]]
+file = "mods/guard-villagers.pw.toml"
+hash = "2722b55b23b40ed99c05ab3f9bf0d3644a54692c4c033dbb8e7100515323247c"
 metafile = true
 
 [[files]]

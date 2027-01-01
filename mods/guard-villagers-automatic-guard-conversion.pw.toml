@@ -1,0 +1,13 @@
+name = "Guard Villagers - Autonomous Villager Defense"
+filename = "villager-guard-autonomy.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/EQoIlU0l/versions/5JxJhQxp/villager-guard-autonomy.jar"
+hash-format = "sha512"
+hash = "c7a43a181ba989940618c97466c891ae2ae18a6b67ea858e1a1992924d373638b48cf4d515798700f6ef1cd374dac24f911fbc29eb62808603e763dbf364d240"
+
+[update]
+[update.modrinth]
+mod-id = "EQoIlU0l"
+version = "5JxJhQxp"
