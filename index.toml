@@ -3608,11 +3608,6 @@ hash = "33a96471dc112e444ca36799108db230419293dfe5096e113d4a9afab3052cdd"
 metafile = true
 
 [[files]]
-file = "mods/stoneworks.pw.toml"
-hash = "5f34acf1abde884e2e955103bcadfbd03652e0cd1d3e224ced4c4a1e9e1664c6"
-metafile = true
-
-[[files]]
 file = "mods/stony-cliffs-are-cool.pw.toml"
 hash = "9d4c41a3615ab16f892bffb5c35115890d0fe0e7fc084fd2a1ce199cfa84b6a1"
 metafile = true
