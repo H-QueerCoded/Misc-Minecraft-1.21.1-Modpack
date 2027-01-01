@@ -237,6 +237,10 @@ file = "config/ferritecore-mixin.toml"
 hash = "b6c85cb392f799ed932ffe8d6051f48a283a0df3f8674acf4f8d89341836e686"
 
 [[files]]
+file = "config/field.json"
+hash = "76b98c9e0c636910a2848f5b29a7da42d8e9ff2de82e7da2dda9e49fbdabf228"
+
+[[files]]
 file = "config/fml.toml"
 hash = "22c79d0c34d91e923135d21a87095ad7a38a1530df286789b4a09e26b21cfc25"
 
@@ -335,6 +339,10 @@ hash = "a119c6dc4261a230958f244a177a0b02814fe405e92b937f35df3f52e2057df2"
 [[files]]
 file = "config/map_atlases-common.toml"
 hash = "41ef27a0466bdd2adef4d09e3e6c0f9986285e441b46239784a962d3ab7cb319"
+
+[[files]]
+file = "config/mbf.json"
+hash = "8475c7e32809a9e614ce3f78db80f56ca77551bf60333d74d3b382a0d6bfdb9c"
 
 [[files]]
 file = "config/merequester-common.toml"
@@ -3166,7 +3174,7 @@ metafile = true
 
 [[files]]
 file = "mods/more-banner-features.pw.toml"
-hash = "4084f9394f83bfaa206839e460d32b63a4354f389847fa3024538fb2d0560fe9"
+hash = "3f3a4b8bebcb74eac05ce1f263fc8c68ece78efcb855cc0a4182f1487fb6adb0"
 metafile = true
 
 [[files]]
@@ -3440,6 +3448,11 @@ hash = "c3bc016853749a6e910c720e31c002c981dfd7e1f462f78db95f4abd1ab63f9e"
 metafile = true
 
 [[files]]
+file = "mods/refield.pw.toml"
+hash = "f6578f8a3c58f7504195f69df0ff5e970137a8fd6be607946df7ccf89284233d"
+metafile = true
+
+[[files]]
 file = "mods/reimagined-trims.pw.toml"
 hash = "f05a09c3f9c0245888c5ebddc87e334943004d78973eb6bbc3146e97a6234f32"
 metafile = true
@@ -3657,11 +3670,6 @@ metafile = true
 [[files]]
 file = "mods/through-the-lily-pads-gently.pw.toml"
 hash = "52e1b21cf478284bffdfca33db1e09eb7c9088b407cc619f13e30f21725c60aa"
-metafile = true
-
-[[files]]
-file = "mods/tip-of-the-loom.pw.toml"
-hash = "5c0d5fcdbf386b63ca7be11e308c5329ff1f1ecb876b94ed267fb5b7bc7e7168"
 metafile = true
 
 [[files]]

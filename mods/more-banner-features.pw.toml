@@ -1,13 +1,13 @@
 name = "More Banner Features"
-filename = "MoreBannerFeatures-2.4.2+1.21.1-neoforge.jar"
+filename = "MoreBannerFeatures-2.5+1.21.1-neoforge.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/FOaR4sIZ/versions/9S4wjAWA/MoreBannerFeatures-2.4.2%2B1.21.1-neoforge.jar"
+url = "https://cdn.modrinth.com/data/FOaR4sIZ/versions/6V4hGGZD/MoreBannerFeatures-2.5%2B1.21.1-neoforge.jar"
 hash-format = "sha512"
-hash = "54513e4eab53caefbaadb75109027ffd98dbcd89552e51726f9cc1026d902ae010fc92966246382a63f948a5a66d6c5b206ad27d4cba9e89848c93b9abac6716"
+hash = "4839d11a740539c179606a3f1d80d11500d962551d7907407fd1c464e80cb7de89a8f13227f3bdd1b4e7b8485ae4f50ac8e8e885474e4170db522ca5b45b49e3"
 
 [update]
 [update.modrinth]
 mod-id = "FOaR4sIZ"
-version = "9S4wjAWA"
+version = "6V4hGGZD"
