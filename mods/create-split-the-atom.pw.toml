@@ -1,13 +1,13 @@
 name = "Create: Split the Atom"
-filename = "sta-0.7.1.jar"
+filename = "sta-0.8.0-with-ruminate-0.7.1.jar"
 side = "both"
 
 [download]
-hash-format = "sha1"
-hash = "06f9c298b34c38c1b6d8c2efe9427d4a77ca3b1b"
-mode = "metadata:curseforge"
+url = "https://cdn.modrinth.com/data/YwoCm4mI/versions/Fc1tKhD8/sta-0.8.0-with-ruminate-0.7.1.jar"
+hash-format = "sha512"
+hash = "69a586c29ff4ce76576600d2844e413642e3d4f6e1839dfbcbbcd0ada5774dee3f86c568197e72fecc0fbf30e44076e320cf221c41471b48b5edd0b9bc507ce5"
 
 [update]
-[update.curseforge]
-file-id = 10309927
-project-id = 1858816
+[update.modrinth]
+mod-id = "YwoCm4mI"
+version = "Fc1tKhD8"

@@ -1,0 +1,23 @@
+{
+  "key": {
+    "m": {
+      "tag": "c:rods/steel"
+    },
+    "r": {
+      "item": "immersiveengineering:stick_treated"
+    },
+    "s": {
+      "item": "minecraft:string"
+    }
+  },
+  "pattern": [
+    "  m",
+    " ms",
+    "r s"
+  ],
+  "result": {
+    "id": "alloyed:steel_fishing_rod"
+  },
+  "category": "equipment",
+  "type": "minecraft:crafting_shaped"
+}

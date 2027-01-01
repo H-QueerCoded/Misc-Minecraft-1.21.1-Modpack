@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "G",
+    "G"
+  ],
+  "key": {
+    "G": { "tag": "c:plates/gold" }
+  },
+  "result": { "id": "lingua_mundi:gold_slate", "count": 1 }
+}

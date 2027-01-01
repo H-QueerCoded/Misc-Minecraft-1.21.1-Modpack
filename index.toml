@@ -414,7 +414,7 @@ hash = "8bddb5b165a483b32ae500bf42501474fd0084115664221c5fb578540b1155ae"
 
 [[files]]
 file = "config/quark-common.toml"
-hash = "976e27ad7942ce5f124f6aedcb2ef698b3e63466b58dfce4c20f5ae31f8b73d7"
+hash = "2eeb3501ac0bc0bee3abdd90e29ece425ad7d7c3e1ddf2e6c739c046988aebe1"
 
 [[files]]
 file = "config/reachbehind-server.toml"
@@ -486,7 +486,7 @@ hash = "581e8f2efd8edcc970e8a3dbe84d9af4ebd94132ae4fe54e134d6ec0436893e1"
 
 [[files]]
 file = "config/reliable_remover/foods.json"
-hash = "929969b16f7b07c7ce1b85f46746de201da48b6372d9c1605c5d8b7eddc4f233"
+hash = "4c357bfe1de3d57d2a512b5c15e2d9b859f6883533c62a7a66ef286476207a07"
 
 [[files]]
 file = "config/reliable_remover/mods.json"
@@ -498,7 +498,7 @@ hash = "234cdf240c45bc30ab92f65667c4a0f3e6161743d6f92db04ecbabf5c4559374"
 
 [[files]]
 file = "config/reliable_remover/tools.json"
-hash = "9fdfa520c2c01dcc350d421079be13b2c599c9cf3e847ed3800ca97f228b6d46"
+hash = "3a0dcf19ab2f658e81cd22ee812288a7dc35b747ee4021bd91574e82a512d436"
 
 [[files]]
 file = "config/reliable_remover/wood.json"
@@ -551,6 +551,10 @@ hash = "4d5882f6b89e15344a3d4b53bacf4d5ebe2c710de936ef0523c62424b0b752fd"
 [[files]]
 file = "config/spyglass-improvements/settings.json"
 hash = "31fc47b995ea2df5af5fecb091d8e03ea3b6682ea8c34772ffc07abd36da5a06"
+
+[[files]]
+file = "config/sta-common.toml"
+hash = "cc546f265b28953eebdd4f05968272b301993553d60f1572f2a1824c27bc61e6"
 
 [[files]]
 file = "config/sta-radiation.toml"
@@ -1061,6 +1065,14 @@ hash = "aecf392d55d413b00535e8956e8a2c7ce3a9fab3001054aedb606e5d1e7fc336"
 [[files]]
 file = "datapacks/recipe-edits/data/alloyed/recipe/crafting/steel_knife.json"
 hash = "01c76eb129d31f302d072ab55d595f3c0813b2343e3b8da319955d2db376011f"
+
+[[files]]
+file = "datapacks/recipe-edits/data/alloyed/recipe/crafting/steel_rod.json"
+hash = "d7be55efab8383ba685f466833ac0d88e75790828aa1e419d916b941262eebeb"
+
+[[files]]
+file = "datapacks/recipe-edits/data/alloyed/recipe/crafting/steel_shears.json"
+hash = "80988c0230c37f1269268ee469ba87df75a852e8e805c77439450f7e42ade23c"
 
 [[files]]
 file = "datapacks/recipe-edits/data/c/tags/fluid/crude_oil.json"
@@ -1819,6 +1831,10 @@ file = "datapacks/recipe-edits/data/immersiveengineering/recipe/metalpress/tungs
 hash = "3e857ab8fdd5e3689ed8a7f0e89450f78432873d814920f9ce8ddff947a097f3"
 
 [[files]]
+file = "datapacks/recipe-edits/data/lingua_mundi/recipe/gold_slate.json"
+hash = "a087ae2ec10823eda6ae8be4325a32bfac37e51d76264d7d7f1ed0517eba5c2c"
+
+[[files]]
 file = "datapacks/recipe-edits/data/muft/recipe/blank_disc.json"
 hash = "5f6829f3c5f85856583551a0d4dac6d6a29e50ee7432a5ac48ef82ca62a83b9e"
 
@@ -1841,6 +1857,26 @@ hash = "ba47f374a5686ef839bdf8cf43f7a8552b597fb97e6873181b721502bef3f50c"
 [[files]]
 file = "datapacks/recipe-edits/data/nautec/data_maps/fluid/combustion_fuels.json"
 hash = "25ef169f07ae3e2d0cda52fcfa0d3b109a1c37d9d073ea7bd7c52ba8335c6c03"
+
+[[files]]
+file = "datapacks/recipe-edits/data/neoecoae/recipe/aluminum_alloy_axe_smithing.json"
+hash = "b71ad9e83f42afb7494e1dffbb37c7c09df20fa84146cbb6ebba6955be27e5f6"
+
+[[files]]
+file = "datapacks/recipe-edits/data/neoecoae/recipe/aluminum_alloy_hoe_smithing.json"
+hash = "fbab2c5655dec0ece5f288fcf6ab6a63c2835efbd529e0321eb642e61cbfc18d"
+
+[[files]]
+file = "datapacks/recipe-edits/data/neoecoae/recipe/aluminum_alloy_pickaxe_smithing.json"
+hash = "5540eab52a97c5b883c2c829b8939b3a3899ceeab7dbaf46457ba8d8163469de"
+
+[[files]]
+file = "datapacks/recipe-edits/data/neoecoae/recipe/aluminum_alloy_shovel_smithing.json"
+hash = "cca02c8011472e63e49d9bb667b3ce31eee864690912187236c632ab671b7680"
+
+[[files]]
+file = "datapacks/recipe-edits/data/neoecoae/recipe/aluminum_alloy_sword_smithing.json"
+hash = "1c8b18c99cc8cf4fa8b06d1847612c675154da253f9429aee3ebf6f2293a7624"
 
 [[files]]
 file = "datapacks/recipe-edits/data/oreganized/recipe/lead_bolt.json"
@@ -2048,7 +2084,7 @@ hash = "74af4096272deb83b3abe82a97d9d70e41a33c9f9671979725b920c72a2851c9"
 
 [[files]]
 file = "datapacks/recipe-edits/pack.mcmeta"
-hash = "0c636a1dce54b632b4ca2652d37e764340cc98487da56b37d50c800001c6f385"
+hash = "f0a0f26b9da47152521d69de3d583df3bfd6afd81c56c9f8fdae32ad4e3e937a"
 
 [[files]]
 file = "datapacks/saddle-crafting-backport.pw.toml"
@@ -2500,7 +2536,7 @@ metafile = true
 
 [[files]]
 file = "mods/create-split-the-atom.pw.toml"
-hash = "d0948a734be81a06172dba28e1be9903c3b7ea1c73a59455487da31c584e249b"
+hash = "b9bc1bdafd2b3581a528501485bea3fe914336ddb401121fa5d62ea786c5592a"
 metafile = true
 
 [[files]]
@@ -3275,7 +3311,7 @@ metafile = true
 
 [[files]]
 file = "mods/ovomorphosis.pw.toml"
-hash = "37dfb834c9e725a8490a6de1714860c0fb9cb2c0f49deac9d58e3fd4474b4fa1"
+hash = "f1f40ecfcade39ebe6ed3859540492d709553c2daaada67ba0f39ab9701e6ad1"
 metafile = true
 
 [[files]]
@@ -3476,11 +3512,6 @@ metafile = true
 [[files]]
 file = "mods/right-click-and-milk.pw.toml"
 hash = "73d08f8ff9736353b8dda9d80dd140273f5232768ac70e28115505033c2d0a36"
-metafile = true
-
-[[files]]
-file = "mods/ruminate.pw.toml"
-hash = "3fd7f15935fca7757a1e3e9a54eb3a199800e9868b20fbb2918e1a454c05bf8c"
 metafile = true
 
 [[files]]

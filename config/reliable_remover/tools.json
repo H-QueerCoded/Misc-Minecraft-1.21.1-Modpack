@@ -1,6 +1,6 @@
 [
     {
         "action": "remove",
-        "items": ["ae2:nether_quartz_pickaxe", "ae2:nether_quartz_shovel", "ae2:nether_quartz_axe", "ae2:nether_quartz_hoe", "ae2:nether_quartz_sword", "alloyed:steel_pickaxe", "alloyed:steel_shovel", "alloyed:steel_hoe", "alloyed:steel_sword", "alloyed:steel_axe", "alloyed:steel_helmet", "alloyed:steel_chestplate", "alloyed:steel_leggings", "alloyed:steel_boots", "vanilladelight:copper_knife"]
+        "items": ["ae2:nether_quartz_pickaxe", "ae2:nether_quartz_shovel", "ae2:nether_quartz_axe", "ae2:nether_quartz_hoe", "ae2:nether_quartz_sword", "neoecoae:aluminum_pickaxe", "neoecoae:aluminum_shovel", "neoecoae:aluminum_axe", "neoecoae:aluminum_hoe", "neoecoae:aluminum_sword", "alloyed:steel_pickaxe", "alloyed:steel_shovel", "alloyed:steel_hoe", "alloyed:steel_sword", "alloyed:steel_axe", "alloyed:steel_helmet", "alloyed:steel_chestplate", "alloyed:steel_leggings", "alloyed:steel_boots", "vanilladelight:copper_knife"]
     }
 ]

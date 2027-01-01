@@ -1,0 +1,16 @@
+{
+  "key": {
+    "m": {
+      "tag": "c:ingots/steel"
+    }
+  },
+  "pattern": [
+    " m",
+    "m "
+  ],
+  "result": {
+    "id": "alloyed:steel_shears"
+  },
+  "category": "equipment",
+  "type": "minecraft:crafting_shaped"
+}

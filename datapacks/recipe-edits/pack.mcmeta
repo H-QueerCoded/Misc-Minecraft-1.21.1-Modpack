@@ -91,10 +91,6 @@
       },
       {
         "namespace": "sta",
-        "path": "recipe/mixing/steel_ingot.json"
-      },
-      {
-        "namespace": "sta",
         "path": "recipe/smelting/zirconium_ingot.*"
       },
       {
