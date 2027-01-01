@@ -6,8 +6,7 @@
     "oritech",
     "e2s2",
     "create",
-    "caverns_and_chasms",
-    "crossroads"
+    "caverns_and_chasms"
   ],
   "priority_overrides": {
     "c:dusts/salt": "nautec"
@@ -43,7 +42,6 @@
     "oritech:biosteel_ingot",
     "e2s2:chilled_iron",
     "e2s2:crushed_chilled_iron",
-    "crossroads:cast_iron_block",
     "caverns_and_chasms:waxed_copper_ingot",
     "caverns_and_chasms:soul_silver_ore"
   ],

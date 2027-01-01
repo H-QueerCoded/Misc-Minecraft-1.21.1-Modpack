@@ -46,7 +46,7 @@ hash = "84b36b3cf51fda9a8c30b566bf6d81ce313f78bfd06e95d9d54305ed1506d1be"
 
 [[files]]
 file = "config/almostunified/unification/materials.json"
-hash = "54376865b4de4cccb8102b1628de98a4d52596863171a7f922afeda887f22018"
+hash = "39bbb4416ec8449e00ea490ce50edb6b24f367d18e9e881549e6e1087cf5e3b7"
 
 [[files]]
 file = "config/alternatingflux-server.toml"
@@ -251,6 +251,10 @@ hash = "71aaf073ca90f2892bac535372384ce8beb10f7555b34ca5e1d0d479b6522db7"
 [[files]]
 file = "config/goety/goety-worldgen.toml"
 hash = "277c83d6894273f2f8df1dfa7ad18c25eb7e568eb283e3ce2b486f39b419f5f6"
+
+[[files]]
+file = "config/gravel_placers-common.toml"
+hash = "fb503960ab9a3d146497e8538f7abdf31e59c6cf59fb84692c921c60bdec23b3"
 
 [[files]]
 file = "config/guide_shelf-common.toml"
