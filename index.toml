@@ -2486,7 +2486,7 @@ metafile = true
 
 [[files]]
 file = "mods/create-alloyed.pw.toml"
-hash = "d8ce3658ec0bcc86df8204e85706504f5a5866b1284be908039ff01b18e85e20"
+hash = "4042299258a7105f19ad785ed0ce5267ba3aebd738d2744dbf2c1669db1514c2"
 metafile = true
 
 [[files]]
@@ -2746,7 +2746,7 @@ metafile = true
 
 [[files]]
 file = "mods/farmers-delight.pw.toml"
-hash = "97347efd9e808841d72fe3599da8a11add8422e97f89ae1c85cdfc0acfa18f96"
+hash = "e0c0943a6a711cc6877a42961e7280bae20e38f0e52c1dfadca99861265b0e81"
 metafile = true
 
 [[files]]

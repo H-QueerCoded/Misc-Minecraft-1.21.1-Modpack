@@ -1,13 +1,13 @@
 name = "Alloyed"
-filename = "alloyed-3.0.12+1.21.1-neoforge.jar"
+filename = "alloyed-3.0.13+1.21.1-neoforge.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/KUInlTFo/versions/VtGEohEU/alloyed-3.0.12%2B1.21.1-neoforge.jar"
+url = "https://cdn.modrinth.com/data/KUInlTFo/versions/T3t3dWAr/alloyed-3.0.13%2B1.21.1-neoforge.jar"
 hash-format = "sha512"
-hash = "59dab4ba91ff9dae67c5094a8e5c3769756b7a396e670041985f6ecfb6f529fc31b4585979295167dcc5784a8121e7d1e31f867c6bd18d3fbe084b6f9aa85a4b"
+hash = "3a1d88d4ec4ea1c2ba087bf06620afcdf84aa4c5ede0d770f83c64887973674c50207c030c8e6da6a3b6af6f4d183f03f6c074e4e4ef31db925584666b8c2de5"
 
 [update]
 [update.modrinth]
 mod-id = "KUInlTFo"
-version = "VtGEohEU"
+version = "T3t3dWAr"
