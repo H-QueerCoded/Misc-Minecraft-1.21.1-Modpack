@@ -2873,6 +2873,11 @@ hash = "ee2a1787a14e5e0e748b8801daede1722c4bf01d99582541c3ea603ed0e429ba"
 metafile = true
 
 [[files]]
+file = "mods/gravel-placers.pw.toml"
+hash = "0abc6b101555d7106a4df390c4dd5c017f059f19ff63ae6df867902c58677a83"
+metafile = true
+
+[[files]]
 file = "mods/graveless.pw.toml"
 hash = "9cf306f08b8cd212534bf6d4b71133944947b405006b7410dfc1b2ff1b7734db"
 metafile = true

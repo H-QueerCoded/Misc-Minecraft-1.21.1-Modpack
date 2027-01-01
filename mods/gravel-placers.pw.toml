@@ -1,0 +1,13 @@
+name = "Gravel Placers"
+filename = "gravel_placers-neoforge-1.21.1-1.1.5.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/iwq45B7u/versions/UECCXGTU/gravel_placers-neoforge-1.21.1-1.1.5.jar"
+hash-format = "sha512"
+hash = "6060bca4bdc91a26af7a47b2728b7d16e43953a4e8c41a2545c9f7edcfc50281a65538b705eec6013396773bd24f7ee3efd36e015abde2d9c364a9e5d12c35da"
+
+[update]
+[update.modrinth]
+mod-id = "iwq45B7u"
+version = "UECCXGTU"
