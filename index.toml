@@ -430,7 +430,7 @@ hash = "8bddb5b165a483b32ae500bf42501474fd0084115664221c5fb578540b1155ae"
 
 [[files]]
 file = "config/quark-common.toml"
-hash = "0468bdc86cb962a76a60baf4f78939ac01a68d52b4f8fc11efe40dbfc9114698"
+hash = "a02b421c3057fdeb0cc74f3b6ffbfd257609737ee98d678c79314ce30300770b"
 
 [[files]]
 file = "config/reachbehind-server.toml"
