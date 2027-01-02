@@ -7,7 +7,7 @@
   "cooling_time": 50,
   "fluid": {
     "amount": 45,
-    "id": "hephaestus:molten_lead"
+    "id": "oreganized:molten_lead"
   },
   "result": "immersiveposts:stick_lead"
 }

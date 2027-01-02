@@ -7,7 +7,7 @@
   "cooling_time": 33,
   "fluid": {
     "amount": 10,
-    "id": "hephaestus:molten_lead"
+    "id": "oreganized:molten_lead"
   },
   "result": "immersiveengineering:nugget_lead"
 }

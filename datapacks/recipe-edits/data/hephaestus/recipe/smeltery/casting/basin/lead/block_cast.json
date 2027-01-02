@@ -3,7 +3,7 @@
   "type": "hephaestus:casting_basin",
   "input": {
     "amount": 810,
-    "id": "hephaestus:molten_lead"
+    "id": "oreganized:molten_lead"
   },
   "result": "immersiveengineering:storage_lead",
   "time": 200
