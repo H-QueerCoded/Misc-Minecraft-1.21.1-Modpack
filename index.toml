@@ -2700,6 +2700,11 @@ hash = "778c42263b2ba7c9e73553bdcd70f48a3e485ba52b6a83474160d48be696b71f"
 metafile = true
 
 [[files]]
+file = "mods/emi-enchanting.pw.toml"
+hash = "ff029ee6fc50f2696e96cdbcc696f42e75b483c9d7b83f2b1447dcf5c865e664"
+metafile = true
+
+[[files]]
 file = "mods/emi-hide-enchantment-books.pw.toml"
 hash = "2bca19682e66a03c726f9a9994f176338edf75e1ed9f0aff02838e71f7d53cab"
 metafile = true
