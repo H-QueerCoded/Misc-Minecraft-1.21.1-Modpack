@@ -1640,13 +1640,13 @@
 		#If set to false, item attributes will show in white or red if they're negative values.
 		"Show Upgrade Status" = true
 		"Animate Up Down Arrows" = true
-		"Enchanting Stacks" = ["minecraft:diamond_sword", "minecraft:diamond_pickaxe", "minecraft:diamond_shovel", "minecraft:diamond_axe", "minecraft:diamond_hoe", "minecraft:diamond_helmet", "minecraft:diamond_chestplate", "minecraft:diamond_leggings", "minecraft:diamond_boots", "minecraft:mace", "minecraft:shears", "minecraft:bow", "minecraft:fishing_rod", "minecraft:crossbow", "minecraft:trident", "minecraft:elytra", "minecraft:shield", "quark:pickarang", "supplementaries:slingshot", "supplementaries:bubble_blower", "farmersdelight:diamond_knife", "the_bumblezone:stinger_spear", "the_bumblezone:crystal_cannon", "the_bumblezone:honey_crystal_shield", "the_bumblezone:honey_bee_leggings_2", "minecraft:spyglass", "create:potato_cannon", "goety:dark_wand", "species:crankbow", "vag:handcannon", "lingua_mundi:casting_staff"]
+		"Enchanting Stacks" = ["minecraft:diamond_sword", "minecraft:diamond_pickaxe", "minecraft:diamond_shovel", "minecraft:diamond_axe", "minecraft:diamond_hoe", "minecraft:diamond_helmet", "minecraft:diamond_chestplate", "minecraft:diamond_leggings", "minecraft:diamond_boots", "minecraft:mace", "minecraft:shears", "minecraft:bow", "minecraft:fishing_rod", "minecraft:crossbow", "minecraft:trident", "minecraft:elytra", "minecraft:shield", "quark:pickarang", "supplementaries:slingshot", "supplementaries:bubble_blower", "farmersdelight:diamond_knife", "the_bumblezone:stinger_spear", "the_bumblezone:crystal_cannon", "the_bumblezone:honey_crystal_shield", "the_bumblezone:honey_bee_leggings_2", "create:potato_cannon", "species:crankbow", "vag:handcannon", "lingua_mundi:casting_staff", "icys-better-horses:horse_hooves_gear", "minecraft:diamond_horse_armor", "enderscape:mirror"]
 		#A list of additional stacks to display on each enchantment
 		#The format is as follows:
 		#enchant_id=item1,item2,item3...
 		#So to display a carrot on a stick on a mending book, for example, you use:
 		#minecraft:mending=minecraft:carrot_on_a_stick
-		"Enchanting Additional Stacks" = ["create:capacity=create:copper_backtank"]
+		"Enchanting Additional Stacks" = ["create:capacity=create:copper_backtank", "mycomancy:reservoir=mycomancy:vesper_cap,mycomancy:weave", "e2s2:drill_blessing=e2s2:mining_drill", "caverns_and_chasms:conceal=caverns_and_chasms:cowl", "caverns_and_chasms:obscurity=caverns_and_chasms:cowl", "caverns_and_chasms:sky_set=caverns_and_chasms:toolbelt", "caverns_and_chasms:extending=caverns_and_chasms:toolbelt", "enderscape:rebound=minecraft:elytra", "goety:wanting=goety:ring_of_wanting"]
 
 	[client.usage_ticker]
 		#Switch the armor display to the off hand side and the hand display to the main hand side

@@ -430,7 +430,7 @@ hash = "8bddb5b165a483b32ae500bf42501474fd0084115664221c5fb578540b1155ae"
 
 [[files]]
 file = "config/quark-common.toml"
-hash = "a02b421c3057fdeb0cc74f3b6ffbfd257609737ee98d678c79314ce30300770b"
+hash = "5ef8e144213758c4b40a0deb0849e0cd4eddcd0877fdca2cb99599c876bae3d6"
 
 [[files]]
 file = "config/reachbehind-server.toml"
@@ -1913,6 +1913,10 @@ hash = "93b75039bbe44fbfd5c2ccc82ecd868efbbfb62a7bf07b98991cee6a7dd5d5ad"
 [[files]]
 file = "datapacks/recipe-edits/data/oritech/recipe/refinery/oilbase.json"
 hash = "9a9209bbd27805cc8c72644dc19bb886dba00229c91a78c89e7b0a670929fb18"
+
+[[files]]
+file = "datapacks/recipe-edits/data/quark/tags/item/big_harvesting_hoes.json"
+hash = "b24bebe2d209c72ed5caf1b877597959c2b6bade03cb3e13aefc76a54fd637df"
 
 [[files]]
 file = "datapacks/recipe-edits/data/railways/railways_liquid_fuel/biodiesel.json"
