@@ -1587,10 +1587,6 @@ file = "datapacks/recipe-edits/data/hephaestus/recipe/smeltery/melting/electrum/
 hash = "c4a1fcf6bafd8e714eac7d3c52010ee428af63100c41638fc6dbb16fbc744a28"
 
 [[files]]
-file = "datapacks/recipe-edits/data/hephaestus/recipe/smeltery/melting/invar/block.json"
-hash = "374b2f3eeaaa5f96576aca59faf28d3eab873c97d283d69e8db2aca2f42e71ef"
-
-[[files]]
 file = "datapacks/recipe-edits/data/hephaestus/recipe/smeltery/melting/lead/block.json"
 hash = "eab76acf1e2ff2732f7ac8b5caa34b2daf0c8ff4972bef013548950383e03a01"
 
@@ -1789,6 +1785,106 @@ hash = "10d81c866909a08af8fa7c9ffc4f75a4ec26a4aaee599e67f9b047868a0d3814"
 [[files]]
 file = "datapacks/recipe-edits/data/hephaestus/recipe/smeltery/melting/zinc/raw_block.json"
 hash = "56526c5a6a210897f6829ffbd72e026075c50fdbd4e73ade65930b03a9a706f1"
+
+[[files]]
+file = "datapacks/recipe-edits/data/hephaestus_tools/hephaestus_tools/materials/platinum.json"
+hash = "5a9fb31433ad79698125d1dc8ae8d29b465f9e7a181fcffcd1da2e840d415741"
+
+[[files]]
+file = "datapacks/recipe-edits/data/hephaestus_tools/recipe/casting/compat/invar/adze_head.json"
+hash = "066f49a9257717036f8e2b2a5a847722ec59a1dc7e6dc0f60eac8e3b47402bba"
+
+[[files]]
+file = "datapacks/recipe-edits/data/hephaestus_tools/recipe/casting/compat/invar/broad_axe_head.json"
+hash = "81b942cc63a215c00c32358cf2ccf49f0475f03e5e769aa91aa14eeacbc0e39c"
+
+[[files]]
+file = "datapacks/recipe-edits/data/hephaestus_tools/recipe/casting/compat/invar/hammer_head.json"
+hash = "f3918f7967ed66574cdbc69724bd239094531e0dbcbe7b042e17d447e85a4eb2"
+
+[[files]]
+file = "datapacks/recipe-edits/data/hephaestus_tools/recipe/casting/compat/invar/large_blade.json"
+hash = "0d461e6ec42e0d52787c0f72b0155e30de5541217a66303a75787e6acc36cd83"
+
+[[files]]
+file = "datapacks/recipe-edits/data/hephaestus_tools/recipe/casting/compat/invar/large_plate.json"
+hash = "9dff86ab5b13b7c69f05e6432b9390f5e057e5e355285808d0cac78e6d4da623"
+
+[[files]]
+file = "datapacks/recipe-edits/data/hephaestus_tools/recipe/casting/compat/invar/pick_head.json"
+hash = "47df7380cb4a03cd43e5391218e158c973a9ae03585912cb484f739dcaca024a"
+
+[[files]]
+file = "datapacks/recipe-edits/data/hephaestus_tools/recipe/casting/compat/invar/small_axe_head.json"
+hash = "af7c3fbf4cb97859af6038810a39cfffd01e6847f8d404ed2f010eb03ef9ae5a"
+
+[[files]]
+file = "datapacks/recipe-edits/data/hephaestus_tools/recipe/casting/compat/invar/small_blade.json"
+hash = "ef7ea5f4c2f078b0ad0d486542c14d36563a73f6713c3f42a40c0e684873e4ad"
+
+[[files]]
+file = "datapacks/recipe-edits/data/hephaestus_tools/recipe/casting/compat/invar/tool_binding.json"
+hash = "d5530913ebc2ae8e9d896a3701372225c5211f1e04ba437c67d9256cc7de165c"
+
+[[files]]
+file = "datapacks/recipe-edits/data/hephaestus_tools/recipe/casting/compat/invar/tool_handle.json"
+hash = "1df4330a0d5222f04f0e49d186d98c61494d5efe26ec9dbd57882a7b768a5ed9"
+
+[[files]]
+file = "datapacks/recipe-edits/data/hephaestus_tools/recipe/casting/compat/invar/tough_binding.json"
+hash = "65fbf36777225a1909d6b4ded6537f3129d97c8e4fa26a0df999cba6bc8617aa"
+
+[[files]]
+file = "datapacks/recipe-edits/data/hephaestus_tools/recipe/casting/compat/invar/tough_handle.json"
+hash = "35916941d55e2d00bf9a5729b66cd4df64976e2560f077e5f975536db4905a27"
+
+[[files]]
+file = "datapacks/recipe-edits/data/hephaestus_tools/recipe/melting/compat/invar/adze_head.json"
+hash = "a6ad0ff58864ba7e31ee6836a7a24b5905129b87555c919593fd4b989a63338b"
+
+[[files]]
+file = "datapacks/recipe-edits/data/hephaestus_tools/recipe/melting/compat/invar/broad_axe_head.json"
+hash = "3acd2ba763c48d7889cdbfd4edd090c4df4d8351e300a047e336e73104dedb6e"
+
+[[files]]
+file = "datapacks/recipe-edits/data/hephaestus_tools/recipe/melting/compat/invar/hammer_head.json"
+hash = "1f929bf51670308b70e77e67f8d02a114929841f0aeb3a2dcfe1a1676bd586fc"
+
+[[files]]
+file = "datapacks/recipe-edits/data/hephaestus_tools/recipe/melting/compat/invar/large_blade.json"
+hash = "12bc9f5645554863513fdc9923a0562bed42cabe0da9f5e2ca1b65911875542d"
+
+[[files]]
+file = "datapacks/recipe-edits/data/hephaestus_tools/recipe/melting/compat/invar/large_plate.json"
+hash = "fb79aa60a5027c581f971a27a72201de31b2c1bfbd25ab3cdf19b73a2fa8fbd7"
+
+[[files]]
+file = "datapacks/recipe-edits/data/hephaestus_tools/recipe/melting/compat/invar/pick_head.json"
+hash = "4203a029b9d0f28e1c6b4a83e5cad8d08d476ad48753de99fa10c73052bf2c50"
+
+[[files]]
+file = "datapacks/recipe-edits/data/hephaestus_tools/recipe/melting/compat/invar/small_axe_head.json"
+hash = "f39d804aa4fd02c4659efd37f9e50b1455ff28c4abbb45084fb20101ff9403b1"
+
+[[files]]
+file = "datapacks/recipe-edits/data/hephaestus_tools/recipe/melting/compat/invar/small_blade.json"
+hash = "400be11b903e7f32365e49fe4a611170c53a1fdbedc9b4e85093cbb8ff6a964d"
+
+[[files]]
+file = "datapacks/recipe-edits/data/hephaestus_tools/recipe/melting/compat/invar/tool_binding.json"
+hash = "b75dcae6599f6832b4c194e8f6dc9162483748acc590b5336b79852bd8fbae0e"
+
+[[files]]
+file = "datapacks/recipe-edits/data/hephaestus_tools/recipe/melting/compat/invar/tool_handle.json"
+hash = "6ba0672c111468a393f46c665599ee16c79935155f23c918e3a5e01fc4473042"
+
+[[files]]
+file = "datapacks/recipe-edits/data/hephaestus_tools/recipe/melting/compat/invar/tough_binding.json"
+hash = "c39cddba0ce304c2556812af44494eef309e8655512113c89d2f885ef7469d26"
+
+[[files]]
+file = "datapacks/recipe-edits/data/hephaestus_tools/recipe/melting/compat/invar/tough_handle.json"
+hash = "5ee2c4a4bd46794b32057a6b7658c82d058f8d204be61a62ce84d5ed7fe19810"
 
 [[files]]
 file = "datapacks/recipe-edits/data/immersiveengineering/recipe/alloysmelter/brass.json"
